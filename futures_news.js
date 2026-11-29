@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-11-28T16:48:51Z
-var NEWS_FETCHED_AT="2026-11-28T16:48:51Z";
+// 生成:2026-11-29T01:12:01Z
+var NEWS_FETCHED_AT="2026-11-29T01:12:01Z";
 var GPU_NEWS=[
+  {
+    "title": "每日期货短评|20261127",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSW5UZW1JVWdEZWRMbFJBTG5wWXRUWjdCSDFTZmZSeDk2NjN6VEpoVnNES0VTRVdYcnhraXJMWklkS0gzalAwNHQ1eUwxNW1Xa0Y2R3BsTXZWRXh4dlBBNk9RY2tvRVNKVTJHb1dINXl6ZlRBc3UzNzEyVnowcWV1WGZ0ZU43Tl9IUnc?oc=5",
+    "published": "2026-11-27",
+    "summary": "每日期货短评|20261127&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "国际贵金属期货普遍收涨，COMEX黄金期货涨2.44%",
     "source": "新浪财经",
@@ -539,18 +548,5 @@ var GPU_NEWS=[
     "images": [
       "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     ]
-  },
-  {
-    "title": "How Sam Bankman-Fried Lost Out on a $35 Billion Jackpot From Anthropic",
-    "source": "NYT Tech",
-    "url": "https://www.nytimes.com/2026/11/16/technology/sam-bankman-fried-anthropic.html",
-    "published": "2026-11-16",
-    "summary": "The founder of the collapsed FTX crypto exchange, who is serving prison time for fraud, would have made a windfall from a $500 million investment in Anthropic.",
-    "full_text": "Supported by\nHow Sam Bankman-Fried Lost Out on a $35 Billion Jackpot From Anthropic\nThe founder of the collapsed FTX crypto exchange, who is serving prison time for fraud, would have made a windfall from a $500 million investment in Anthropic.\n![Sam Bankman-Fried, wearing a navy blue suit jacket over a white shirt, walks past TV cameras, with a man in a dark gray suit holding onto one of Mr. Fried's arms.](https://static01.nyt.com/images/2026/11/13/multimedia/00biz-sbf-anthropic-bzgc/00biz-sbf-anthropic-bzgc-articleLarge.jpg?quality=75&auto=avif&disable=upscale)\nSam Bankman-Fried, the convicted cryptocurrency fraudster, lives in a 30-person unit at the federal prison in Lompoc, Calif., a barbed-wire compound about a million miles away from his former life as a technology billionaire in the Bahamas.\nFor the most part, Mr. Bankman-Fried, 34, tries not to think about all the “could-have-beens,” he said on a recent call. But one has become difficult to ignore.\nIn late 2021, the heyday of his FTX crypto exchange, Mr. Bankman-Fried spent $500 million on a 13.5 percent stake in a little-known artificial intelligence start-up called Anthropic. This week, Anthropic is set for an initial public offering that is expected to value the company at $1.4 trillion, potentially one of the largest Wall Street debuts in history.\nAt that valuation, Mr. Bankman-Fried’s investment, diluted over several years, would now be worth an eye-watering $35 billion — about the size of FTX’s entire business at its peak.\nBut the shares are gone. They were tied up in bankruptcy court until 2024, when executives overseeing the scattered remains of FTX sold the Anthropic stake for $1.34 billion — a tiny fraction of its current value.\nFor Anthropic, the fate of those shares is an odd quirk of history. For Mr. Bankman-Fried, it’s a source of extreme frustration and resentment. Even after a fraud conviction, a failed appeal and a succession of public humiliations, he is still trying to prove his innocence, arguing that FTX had sufficient resources to avoid bankruptcy.\nRelated Content\nAdvertisement",
-    "lang": "en",
-    "title_cn": "",
-    "summary_cn": "",
-    "full_text_cn": "",
-    "translated": true
   }
 ];
