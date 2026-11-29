@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-11-29T13:12:10Z
-var NEWS_FETCHED_AT="2026-11-29T13:12:10Z";
+// 生成:2026-11-29T22:39:42Z
+var NEWS_FETCHED_AT="2026-11-29T22:39:42Z";
 var GPU_NEWS=[
+  {
+    "title": "国内商品期货夜盘收盘",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1Vjb05sdWotNzc3V2xPOVA1MnVaMFdJZVl4NjI0NkQwckFlQ19BMHhiVk9sZ29Fd1NWd2dxRW4xWXhmVEJUMmlja1B1dXhNTjVHOW9vX0d2U2lZS0pWa3lVZFhMZlBqSFh0RkRpS0JVMWg1RFVDeW84TFpidjVYUXhuczBfZDA?oc=5",
+    "published": "2026-11-27",
+    "summary": "国内商品期货夜盘收盘&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "美股盘前：纳指期货涨近3%，科技股普涨、存储股大涨，美光科技、闪迪、SK海力士、SpaceX、英伟达集体走强",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG1jYjFITG5aTXhfSmh1ZWNSeDBTbFA1dEsweG9ZaEpFa3ZZcU5oclV0TTYwaWhrLXhKZ2ctT0h0MjN4a01EbU9Uc2pmT29NME1JbklCSWhxbjNVRGN3SGpNcjllVW9uYzdERWdpNDdUX3ZXS2FDakN3UWJPYXIwekVCSDU?oc=5",
+    "published": "2026-11-27",
+    "summary": "美股盘前：纳指期货涨近3%，科技股普涨、存储股大涨，美光科技、闪迪、SK海力士、SpaceX、英伟达集体走强&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "固态电池核心原料，氢氧化锂期货上市！",
     "source": "新浪财经",
@@ -517,30 +535,6 @@ var GPU_NEWS=[
     "lang": "zh",
     "images": [
       "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "第十六届香港国际金融论坛暨第七届领航「9+2」粤港湾大湾区发展论坛",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4073736741344384?f=rss",
-    "published": "2026-11-17",
-    "summary": "具身智能正加速迈向全球产业落地，「十五五」开局与香港「超级联系人」角色深化，为硬科技出海打开新窗口。\n  11月23日,第十六届香港国际金融论坛暨第七届领航「9+2」粤港澳大湾区发展论坛·香港国际具身智能峰会启幕,汇聚国内顶尖具身智能头部企业与核心决策者,依言托香港国际化场景、合规体系与全球资本网路，打通「研发一验证一部署」闭环,推动中国具身智能从技术验证走向全球部署,从产产品出口走向品牌出海,共建人机共融新生态。",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
-    ]
-  },
-  {
-    "title": "8点1氪丨DeepSeek因算力不足限额；英伟达董事会没考虑让黄仁勋回公司担任CEO；AI演员代言美瞳广告被罚6.82万",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4073099271230601?f=rss",
-    "published": "2026-11-17",
-    "summary": "今日热点导览\n  阿里正式发布Qwen4，智能体及编程能力进阶\n  金饰价格连跌5个交易日，盘中跌破3900美元/盎司\n  三星将为SpaceX生产卫星芯片，目标2030年投入运行\n  大麦娱乐：因专注发展个人事业，樊路远辞任董事会主席及首席执行官\n  英伟达AI算力合约份额下跌，英伟达GPU占比仅39%\n  TOP3大新闻\n  因算力不足，DeepSeek对App/网页版限额使用\n  DeepSeek对App/网页版的长对话进行了限额使用。多名用户反馈，DeepSeek提示因“算力不足，不再支持超过7天不活跃的长对话”，并对单次输入文字的上限进行了调整，缩短至4万字左右。此外，还会限制每日的对话额度，当用户日使用量达到上限时，会提示“因服务器繁忙，使用额度已达上限。”\n  此次限额是DeepSeek近期算力紧张状态的延续。据DeepSeek官方状态页记录，2026年10月以来平台已发生8起服务中断，涉及对话服务及V4 Pro、V4.1 Flash的API。8月至10月，V4.1Flash API的可用性为99.46%，折算下来全年约有47.3小时不可用。(科创板日报、IT之家)\n  ",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
     ]
   }
 ];
