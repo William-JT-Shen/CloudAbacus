@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-11-29T01:12:01Z
-var NEWS_FETCHED_AT="2026-11-29T01:12:01Z";
+// 生成:2026-11-29T13:12:10Z
+var NEWS_FETCHED_AT="2026-11-29T13:12:10Z";
 var GPU_NEWS=[
+  {
+    "title": "固态电池核心原料，氢氧化锂期货上市！",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVUo5WVA1Q1hkYmJTcTB2MllOaEEtdDNtSmZYNG4zNWlWU2x0NUkwU3A0WTFBTnU5c0VfQnpXdl81WHFmUUF5MUlGUmIzSHBOd1JlMEdkelgtYnFNdTF0VGJZOVJVOTEteExYQURlN0dockhOQncyQQ?oc=5",
+    "published": "2026-11-27",
+    "summary": "固态电池核心原料，氢氧化锂期货上市！&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "每日期货短评|20261127",
     "source": "新浪财经",
@@ -30,6 +39,24 @@ var GPU_NEWS=[
     "lang": "zh"
   },
   {
+    "title": "一般金属及矿石股走强 铁矿石期货盘中涨1.68%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3p0VDR3QmJ6Q3R2cXJVeWY3TUhOdFUzdzVIVmlUYkM4M29RZWZoTFNDSnVtbzZWR0VWdEVscHpXa0otdEl3NmNVUVNlenFvSlpoc1lDUXdSTldFNzhtekR6d1NDZG1CVHlVQUlfd1Q0eWZ6UUREdUZ6bVI1SDV1Sg?oc=5",
+    "published": "2026-11-26",
+    "summary": "一般金属及矿石股走强 铁矿石期货盘中涨1.68%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "气温转凉带动需求边际回暖 鸡蛋期货震荡上行",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejlRc0R3bW14SGZPYmNIeElISjk2UFFGYjJwUkFfOWVBQ1FyakRBN1FTNlZrSlQ2ME9DRFNGbldkT0R5T1FMTkFlZ0lTWUdVWmY1V2hzbFd0NHZ6OEw4bGdmeUpBdkhGQ1dDYTZTQkVGa1VfN3ZMZjBqZ2NKNFd4czVjeUVGcEl2R2wyOA?oc=5",
+    "published": "2026-11-26",
+    "summary": "气温转凉带动需求边际回暖 鸡蛋期货震荡上行&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
     "title": "集群成势、织网拓局——广东证券期货行业机构出海逐浪前行",
     "source": "新浪财经",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMeURiVC0tVUM1TDJMWTVwRUw0dEtOVmt6WUhQMUEzcVp1OXJGU1BZT1RYekZFY1NPTWt3WUJqRVBGUUFHRmFhVUswVmpBZlk0M285TV8tQlBUVGN4NWRPZlJ4WDlmNDFULUI3Y0JoYXQ2bUx4ODVKZg?oc=5",
@@ -44,6 +71,15 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzRUekJOdGZOQ0Nvb25zVTR0TFdkb3V0RUlfU2VLeVk2ZjBfbHJrQ3ZrWDB5M2tIQzhBZWJROGEzRS1uSl9iRnl6WVFreUg0QzFCbzlabXBpTDZFYk1IbUM2SXRPN09GRU1tMkU1VlhlRWZEcUJvTzRhYkhsb3RPRXZ5bENPYVk?oc=5",
     "published": "2026-11-26",
     "summary": "美国股指期货上涨 AI股遭抛售后买盘涌现&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "今日美国棉花期货最新行情查询（2026年11月24日）",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa21xbGFvcVFjV0JGclNuRG53d18wN0pEM0dWN1U4SFpxd2xaOUdzZzVnUEZ0RUhLeEU0Y1dRUVJLY01oNkJXMXZNbjRVODRvVFBGNWt3eng1T0RrWWhmSjNsT0R3Qzg3cXpBaFplSGZUMUg5LWtzTUozMU5GTnRwY3F3NU9mbWU5SllfTA?oc=5",
+    "published": "2026-11-24",
+    "summary": "今日美国棉花期货最新行情查询（2026年11月24日）&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   },
@@ -505,48 +541,6 @@ var GPU_NEWS=[
     "lang": "zh",
     "images": [
       "data:;base64,="
-    ]
-  },
-  {
-    "title": "因资管业务缺乏主动管理等问题，财达期货被监管谈话",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96VUpSMWhDNmtyZTkwbzVOS3N1RVdrV1Z0eXJVZURNdkJiUlFsSkRycm1nNC16UjVlNmFwZE96dkZQSkRBb1Vma3pZbzZQXzFNdjVoWmVrc0IxOVZOVHU3Z2RjQXV5ZEVWWWFnS3BMb0pnUkhYR3cwcA?oc=5",
-    "published": "2026-11-16",
-    "summary": "因资管业务缺乏主动管理等问题，财达期货被监管谈话&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "天津证监局对财达期货有限公司采取监管谈话措施",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjA4bVNNOVp5ZHNqdWlxS20xMVJFWHVMSDJBQzBaUnVCTGhUcGNLNlE1YlVkOUliSlozeVppOS1TZDFvcmc1U3pXazdRWHVWS0szakZDa2dzZWtFeHBqaWotSlhtOEl4UzJoZDg5YzhzZkZEVzRDTEJhOFZudjFhNmtVSjNOQ28?oc=5",
-    "published": "2026-11-16",
-    "summary": "天津证监局对财达期货有限公司采取监管谈话措施&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "期货市场每日资金排行榜",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV0Vwekp6d0NIMFNtd3pfVjBEXy1PWDNwRlpWNENUNzJxeEQ1emttYWd2VE03VzhNM2l2aU9ld1VKd0FqdktXS2x6dXBjbDdFUlphWTU4d1FTOEdDYi1QTEl6UHdRVkMtUjFoQzMzQjJmeEQwZ0Vmc09RbWp4WXJ4ZzM4eGphYnRaZ1dSUThlMktrd21TeDdGNjZ0SEc?oc=5",
-    "published": "2026-11-16",
-    "summary": "期货市场每日资金排行榜&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "党业深度融合，大有期货跨省结对赋能乡村振兴",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNOTdFaVMtR0xKX0t0MGl6R01OX1NVR1NQZmNKRUZyUl84ZXdlY3pfVzVNTVhiOUJnMVJZZEpLamt3V0I1TEJFUU9fN2tjdUZWaWVpT3BDTy1JNGRQU2JDeEpjdGNCa1UxaGJnMF8zeHNaOVNCeWdsMWJScE0?oc=5",
-    "published": "2026-11-16",
-    "summary": "党业深度融合，大有期货跨省结对赋能乡村振兴&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     ]
   }
 ];
