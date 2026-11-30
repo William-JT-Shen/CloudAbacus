@@ -1,7 +1,20 @@
 // GPU算力期货新闻
-// 生成:2026-11-30T07:49:29Z
-var NEWS_FETCHED_AT="2026-11-30T07:49:29Z";
+// 生成:2026-11-30T21:10:28Z
+var NEWS_FETCHED_AT="2026-11-30T21:10:28Z";
 var GPU_NEWS=[
+  {
+    "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+    "published": "2026-11-30",
+    "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
+    "full_text": "The College Board, the organization that administers the SAT and A.P. exams, disclosed additional details of a recent cybersecurity breach.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
   {
     "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
     "source": "36氪",
@@ -513,18 +526,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KRVhmMjNKOWdZVUtjOHRfR21SUVFvRnoxWTlLRlk3NnNFdHg1VmRULU5fSUtVenRUd1NRQjRLMkpfMWoxd2xPRXIwVWhwYkg1X2FwYkItSjFzRlQxbnBTNTIya0RBUnhnV2ZjQjhUMHhvZWNuVUlRdQ?oc=5",
     "published": "2026-11-18",
     "summary": "国内商品期货多数收跌，乙二醇、铂跌超4%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "盘前：纳指期货涨0.75% 英伟达财报超预期",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUlUYXllQjBENEV4UHljNXFVSE5WUnU0cWpobXI4YTZQVlFyOGxhLVVoTHFnYWZkMFZFQ1plSXJSRGZsNU9YUmh2RktPT2NLZE41ZF90UV93MjFRTVZ6M0lLMm5sSWhVdEFrRVFzVGdNVlI3Zmcwb2xnOWMtNFBlUncyTm5WaktuUFlaZGlHRmpucEJYTXc2Mk9rR2o?oc=5",
-    "published": "2026-11-18",
-    "summary": "盘前：纳指期货涨0.75% 英伟达财报超预期&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh",
     "images": [
