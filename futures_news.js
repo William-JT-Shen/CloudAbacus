@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-11-29T22:39:42Z
-var NEWS_FETCHED_AT="2026-11-29T22:39:42Z";
+// 生成:2026-11-30T07:49:29Z
+var NEWS_FETCHED_AT="2026-11-30T07:49:29Z";
 var GPU_NEWS=[
+  {
+    "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4091496292416134?f=rss",
+    "published": "2026-11-30",
+    "summary": "今日热点导览\n  月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相\n  马斯克：SpaceX未来市值将达128000000000000000000美元\n  董明珠曾坦言骂员工并无恶意，是因为觉得他笨\n  愤怒的小鸟重新上架AppStore，并开启全平台预约\n  品胜召回近1.2万个充电宝，涉及6款产品\n  摩尔线程：拟5亿元至10亿元回购公司股份\n  TOP3大新闻\n  央行新规取消贷款罚息利率上下限，2027年3月起贷款罚息由双方协商\n  27日，中国人民银行发布《人民币存贷款利率管理规定》（下文简称“规定”），自2027年3月21日起施行。《规定》取消了贷款罚息利率的上下限，由金融机构跟借款人协商确定具体的罚息利率、计息方式及宽限期。将利率换算规则调整为年利率=日利率×365，与实际计息天数相匹配。\n  同时，对“高息揽储”作出明确界定，以制度形式确认了存贷款利率由金融机构自主确定、市场利率定价自律机制发挥作用的利率管理格局。中国人民银行表示，此次《规定》的修订形成统一的存贷款利率管理制度，促进金融更好支持实体经济。（央视网）\n  SK海力士员工人均全年奖",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4091817594960259?f=rss",
+    "published": "2026-11-30",
+    "summary": "作者&nbsp;|&nbsp;邱晓芬\n  编辑&nbsp;|&nbsp;袁斯来\n  硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。\n  两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。\n  「RhOS」是一家致力于构建机器人基础系统（Robot Foundation Systems）的物理AI公司，名称取自Robot（机器人）、Human（人类）、Object（物体）、Scene（场景）四类研究主体。公司以构建基于物理直觉的具身智能基座模型为长期目标，现阶段则重点投入具身数据治理基础设施建设。\n  \n  RHOS\n  团队方面，「RhOS」创始人李永露是上海交通大学人工智能学院副教授、上海创智学院全时导师、博士生导师，也是国内较早从事具身智能研究的青年学者之一。\n  \n  李永露\n  过去近十年，李永露团队围绕人体感知、人类行为理解、人机",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "国内商品期货夜盘收盘",
     "source": "新浪财经",
@@ -507,30 +525,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUlUYXllQjBENEV4UHljNXFVSE5WUnU0cWpobXI4YTZQVlFyOGxhLVVoTHFnYWZkMFZFQ1plSXJSRGZsNU9YUmh2RktPT2NLZE41ZF90UV93MjFRTVZ6M0lLMm5sSWhVdEFrRVFzVGdNVlI3Zmcwb2xnOWMtNFBlUncyTm5WaktuUFlaZGlHRmpucEJYTXc2Mk9rR2o?oc=5",
     "published": "2026-11-18",
     "summary": "盘前：纳指期货涨0.75% 英伟达财报超预期&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "美股前瞻 | 三大股指期货涨跌不一 英伟达强劲财报缓解AI交易疑虑 Anthropic IPO定价在即",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0RaWWhYa0h2Z1V1UUVaXzFmZVNDUy1vOHA0d0R1SmtjZlY2ZGJOVzNVc2NFajdPWUpTVmxIaWMtcV9fOVJka3RORW9mZXpKS0JCU2RLZEdEU3FSSU82MFhBaVAzOW9zaVhlZFVYRlY0UllqeW9mNDN0Sk1oNGVsMjRJeXY0eVkyNzFZVzln?oc=5",
-    "published": "2026-11-18",
-    "summary": "美股前瞻 | 三大股指期货涨跌不一 英伟达强劲财报缓解AI交易疑虑 Anthropic IPO定价在即&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "华泰期货：美国限制算力远程获取，有何影响？",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZURwMzJGdV8yX0dsMEVSWkRsSjlSbXJNdmMxZDZ1TFdTbDQ0d2VJOERzOXVXRWdhOWtDVzIydXBxVzh1LXVCWWxxTHgtS0RGa0FCTElZeG5OdlRlSzJmOWI5MWpieEFqYVNaT1RPMGkybjZwdVN6Q2poakFsVzNsQzhvZEJDYTFxSHBZUA?oc=5",
-    "published": "2026-11-18",
-    "summary": "华泰期货：美国限制算力远程获取，有何影响？&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh",
     "images": [
