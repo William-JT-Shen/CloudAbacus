@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-11-30T21:10:28Z
-var NEWS_FETCHED_AT="2026-11-30T21:10:28Z";
+// 生成:2026-12-01T15:43:00Z
+var NEWS_FETCHED_AT="2026-12-01T15:43:00Z";
 var GPU_NEWS=[
+  {
+    "title": "从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4093557312029188?f=rss",
+    "published": "2026-12-01",
+    "summary": "平时，我们大多从自己熟悉的行业出发，理解这一年发生的事。每年WISE，我们都会向来自不同领域的嘉宾征集“年度关键词”。把这些词和解读放在一起，是想让大家看看，同行在想什么，其他行业的人又在经历什么。也许有些你平时没留意的变化，正是别人这一年最在意的事。和我们一起看到2026年商业的不同侧面。\n  人工智能与产业应用：从回答问题到完成任务\n  一个智能体能不能把事情办完？要跟进一段行程、参与一次教学协作，它得记得事情的前因后果，也得知道用户愿意把哪些行动交给它。“记忆模型”和“代理权”讨论的正是这些问题。AI进入视频生产和门店选址后，检验标准也更具体了。视频能不能稳定交付，选址判断能不能用客流数据验证？到了手机、眼镜和家居设备上，用户更直接的感受是，设备响应稳不稳，用起来顺不顺手。\n  面壁智能联合创始人、CEO&nbsp;李大海：\n  【关键词：端侧智能】——从理论突破到大规模落地，面壁智能以高密度基座模型与产业化效率，正将端侧智能推向AGI临界点。在赋能手机、汽车等万千终端的同时，更深植法律、金融等严肃决策产业，让高效、安全、普惠的智能触手可及。\n  天津大学菁英教授、博士生导师、M",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
     "source": "NYT Tech",
@@ -31,6 +40,15 @@ var GPU_NEWS=[
     "published": "2026-11-30",
     "summary": "作者&nbsp;|&nbsp;邱晓芬\n  编辑&nbsp;|&nbsp;袁斯来\n  硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。\n  两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。\n  「RhOS」是一家致力于构建机器人基础系统（Robot Foundation Systems）的物理AI公司，名称取自Robot（机器人）、Human（人类）、Object（物体）、Scene（场景）四类研究主体。公司以构建基于物理直觉的具身智能基座模型为长期目标，现阶段则重点投入具身数据治理基础设施建设。\n  \n  RHOS\n  团队方面，「RhOS」创始人李永露是上海交通大学人工智能学院副教授、上海创智学院全时导师、博士生导师，也是国内较早从事具身智能研究的青年学者之一。\n  \n  李永露\n  过去近十年，李永露团队围绕人体感知、人类行为理解、人机",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "期货轻松学丨氢氧化锂期货、期权合约速览",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FZV9IaU8ya3VKaFp6Q0NtUElUQklkX3UtQTRtWEw1RkN4OHdfQTg2UHlQeXVNVHFLTnZiVFIzREZGR29ZaGg5MVZaOFoxbldJdjhoUGhlRi0tdmJtOGI1VGJiQXVPNi1MTU5zdHk4SVZBTVV0aV9OMw?oc=5",
+    "published": "2026-11-27",
+    "summary": "期货轻松学丨氢氧化锂期货、期权合约速览&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -124,6 +142,15 @@ var GPU_NEWS=[
     "lang": "zh"
   },
   {
+    "title": "大通期货被黑龙江证监局责令改正",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54Wk9MSjZDOGRsRVphWV94MVJnY3pzMmY1WHBtRzhBR2RHd2kwMno1QmxWcHRLSWUtRDhydXBCU1AzTWNRNHg5UjFIU2tEcHlubE5aN1hSS2kwTXRDb3d2VkhDWWx3Tnd6bG5MTHZaNFllVktaV2lDdA?oc=5",
+    "published": "2026-11-25",
+    "summary": "大通期货被黑龙江证监局责令改正&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
     "title": "今日美国棉花期货最新行情查询（2026年11月24日）",
     "source": "新浪财经",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa21xbGFvcVFjV0JGclNuRG53d18wN0pEM0dWN1U4SFpxd2xaOUdzZzVnUEZ0RUhLeEU0Y1dRUVJLY01oNkJXMXZNbjRVODRvVFBGNWt3eng1T0RrWWhmSjNsT0R3Qzg3cXpBaFplSGZUMUg5LWtzTUozMU5GTnRwY3F3NU9mbWU5SllfTA?oc=5",
@@ -175,6 +202,15 @@ var GPU_NEWS=[
     "published": "2026-11-24",
     "summary": "作者｜王晗玉\n  编辑｜张帆\n  &nbsp;\n  当人工智能从辅助工具进化到可以代为生成指令、发起采购，商业交易的因果链条正被重新改写。\n  据机构预测，到2030年，智能体有望介入全球规模3-5万亿美元的消费商业活动。但技术向前演进的同时，身份核验、授权边界、纠纷定责等信任短板，成为横在产业规模化面前的现实阻碍。\n  作为亚太金融科技的风向标，每年的新加坡金融科技节（Singapore FinTech Festival，简称 SFF）是观察行业前沿重要的窗口。今年SFF，智能体商业不再只是概念探讨，而集体走出演示沙盘，向真实的消费者与企业交易场景渗透。\n  \n  本届SFF万事达卡展台\n  与此同时，面向小微经营者的普惠数字收款方案、跨市场协同的技术研发模式，也成为行业讨论的焦点。智能体商业加速落地之下，整个支付产业正在重新思考：行业需要构建怎样的底层能力，才能适配下一代商业的需求。\n  智能体交易，卡点不在技术在可信\n  今年SFF大会上，智能体商业是贯穿全场的核心话题。\n  多家展台搭建的体验场景，直观展示AI、数据、身份、支付如何共同驱动智能经济，包含智能体支付方案、AI驱动",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "WTI原油期货跌幅扩大至2%，报81.699美元/桶",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kaURHQk5pUFFjdy1OSks5eDFxQUFXemd1VmVPYmlYNkhUaE9wd2RYM3h3c25YQkM1Y2lrRmpmRmlfQXhsRl90bFc1RUkwRHNpeTk2dmt5UWRMSUtKS21hcXdocVd2OW14Ylp0V0M3ZnE4UDl1V24wcw?oc=5",
+    "published": "2026-11-23",
+    "summary": "WTI原油期货跌幅扩大至2%，报81.699美元/桶&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -482,54 +518,6 @@ var GPU_NEWS=[
     "lang": "zh",
     "images": [
       "data:;base64,="
-    ]
-  },
-  {
-    "title": "「镁伽科技」完成近2亿美元融资，建设直接面向真实世界的AI智能基础设施｜36氪首发",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4075322592187524?f=rss",
-    "published": "2026-11-19",
-    "summary": "文｜胡香赟\n  编辑｜海若镜\n  36氪获悉，近日，镁伽科技已完成新一轮近2亿美元融资。本轮融资由阿曼苏丹国主权财富基金阿曼投资局（OIA）参与投资，亚投资本、Granite Asia、创新工场等老股东加注，招银国际、苏创投、三江招商集团等机构跟投，覆盖国际主权资本、头部金融资本及地方国资产业资本等。\n  当前，AI for Science想要真正跑通绕不开一个底层问题：数据。成规模、高质量、可复用的科研数据目前仍是稀缺资源，而国内绝大多数生命科学实验室的设备和耗材仍不具备大规模、一致性产生数据的能力。\n  镁伽创始人、首席执行官黄瑜清曾将其形容为“科学家们对数据日益增长的需求，和相对落后的生产力之间的矛盾”。也正是这一矛盾，让AI自动化实验室在今年的AI4S投资热潮中再度迎来了自己的小高峰。\n  随着人工智能从数字世界走向真实世界，仅有数据还不够，需要推动AI真正进入科学研究、实验室、生产线等复杂物理系统，连接模型、数据、软件、硬件与物理执行，完成从思考、设计到执行、观测、持续反馈学习和优化的完整过程。\n  \n  图源：镁伽科技\n  在国内，镁伽科技是较早布局该方向的公司之一。成立十",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
-    ]
-  },
-  {
-    "title": "开盘|国内期货主力合约跌多涨少 铂、集运欧线跌超3%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0FzaVo0REwxazlfazdReHhwYlJRcTNwYjZ4dVY5VlZ4XzUwQ25xTi1HbldRMk5IMll3cVpQQzM4b2NQamIwdXhNZzVqQnhEZGNGaWYxbExQTDZnOEVCVEFkUTVYd0p3TVY5c05uOFpnSFpHLWYzUWRZcUF5V0VQdkVud2xxOVlKeXBxNQ?oc=5",
-    "published": "2026-11-18",
-    "summary": "开盘|国内期货主力合约跌多涨少 铂、集运欧线跌超3%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "广州金控期货市场行情日度报告20261117",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3ZZc2NMdV9ESUlKLXh5R1NtcE42NmcxOXdBVkN2RHVyN042STkwUzNBYl9DQnhiUk9rY0xGOWktZGwyRWk2M0lIRTdFT2VwUFc3d1B5blhWbFJWc2ZlY1hrbXdJbWVvdWh3U3lqQWM0al9FV2M4LV9OZnFRM2U3MENMdEV3UFcxR2U4LWZR?oc=5",
-    "published": "2026-11-18",
-    "summary": "广州金控期货市场行情日度报告20261117&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "国内商品期货多数收跌，乙二醇、铂跌超4%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KRVhmMjNKOWdZVUtjOHRfR21SUVFvRnoxWTlLRlk3NnNFdHg1VmRULU5fSUtVenRUd1NRQjRLMkpfMWoxd2xPRXIwVWhwYkg1X2FwYkItSjFzRlQxbnBTNTIya0RBUnhnV2ZjQjhUMHhvZWNuVUlRdQ?oc=5",
-    "published": "2026-11-18",
-    "summary": "国内商品期货多数收跌，乙二醇、铂跌超4%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     ]
   }
 ];
