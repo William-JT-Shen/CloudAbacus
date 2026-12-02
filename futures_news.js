@@ -1,7 +1,47 @@
 // GPU算力期货新闻
-// 生成:2026-12-01T15:43:00Z
-var NEWS_FETCHED_AT="2026-12-01T15:43:00Z";
+// 生成:2026-12-02T13:47:16Z
+var NEWS_FETCHED_AT="2026-12-02T13:47:16Z";
 var GPU_NEWS=[
+  {
+    "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+    "published": "2026-12-02",
+    "summary": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+    "full_text": "The San Francisco offices of OpenAI, which restructured itself into a for-profit entity and a nonprofit foundation a year ago.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
+  {
+    "title": "甲醇期货午后大涨 机构大幅增持多单！原因是？",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnNm91UE9YOGhYVElJc0FteFFKcVNCcUE0NDNrRFo5UDlZaXZEdFNxQzQ2MDVJQjRNX2tXQVZrS0IzenpTeno5b1lfdXZOMTFmbUp3U0k2czdEU2I1QWlHSzlOaTNNWHZCOENHZkFUSTJMR2tIN3hiUw?oc=5",
+    "published": "2026-12-01",
+    "summary": "甲醇期货午后大涨 机构大幅增持多单！原因是？&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "永安期货中诚信ESG评级较上年上升至AA-，位居A股同行业4家公司排名第1，高于弘业期货",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDN2NVVzZnBqTGZBdHlBQnVUejQzdGlzdDFaeldxM1NsekhnRXB0Yl83NDRENFpNLUVyQWVCZmg4a21PbVFGaHNadEsyQjlsOGlGZTVVSmhENDV2Q3QxUUJ5TDF4SjBBUFRjNVlQQzRmckM5bndrVDR1TlNuUF9RWDFqdWYzdnN3Unp6ZkhB?oc=5",
+    "published": "2026-12-01",
+    "summary": "永安期货中诚信ESG评级较上年上升至AA-，位居A股同行业4家公司排名第1，高于弘业期货&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "私募策略（四）：CTA/管理期货",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sLXRiY0JKR3RPQ3hCZDdWRkxNYnZMZWItTEVaTm9keE5iYm0xX3R3M0FGQ1pBWjUwaXlncHJjZUU1ZVh6b1o5NGJ5WUhLR1dCWVI2bXktQjQwTE44X0xBczNfN1RjRkU0TGF6Vk91bGdKTzRtOGdZczV4eHg?oc=5",
+    "published": "2026-12-01",
+    "summary": "私募策略（四）：CTA/管理期货&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王",
     "source": "36氪",
@@ -466,54 +506,6 @@ var GPU_NEWS=[
     "url": "https://36kr.com/p/4076327009391753?f=rss",
     "published": "2026-11-19",
     "summary": "过去几年，通过亚马逊、Shopee、TikTok Shop等跨境电商平台“借船出海”是中国品牌的主流选择。平台提供流量、履约和支付基础设施，卖家只要铺产品、投广告，生意就能滚动起来。\n  但到了2026年，越来越多品牌发现这条路径正在逐渐失效，主流平台的佣金与广告成本持续上升，品牌对海外流量和用户的掌控力被不断压缩。\n  与此同时，独立站不仅客单价与毛利水平明显优于平台模式，“轻资产、高杠杆”的路径也已被一批出海品牌跑通，逐渐成为出海品牌新的增长极。不同于依靠平台，DTC不是渠道选择，而是品牌主权的重新确立，通过拿回定价权、用户数据与品牌沟通渠道，把流量生意变成用户资产。\n  但“造船”显然远比“借船”复杂，这也是过往品牌优先选择借助平台出海的现实原因。独立站建站、选品、流量冷启动到红人与内容投入等环节都需要品牌自建能力。\n  不仅如此，随着AI重写获客规则，GEO时代独立站如何被“看到”、DTC本地化从翻译适配到文化共生、支付和物流等品牌信任体系如何保证……这些问题是每一个出海DTC品牌走向自主“造船”都必须回答的命题。\n  DTC是品牌主权的重新确立\n  在平台模式下，品牌与消费者",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
-    ]
-  },
-  {
-    "title": "三个月四轮，估值近百亿，浙大、阿里系具身大脑公司再获新融资｜硬氪首发",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4075109837149321?f=rss",
-    "published": "2026-11-19",
-    "summary": "作者｜黄楠\n  编辑｜袁斯来\n  硬氪获悉，具身大脑企业「原力无限INFIFORCE」近日完成数千万元Pre-B轮融资，由杭州市属国有资本投资运营平台杭州资本独家投资。资金将重点投向具身大脑AtomBrain的技术研发，持续深耕真实落地场景，推进产品工程化打磨与规模化产业化落地。\n  这是公司在三个月内完成的第四轮融资，此前，原力无限已接连完成近10亿元A轮、A+轮融资，10月获浙江省级国资平台浙创投近亿元投资。目前估值近百亿元。\n  本轮融资也是千亿国资对具身大脑方向的持续加码。独家投资方杭州资本拥有超1100亿元资产及超2400亿元基金合作规模，宇树科技、强脑科技、云深处科技等杭州明星硬科技企业背后，均有杭州资本的投资身影。\n  原力无限成立于2023年，公司聚焦通用具身智能大脑的研发。公司以隐式世界模型（Latent World Model）为核心技术路线，融合具身基础模型、持续学习、场景化后训练与脑身协同能力，构建了具身大脑AtomBrain、全栈具身数据运营及多形态机器人本体为核心的完整技术与产品体系。\n  \n  原力无限具身本体矩阵（图源/企业）\n  原力无限创始团队由顶级",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
-    ]
-  },
-  {
-    "title": "AI早报|三星电机与英伟达扩大AI芯片组件合作，加密期货押注料Anthropic估值可达1.7万亿美元",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Vek9YUVpQaWYtUWQ5bVZqNWtWZHRqcmhqdG1lTEZuUmdzZUF6U0ZVZGUyOEIyVDRmQm9heDQyUXd4eHltNDM4MHhiWnFFSWY5NkxHTDZsZHVJNGRVdmw1N3ZBZWlHM2VZSXJ3YWl3eEdfejhqUXpNZ2JUNTQ0RDg?oc=5",
-    "published": "2026-11-19",
-    "summary": "AI早报|三星电机与英伟达扩大AI芯片组件合作，加密期货押注料Anthropic估值可达1.7万亿美元&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "开盘|国内期货主力合约跌多涨少 液化石油气（LPG）、SC原油跌近5%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX29vYUFCYzc4NmRxcUh5NzBtUnRIRVZabFh2TU9MTjk3R0JRa0o2Tm5Kb0lFN2NVNmNvVndRd2Z2NmZXWTJ6Zzc1bkpPOWk2YVZBY3FHaTR6b1ZrNzcwNjRLb0UyUXRrWXhBMUJIOFpZOTZ4Q0R1VXBRVjlnNjlwVVR4d0hUbE5tSWdIcw?oc=5",
-    "published": "2026-11-19",
-    "summary": "开盘|国内期货主力合约跌多涨少 液化石油气（LPG）、SC原油跌近5%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "8点1氪丨Anthropic IPO定价83美元；iPhone Duo铰链风波升级；浑水宣布做空英伟达",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4075920892581000?f=rss",
-    "published": "2026-11-19",
-    "summary": "今日热点导览\n  \n   OpenAI发布GPT-6.2 Astra，GPT-6.2双模型分层定价\n   董明珠APEC现场寻找合作机会，称格力研发机器人十几年了\n   马斯克：预计SpaceX不会向OpenAI出售任何算力\n   大疆Osmo Pocket 4系列涨价，最高涨560元\n   三星电机与英伟达扩大在AI芯片组件方面的合作\n  \n  TOP 3大新闻\n  Anthropic IPO定价每股83美元\n  当地时间11月18日，Anthropic将其IPO发行价定为每股83美元，这一定价高于该公司此前的预估。该公司将于周四在纳斯达克开始交易。首席执行官达里奥·阿莫代伊及其他联合创始人将敲响纳斯达克交易所的开市钟。\n  此次IPO可能使公司估值达到1.5万亿美元。另外，此前有消息人士称，鉴于投资者需求强劲，Anthropic还扩大了此次发行规模，但未透露具体增加幅度。（界面新闻、金十数据）\n  iPhone Duo铰链风波升级，消息称苹果曾要求供应商撤下声明\n  11月18日，苹果被指曾对韩国零部件供应商Fine M-Tec提出异议，促使后者撤回有关折叠手机质量问题的声明。该事",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
     "lang": "zh",
     "images": [
