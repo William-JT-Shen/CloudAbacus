@@ -1,7 +1,29 @@
 // GPU算力期货新闻
-// 生成:2026-12-02T13:47:16Z
-var NEWS_FETCHED_AT="2026-12-02T13:47:16Z";
+// 生成:2026-12-03T18:02:26Z
+var NEWS_FETCHED_AT="2026-12-03T18:02:26Z";
 var GPU_NEWS=[
+  {
+    "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+    "published": "2026-12-03",
+    "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+    "full_text": "The European Commission has previously pushed Meta to change “addictive” design features and implement better safeguards for children on its social media platforms.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
+  {
+    "title": "氪睿研究院执行董事、RET睿意德创始合伙人索珊：技术能力到真实价值，场景的大门如何开启？ | 36氪 2026WISE商业之王大会",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4096106461758216?f=rss",
+    "published": "2026-12-03",
+    "summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。\n  这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。\n  接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。\n  \n  \n  \n  演讲者：氪睿研究院执行董事，RET睿意德创始合伙人 &nbsp;索珊\n  各位来宾、业界朋友，大家好！我是氪睿研究院和RET睿意德的索珊，日常我们更多是为商业赋能，从策划到定位，到运营，再到资产退出。但今天，作为主办方之一，我非常高兴欢迎大家来到这个会场。我分享的主题是“技术能力到真实价值，场景的大门如何开启？”\n  今天的科技、AI和具",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
     "source": "NYT Tech",
@@ -486,30 +508,6 @@ var GPU_NEWS=[
     "lang": "zh",
     "images": [
       "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "华泰期货：市场开启risk-off模式，资金流向防御性配置",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeW9MUTRHcDU2bFNKNk44d3dKdVV5SGRpRHNwUHE0R1VENUs0NHBTcEFPa2kyWWsyV3o1YkYyeXlfMzNnUjZIQ3lJeTQ5bDhHQkJOblNnMDEtVXdlbGZjWHRvQ2laLTJLX0NGcTk1b1lXaUdOdXlvU3ZiandCb1I4QWh1VS1yR2Vhb1ZMaQ?oc=5",
-    "published": "2026-11-19",
-    "summary": "华泰期货：市场开启risk-off模式，资金流向防御性配置&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4076327009391753?f=rss",
-    "published": "2026-11-19",
-    "summary": "过去几年，通过亚马逊、Shopee、TikTok Shop等跨境电商平台“借船出海”是中国品牌的主流选择。平台提供流量、履约和支付基础设施，卖家只要铺产品、投广告，生意就能滚动起来。\n  但到了2026年，越来越多品牌发现这条路径正在逐渐失效，主流平台的佣金与广告成本持续上升，品牌对海外流量和用户的掌控力被不断压缩。\n  与此同时，独立站不仅客单价与毛利水平明显优于平台模式，“轻资产、高杠杆”的路径也已被一批出海品牌跑通，逐渐成为出海品牌新的增长极。不同于依靠平台，DTC不是渠道选择，而是品牌主权的重新确立，通过拿回定价权、用户数据与品牌沟通渠道，把流量生意变成用户资产。\n  但“造船”显然远比“借船”复杂，这也是过往品牌优先选择借助平台出海的现实原因。独立站建站、选品、流量冷启动到红人与内容投入等环节都需要品牌自建能力。\n  不仅如此，随着AI重写获客规则，GEO时代独立站如何被“看到”、DTC本地化从翻译适配到文化共生、支付和物流等品牌信任体系如何保证……这些问题是每一个出海DTC品牌走向自主“造船”都必须回答的命题。\n  DTC是品牌主权的重新确立\n  在平台模式下，品牌与消费者",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
     ]
   }
 ];
