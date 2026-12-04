@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-03T18:02:26Z
-var NEWS_FETCHED_AT="2026-12-03T18:02:26Z";
+// 生成:2026-12-04T10:13:52Z
+var NEWS_FETCHED_AT="2026-12-04T10:13:52Z";
 var GPU_NEWS=[
   {
     "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
@@ -22,6 +22,15 @@ var GPU_NEWS=[
     "published": "2026-12-03",
     "summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。\n  这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。\n  接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。\n  \n  \n  \n  演讲者：氪睿研究院执行董事，RET睿意德创始合伙人 &nbsp;索珊\n  各位来宾、业界朋友，大家好！我是氪睿研究院和RET睿意德的索珊，日常我们更多是为商业赋能，从策划到定位，到运营，再到资产退出。但今天，作为主办方之一，我非常高兴欢迎大家来到这个会场。我分享的主题是“技术能力到真实价值，场景的大门如何开启？”\n  今天的科技、AI和具",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "铜价宽幅震荡，先进制造业：有期货，不烧心！",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSjBNMXZ6WS1RVVgxUGhsZ0hvaWFwclJOSWZaVFJXNGgtdTloTkxrN1VKWnptc3Fkd1E3WUNyUGNDN2FDZTNXdlV6bUdVeVNTMy1tcWJJck55eENJM2R5WnBkNVhlZ04ydFoyQjBoNWFCMWJHMmQySjdWM3RaZHJsN01uNjZqQjA?oc=5",
+    "published": "2026-12-02",
+    "summary": "铜价宽幅震荡，先进制造业：有期货，不烧心！&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -200,6 +209,15 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzRUekJOdGZOQ0Nvb25zVTR0TFdkb3V0RUlfU2VLeVk2ZjBfbHJrQ3ZrWDB5M2tIQzhBZWJROGEzRS1uSl9iRnl6WVFreUg0QzFCbzlabXBpTDZFYk1IbUM2SXRPN09GRU1tMkU1VlhlRWZEcUJvTzRhYkhsb3RPRXZ5bENPYVk?oc=5",
     "published": "2026-11-26",
     "summary": "美国股指期货上涨 AI股遭抛售后买盘涌现&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "黑龙江证监局对大通期货采取责令改正行政监管措施",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05TzdBUXZiUVBSajFoR1Bad1NfN1NWZC1uV25xOTU2ZkxKS0xOLVN5WG5iZ01FNTNkSW5la3ZFZDJpOHZtR29qeURuU29tMW1UZkgyUkNiU29SaGZhaVV5Y05RSGRuZGxBeE84OUVIWm9adTVFN0JPag?oc=5",
+    "published": "2026-11-25",
+    "summary": "黑龙江证监局对大通期货采取责令改正行政监管措施&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   },
@@ -488,26 +506,5 @@ var GPU_NEWS=[
     "summary": "期货交易记录第2136天&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
-  },
-  {
-    "title": "夜盘期货收盘：沪铜收跌0.64% 氧化铝收涨1.70%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZWQ4UmMtSUsza1pzbnRMZVI4M2dEelFlNkx5Q2I1ajc5NlNvWVFDMjZLZ3NLVnFkVTZtQW1jR2RpRVBOQzdGTlpfNko5anF0VFhzSFZ6S1B6YW1kS3BIckN3TXh3ZHAzWnFIaW4wS0pETlU5RGp0alJEMlpzS3E5Qk9MVEpxbTA?oc=5",
-    "published": "2026-11-19",
-    "summary": "夜盘期货收盘：沪铜收跌0.64% 氧化铝收涨1.70%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "光大期货1119热点追踪：加息预期重定价，铜寒冬是否开启？",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTBOa0xWWnlKcTI4cDlJaEQ4X24xeUVFMTVFS1A5RVFKVERRenN5OExhd1B0SjBBdlh1YWtCQm5WcjdNdDVRZ3Q2N2REUzlORUdnM2lPQmFueFcwenRCWFRLU3BOc1VSZV8tUXNxemJjOUwwdmZhNWFqbmkza0wtcnZneDZNWmtuQUZtVg?oc=5",
-    "published": "2026-11-19",
-    "summary": "光大期货1119热点追踪：加息预期重定价，铜寒冬是否开启？&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
   }
 ];
