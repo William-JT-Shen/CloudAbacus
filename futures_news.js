@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-12-05T07:20:42Z
-var NEWS_FETCHED_AT="2026-12-05T07:20:42Z";
+// 生成:2026-12-05T17:02:23Z
+var NEWS_FETCHED_AT="2026-12-05T17:02:23Z";
 var GPU_NEWS=[
+  {
+    "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4096018274468613?f=rss",
+    "published": "2026-12-05",
+    "summary": "作者｜贺哲馨\n  编辑｜乔芊\n  寒潮中的另类\n  2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。\n  Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。\n  相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshmark在持续亏损后被韩国科技巨头Naver收购。仍在上市的时尚公司，多数市值远低于上市时的估值。据麦肯锡统计，2018年以后上市的服装、时尚和奢侈品公司，上市一年后股价平均下跌40%。\n  时尚公司为了上市多多少少会讲一些科技故事，但Reformation不走这一条路（除非你认为试衣间里那台辅助点单的屏幕是什么高科技）。投资者看好它，一部分原因是Reformation完美切中了一部分曾经奢侈品顾客的需求。按照管理层的说法，品牌的典型客户是年收入10万美元（约合人民币67万元）以上、25-50岁之间的中产女性。\n  另一部分原因是，Ref",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "做空波动率指数期货ETF开盘下跌2.27%，报20.27美元",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmM4ZGRid2d6X2RHUTFyRmlVMTg4ZlljWGtFQ2RrbzhNTVZXbHk2THRiY2tadVlUUEFCcG1RbGJ0SkRHenpWWEVCNzVlTG9JQmNFLV9SaGMwSkwyeDBhVG5LSDJMY2xVb1oxbDhOaENNY1VIRjdVbzN5Z2pMcVdZcmxUUnBfOUMtOUxJb0VJTnBfQl9C?oc=5",
+    "published": "2026-12-04",
+    "summary": "做空波动率指数期货ETF开盘下跌2.27%，报20.27美元&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "专业服务每日简报：国泰海通看好期货赛道，力合科创公司债申请获受理（2026年12月4日）",
     "source": "新浪财经",
@@ -470,30 +488,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JRF9NSDRIVlUzUkM4MWNHU19BRWhjMUlidVJiLTBEZ3BDRnBVRGJfR0tpNVFfaUhtS2V6bVJ1WkQ5OUgtNjBaRVdkMkN1c0txR1dyRndrZE1nUFNQNmJGV2s4eHFpU3hSdk5xY1M5a2VMcWxNd0tkNQ?oc=5",
     "published": "2026-11-20",
     "summary": "美股期指齐跌 纳指期货跌近2% Anthropic盘前跌逾10% | 今夜看点&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "盘前：纳指期货跌1.94% Anthropic跌超13%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFFNYV9EdzVKeFZGME4yZ09ZNW4wNHR1QjVhS08tV2tyTEw4WWJqOHN0VFFYOHRuUTRWa1daMm5tZDZ5QWhLc3FqMjZmekhnN3BlVkZmTjJxenN0aVRSOXVwb0NSZXkyNHJLVmFERmowU0NxQW8zUnJBN2E4alhxSldOZHZ5WkVScE9RRFFNT0tpZW9QcXF4SnFkSVo?oc=5",
-    "published": "2026-11-20",
-    "summary": "盘前：纳指期货跌1.94% Anthropic跌超13%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "中国证监会北京监管局对万金庭出具警示函并计入证券期货市场诚信档案",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1JEcmxCQ01oZVhWbTlmeE54ZE8zTTV2c0s2X21QajYtajZSVmpJY0s1N3Q5czNVaF9WcEFMU25JTzZUc1Rmd3B2T3N4QXYyQUtNOFh5Y2NiTllLU3NqNVFpWi1iN1ZIVnJNN01LZXVkSDk1YmUzOElieEQ0MkI5dXBCdV8zeGhEck5uQmln?oc=5",
-    "published": "2026-11-20",
-    "summary": "中国证监会北京监管局对万金庭出具警示函并计入证券期货市场诚信档案&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh",
     "images": [
