@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-12-04T20:41:10Z
-var NEWS_FETCHED_AT="2026-12-04T20:41:10Z";
+// 生成:2026-12-05T07:20:42Z
+var NEWS_FETCHED_AT="2026-12-05T07:20:42Z";
 var GPU_NEWS=[
+  {
+    "title": "专业服务每日简报：国泰海通看好期货赛道，力合科创公司债申请获受理（2026年12月4日）",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORFZ3TDhtTkhTWGhYY2RWZWE3ZDRVY3VXRGJoT1U1U3Ixb2dsNGpPZ2RYcmhIb0ZEeHpuWnFhRVpRRy1iRWRoUDFpY1F0Vm52TlZSWnZyMHBydXRub21RLWVnUzJUVkE0dE9PNnJ0RDE4TW50aTRkQUx4OV9vcHdoSDQ1X3NMQ0U?oc=5",
+    "published": "2026-12-03",
+    "summary": "专业服务每日简报：国泰海通看好期货赛道，力合科创公司债申请获受理（2026年12月4日）&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "AI算力链情绪反复 短期沪锡期货或宽幅震荡偏强",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGhuVmtkcDhqQ0VRVnlsQ19McVdsRzItTnN5OW9iNWVoU2I1dW9qZEh6Y1lqQk90WmVfcnVITEtsUTVVREdaRmRxLU8zMmFhdFdHQlVLaEgya2Z4VU9xdFRSOHh0Nl9OcGxiQ0JjcDhsSGJOeGJsWXpRNmJUSElxbFc1OEhTdmpuSkp3Xw?oc=5",
+    "published": "2026-12-03",
+    "summary": "AI算力链情绪反复 短期沪锡期货或宽幅震荡偏强&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
     "source": "NYT Tech",
@@ -481,30 +499,5 @@ var GPU_NEWS=[
     "images": [
       "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     ]
-  },
-  {
-    "title": "光大期货、大连飞创信息技术联合申报项目荣获“金融科技发展奖”二等奖",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04eFNBWWVRemlSVlNhT2dRTDhLMHZqc2hSRjNSV0pXbk13VEFxc1RTZExVUjNKR0VyLUY3b3o2ekUtbjJvUFVyUGRQUXJTXzBHRDFhQXpTV0xQREQ2OXVwWXl6dmtKUWFsNm15SmtsemxQMG5tVjQwRw?oc=5",
-    "published": "2026-11-20",
-    "summary": "光大期货、大连飞创信息技术联合申报项目荣获“金融科技发展奖”二等奖&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "Alice Huang, Accused of Spying on Nvidia’s CEO, Is Linked to Firms With Ties to China’s Military",
-    "source": "NYT Tech",
-    "url": "https://www.nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html",
-    "published": "2026-11-20",
-    "summary": "Companies linked to Alice Huang, the woman at the heart of the Nvidia scandal, are part of a network of Chinese tech firms and defense contractors that need advanced computing power.",
-    "full_text": "The woman at the center of the Nvidia scandal has ties to China’s defense industry and the People’s Liberation Army.",
-    "lang": "en",
-    "title_cn": "",
-    "summary_cn": "",
-    "full_text_cn": "",
-    "translated": true
   }
 ];
