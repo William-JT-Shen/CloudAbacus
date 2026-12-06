@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-05T17:02:23Z
-var NEWS_FETCHED_AT="2026-12-05T17:02:23Z";
+// 生成:2026-12-06T01:37:47Z
+var NEWS_FETCHED_AT="2026-12-06T01:37:47Z";
 var GPU_NEWS=[
+  {
+    "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4097714827166729?f=rss",
+    "published": "2026-12-06",
+    "summary": "作者｜黄楠\n  编辑｜袁斯来\n  硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。\n  从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。\n  鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数据、模型、技能、机器人本体的全栈体系，并以自研的Lumos NexCore为核心，推动机器人技能摆脱单点定制开发的模式，走向标准化生产、持续迭代进化与规模化落地。\n  \n  Lumos NexCore，面向产业具身的机器人技能进化引擎（图源/企业）\n  近两年，基础大模型、机器人本体与运动控制技术快速迭代，具身智能在任务理解、自主决策、复杂操作上取得明显进展。但进入真实生产场景，机器",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
     "source": "36氪",
@@ -476,18 +485,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHEwMEtjOVJzYTNOcm9oNXctQjRndkdnTTc0SWdKQUdsek50aFhxM3FzaC1nNWI3Q3VtUEh5SFlhc0tZenJRUDJ6X2s1VjA1RVFXemxjOEhnVE1qbHpyazdWLXhxa1E2c0JIRTBoamt6b1V6aUJMeE5yZkZOVTFuYjdqRThHdWhkVnV5X0NR?oc=5",
     "published": "2026-11-20",
     "summary": "沪镍、不锈钢期货11月20日继续跌价&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "美股期指齐跌 纳指期货跌近2% Anthropic盘前跌逾10% | 今夜看点",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JRF9NSDRIVlUzUkM4MWNHU19BRWhjMUlidVJiLTBEZ3BDRnBVRGJfR0tpNVFfaUhtS2V6bVJ1WkQ5OUgtNjBaRVdkMkN1c0txR1dyRndrZE1nUFNQNmJGV2s4eHFpU3hSdk5xY1M5a2VMcWxNd0tkNQ?oc=5",
-    "published": "2026-11-20",
-    "summary": "美股期指齐跌 纳指期货跌近2% Anthropic盘前跌逾10% | 今夜看点&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh",
     "images": [
