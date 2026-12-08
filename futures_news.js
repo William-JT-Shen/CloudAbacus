@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-07T21:49:45Z
-var NEWS_FETCHED_AT="2026-12-07T21:49:45Z";
+// 生成:2026-12-08T10:45:10Z
+var NEWS_FETCHED_AT="2026-12-08T10:45:10Z";
 var GPU_NEWS=[
+  {
+    "title": "黄金「央行叙事」为何失效？",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4103322192692742?f=rss",
+    "published": "2026-12-08",
+    "summary": "作者&nbsp;|&nbsp;黄绎达编辑&nbsp;|&nbsp;张帆\n  12月3日，受AI及量子计算技术进步可能威胁现有加密货币体系的消息影响，全球加密货币市场遭遇大规模抛售，比特币当日盘中跌幅一度达到14%，价格跌破50800美元，创近两年来新低，全球加密货币总市值也跌破2万亿美元。与此同时，部分避险资金涌入黄金市场，当日COMEX黄金期货价格上涨2.52%，报收于3743.8美元/盎司。\n  回顾过去三年，在全球央行持续购金及其他投资者纷纷跟进的推动下，黄金经历了一轮波澜壮阔的牛市。然而，今年以来，黄金行情急转直下，COMEX黄金期货价格在1月创下的5842美元/盎司的历史高点后，一路震荡下行至11月下旬的3453美元/盎司，期间最大回撤幅度超40%。\n  那么，在全球央行持续购金的背景下，究竟是谁在今年卖出黄金？此次加密货币市场的风险事件，又能否成为黄金开启新一轮上涨行情的契机？\n  01 从央行购金到全球投资者跟进\n  回顾过去三年的黄金牛市，央行购金可以说是推动黄金价值重估最为核心的投资逻辑。\n  2022年以来，受全球地缘政治风险与美元资产信用风险上升的影响，外汇储备多",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
     "source": "36氪",
@@ -477,18 +486,6 @@ var GPU_NEWS=[
     "lang": "zh",
     "images": [
       "data:;base64,="
-    ]
-  },
-  {
-    "title": "沪镍、不锈钢期货11月20日继续跌价",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHEwMEtjOVJzYTNOcm9oNXctQjRndkdnTTc0SWdKQUdsek50aFhxM3FzaC1nNWI3Q3VtUEh5SFlhc0tZenJRUDJ6X2s1VjA1RVFXemxjOEhnVE1qbHpyazdWLXhxa1E2c0JIRTBoamt6b1V6aUJMeE5yZkZOVTFuYjdqRThHdWhkVnV5X0NR?oc=5",
-    "published": "2026-11-20",
-    "summary": "沪镍、不锈钢期货11月20日继续跌价&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     ]
   }
 ];
