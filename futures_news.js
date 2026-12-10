@@ -1,7 +1,34 @@
 // GPU算力期货新闻
-// 生成:2026-12-10T02:50:55Z
-var NEWS_FETCHED_AT="2026-12-10T02:50:55Z";
+// 生成:2026-12-10T19:30:06Z
+var NEWS_FETCHED_AT="2026-12-10T19:30:06Z";
 var GPU_NEWS=[
+  {
+    "title": "建信期货-每日观点2026/12/10",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzM3UFR0RkZ6dXZLRndpeHZLUkYtaXpOekt5Nk5jdTlQUUR6VERRMkpEVDk1R2tpYXRoZHpkdkJLUk9vY01mcmpjRmRzNTBaY3RyNTMzb3d5NllTcnYtOTRyZFZlclpiNGJ6bGdnV3dvdGFFeW5tNm02aFlBVWhDRHc1ckVjbFlOS3hzVXV3?oc=5",
+    "published": "2026-12-10",
+    "summary": "建信期货-每日观点2026/12/10&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1% | 今夜看点",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lRVRXeWFsNmN2X2VEUENuajc2ZUNpb0pyUWRUYktpMVFPOGd0ekhsSWxVTUkxN1VHOGZhVGtacWRRb25pNHd1ZEpYMk1OUWE4WU04YU9yNVloMmZtT0l6Y0JIcWRDNzlMMndjRmttSU9YdTY0TkVDdA?oc=5",
+    "published": "2026-12-10",
+    "summary": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1% | 今夜看点&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjlBb0ZvV2lhSURvSEhPN2lKZXctQXpIYXhrc3F1cmp4TmNBUjlVSjZOeEpwOFgtWVU1LUdkVEtnVEdwN3FSQXpPSXFEaVA5WllvM0d5R0J1TDJYSEpKdktVay12ZjNnZms3bG90c3FDMUVwNEQwYWp5ekg1MmtULUJENWx6UnR1aWZKRGw0dXpLcnd2bGtOUl9QbFc?oc=5",
+    "published": "2026-12-10",
+    "summary": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
     "source": "36氪",
@@ -440,42 +467,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGQ0ajR3dE1zOEVBaTVES1JuQzlXanZiVExnVTd1QXdzZG0yNzRuYTlWYmJBUW5WdGlwbWMwTHFQclRFcEQ5ckN4WnJUb0pWcC1OakUxSVBSNGQ2dm5weDVFRnJ3UGJCRU83SE1qaVlkWFBNZHBScnBtOG1QLVZzVHhKOWZSSldFTXJmNU83NnNGdjJl?oc=5",
     "published": "2026-11-23",
     "summary": "“黑色星期五”后的市场分化：纳指期货抢跑、新兴市场近乎抹去全年涨幅、韩国存储双雄领跌亚洲科技股&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "完成三轮融资，99后创业者用AI重新定义投资交易｜36氪首发",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4081907649942408?f=rss",
-    "published": "2026-11-23",
-    "summary": "初见李不白，很难立刻把他和一家完成三轮融资的AI创业公司创始人联系起来。\n  他常年穿着公司的工服，春夏是短袖、卫衣，到了秋冬，觉得衣服不够穿了，就让公司再做一批外套。背着的也是一个旧双肩包。这个背包，他从高中一直背到现在。对他来说，它不只是一件用了很多年的旧物，也承载着过去那些不太容易的日子。每次看到它，都会提醒自己保持谨慎思考、独立判断，做好风险控制，同时也要在机会出现时敢于抓住。\n  李不白是重庆人，喜欢熊猫，也和很多二十多岁的年轻人一样，喜欢超级英雄，尤其是钢铁侠。PandaAI的Logo就是他自己设计的：把熊猫和钢铁侠头盔结合在一起。这个名字和形象也藏着他对产品的想象——像钢铁侠身边的Jarvis一样，为交易者做一个AI智能管家。而现在，用户在PandaAI里，可以用自然语言提出一个投资研究问题。平台内嵌的模型可以调用数据、代码和回测工具，协助分析数据、研究指标、验证策略。但最后怎么判断、怎么交易，仍由用户自己决定。\n  01 从交易到科普：让更多人看懂量化\n  99年出生的李不白，20岁便进入量化私募行业，曾参与管理规模超过10亿元的资金。最初选择交易，并不完全出于对金融行",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
-    ]
-  },
-  {
-    "title": "WISE2026「具身智能&文商旅」分会场议程公布",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4082051861451648?f=rss",
-    "published": "2026-11-23",
-    "summary": "机器人会跳舞、端咖啡、做导览，具身智能有了被看见的方式。\n  但对文商旅行业来说，真正值得讨论的不是机器人还能展示什么，而是当它进入购物中心、酒店与文旅空间后，怎样嵌入日常运营、创造持续价值，并与人、数据和规则长期共处。\n  11月26日，WISE2026「具身智能&amp;文商旅」分会场将在北京亦庄·国家信创园会议中心举行。以“文商旅的‘赛博场景’：具身智能激活新消费赛道”为主题，邀请场景运营方、具身智能企业、金融机构与法律服务机构，共同讨论技术从原型走向商业现场的关键一步。\n  上午议程将从规则与场景切入。\n  《2026中国具身智能产业法律与合规白皮书》将在现场发布；执惠集团刘照慧、珠海万达赵子乾、银河通用机器人赵于莉等嘉宾，将分别从文旅、购物中心和商超场景出发，讨论航天科技如何进入文商旅、机器人怎样参与商业运营，以及具身大模型能否成为商超的“通用大脑”。“场景为王”圆桌还将进一步拆解技术落地中的现实机遇与困境。\n  下午，讨论将从“如何进入”推进到“怎样留下”。\n  机器人如何与人共生并持续创造商业价值？一台机器人能否承担“两班倒”的工作？金融服务如何支持产业成长？围绕“长效运",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh",
-    "images": [
-      "data:;base64,="
-    ]
-  },
-  {
-    "title": "新浪财经_金融信息服务商",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PS3Z1VFAxaDRraFNaWUF2OUE4a1FsZEZlV2NoYi1YcFVQWXFIRF9FWUVVYnRlbHFVYjBlVE9fUkZwdw?oc=5",
-    "published": "2026-11-22",
-    "summary": "新浪财经_金融信息服务商&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh",
     "images": [
