@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-09T10:58:37Z
-var NEWS_FETCHED_AT="2026-12-09T10:58:37Z";
+// 生成:2026-12-10T02:50:55Z
+var NEWS_FETCHED_AT="2026-12-10T02:50:55Z";
 var GPU_NEWS=[
   {
     "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
@@ -36,6 +36,15 @@ var GPU_NEWS=[
     "published": "2026-12-05",
     "summary": "作者｜贺哲馨\n  编辑｜乔芊\n  寒潮中的另类\n  2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。\n  Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。\n  相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshmark在持续亏损后被韩国科技巨头Naver收购。仍在上市的时尚公司，多数市值远低于上市时的估值。据麦肯锡统计，2018年以后上市的服装、时尚和奢侈品公司，上市一年后股价平均下跌40%。\n  时尚公司为了上市多多少少会讲一些科技故事，但Reformation不走这一条路（除非你认为试衣间里那台辅助点单的屏幕是什么高科技）。投资者看好它，一部分原因是Reformation完美切中了一部分曾经奢侈品顾客的需求。按照管理层的说法，品牌的典型客户是年收入10万美元（约合人民币67万元）以上、25-50岁之间的中产女性。\n  另一部分原因是，Ref",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "新湖期货董事长陈清为“申城论剑·第十八届衍生品对冲投资论坛”作致辞",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWlhldG12LW9iV25CbkhJbDR4R1JHbnZzMFZqYXNxaUpfNExxakpFUndqelYwOTczY0tqTUNjZW1DWDhyWHE0ZXM5OGtJdUp6LTZNUEFKV0VkMnU3Wkt0N1ZXTDZyRUw0TTJlWWtDM1hVaVRhdjBld1EtOG9NWUYwcEJwNmpITXZONjRCS3ZR?oc=5",
+    "published": "2026-12-04",
+    "summary": "新湖期货董事长陈清为“申城论剑·第十八届衍生品对冲投资论坛”作致辞&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -467,18 +476,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PS3Z1VFAxaDRraFNaWUF2OUE4a1FsZEZlV2NoYi1YcFVQWXFIRF9FWUVVYnRlbHFVYjBlVE9fUkZwdw?oc=5",
     "published": "2026-11-22",
     "summary": "新浪财经_金融信息服务商&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "布伦特和纽约轻质原油期货收高，一周分别跌3.4%和5.2%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wcEU1MkdOZVg3ZU50QlhGODcxOWxiRUZncHhVRUdTTVFRdmxJUFJqMkJ2NVhRM09IUHRtSmx3S1F0UzJaZV9IOTRBWmR3ZUU5UjZJWjI4OGpXWWR5aGdmTWU4Q0phbzFxOU1NVDlEeU9HM1lIQXVBRg?oc=5",
-    "published": "2026-11-21",
-    "summary": "布伦特和纽约轻质原油期货收高，一周分别跌3.4%和5.2%&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh",
     "images": [
