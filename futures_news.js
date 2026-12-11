@@ -1,7 +1,56 @@
 // GPU算力期货新闻
-// 生成:2026-12-10T19:30:06Z
-var NEWS_FETCHED_AT="2026-12-10T19:30:06Z";
+// 生成:2026-12-11T10:07:08Z
+var NEWS_FETCHED_AT="2026-12-11T10:07:08Z";
 var GPU_NEWS=[
+  {
+    "title": "国泰君安期货：20天第三次跌超7%，白银又怎么了？",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFNkdXQxcFF3NXNENktfVUswVEFTanpDV21QbWVsLWd6RFFEZ1psZXRBTURQQlR2Ym4xQWRsMG5WMS1jZU1jc1FpOW8wQzZQbmFKY3pVUnhRQUNtZXI0LTdQTkZybFdJRm9yM1VSWmJUWnNpenlRNVhJM1M1d1ZGaWphbmFzcVZHSVE?oc=5",
+    "published": "2026-12-11",
+    "summary": "国泰君安期货：20天第三次跌超7%，白银又怎么了？&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "8点1氪丨大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4107078437308163?f=rss",
+    "published": "2026-12-11",
+    "summary": "今日热点导览\n  贾跃亭现金薪酬降低至美国加州最低工资标准\n  摩根大通成立AI实验室，开发用于金融市场的“基础模型”\n  Kimi将发首款Flash模型，能用国产芯片推理\n  英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元\n  王兴兴称非常看好太空算力，太空算力让人类变成星际文明\n  TOP3大新闻\n  大众汽车员工主动离职奖36万元，目标裁员10万人\n  大众汽车集团在德国推出“冲刺奖金”。据悉，该奖金针对的是生产岗位以外的白领，只要在2027年2月28日前签下自愿离职协议，除了原有补偿，最高还能再拿5万欧元税前奖金（约合36.3万元）。若2月底之后再签，这笔奖励的上限就降到2.5万欧元，约合18.2万元。计划执行到2027年6月30日，金额按收入水平和司龄核算，集团另设了内部保密查询平台，员工可以自己先查条件。\n  周二晚间大众公布，德国大众、奥迪品牌约7500人启动遣散，另有8000人进入部分退休，合计1.55万人，今年为此计提约35亿欧元。据报道，监事会已把裁员目标从5万人翻倍到10万人，车型产品线砍掉一半。资金缺口还得从别处找。大众同时下调全年指引：销售额从约3",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "数字游牧 2.0时代，一个人是起点，一群人才是答案",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4107441482991362?f=rss",
+    "published": "2026-12-11",
+    "summary": "在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。\n  他们有一个共同的名字：数字游民。智联招聘与清华大学社会科学学院联合发布的《2026中国数字游民发展报告》显示，我国数字游民群体规模已突破800万人，同比增长32%，其中90后、00后占了七成多。这种“只工作不上班”的生存模式，正在彻底颠覆传统的雇佣逻辑。当 AI 将技术门槛拉平，行业认知、用户洞察与审美等高维能力，反而成了最贵的资产。正因如此，数字游民区别于常规的数字劳动形态，自由独立、自主驱动是它天生就有的底色。\n  可真正走过这段路的人才知道，难题往往不在一个人怎么干活。没有同事可以随手拉来头脑风暴，没有前辈可以请教，踩过的坑无人提醒，做成的事也没有及时的正反馈。自由给了全部的时间与空间，却也悄悄拿走了熟悉的参照系——当一个人把日子过得足够流动，“我到底想要什么样的生活、我又是谁”，反而成了必须一次次回答的问题。\n  ",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "篮球也能炒期货？全球首款NBA指数期货重磅登场！",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3Rhd2h3UHI0M2w4dmNzRFBZb01wdDZ5eno0LTNUcEVvMFRnTTlNM1E3Y0ZxR2x6QTBpWDVQY3drdHh4dUt2bWpVUl9nb2NBLVgtSnlFOGlEWXdtTURtU2tNVjdwWWhKMld3bTNlTzBaTmZSU1F6UXRpRmttSi1OQXdBSzRJS2xkQ2pMWA?oc=5",
+    "published": "2026-12-10",
+    "summary": "篮球也能炒期货？全球首款NBA指数期货重磅登场！&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+    "published": "2026-12-10",
+    "summary": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+    "full_text": "Nvidia and its chief executive, Jensen Huang, became exemplars of the rise of the A.I. industry, leading the stock market to new heights in recent years.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
   {
     "title": "建信期货-每日观点2026/12/10",
     "source": "新浪财经",
@@ -36,6 +85,15 @@ var GPU_NEWS=[
     "published": "2026-12-09",
     "summary": "今日热点导览\n  李斌曾公开支持小鹏智驾收费，称智驾收费是必要商业方式\n  英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通\n  千寻智能全球开源Spirit v1.8\n  A股又见“大肉签”，中一签最高赚超20万元\n  字节跳动组织调整，打造以产品技术驱动的职能型组织\n  TOP3大新闻\n  马斯克将向在美遇袭身亡的中国公民梁杰财捐款\n  近日，中国公民梁杰财在美国纽约遭围殴，最终不治身亡。当地许多人为梁杰财捐款，美国首富、特斯拉CEO马斯克也表示会捐款。\n  全球最大加密货币交易所币安创始人赵长鹏12月8日凌晨发文表示，已向梁杰财捐款。“梁杰财本应平安回到家中。我以他的名义进行捐款，旨在支持他生前所供养的家人——他的妻子、11岁的儿子以及75岁的母亲。同时，我希望那些应对他的死亡负有责任的人能受到应有的严惩。”马斯克在赵长鹏的帖子下面回复说：“我也会捐款的。”（凤凰新闻）\n  英伟达股东就黄仁勋复职起诉董事会\n  据彭博社12月7日报道，英伟达投资者罗布·詹尼斯（Rob Jennis）已在特拉华州衡平法院起诉该公司董事会，指控董事们违反受托责任——在黄仁勋辞职仅11天后便",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "国债期货盘初多数上涨，30年期主力合约涨0.22%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zZXBhSERIcU5LTUJBRDNOZFZtbV96Y082QWlpTjlpRWpxZkZyTGtCOTEzUTEtdUI5V3pGdTFZc2cyUjVxamE4RGUybWxxc0Z6X0FlMHZ5cFVSb0JMaTVIYlNjN0tmTU95M0FUdWIzM0R4SkRNYVlSSg?oc=5",
+    "published": "2026-12-08",
+    "summary": "国债期货盘初多数上涨，30年期主力合约涨0.22%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -409,68 +467,5 @@ var GPU_NEWS=[
     "summary": "期货监控中心：保险机构期货市场资金规模年内增幅超100%&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
-  },
-  {
-    "title": "美国国债期货下跌 美股大涨提振风险情绪",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmhaQmVGaEFlWlNfX3lyNXd5Sm04b3Y0eURwWTFzZTVmRlA0WWpIQkZZZ3lBZVo2TDJVUzZ6bkxZMkFZa3ZCOFNFdFZqYWZOeHBEV0FZNVA1WWRON2I0MkRmdjc2ZG9NMnJkTHFqR0Q2WnZwd2J3TVFGVmVUMUdVTVpDTHpZd05NSW5LdF9VUDU4MGJhV3JUNWJtLW0?oc=5",
-    "published": "2026-11-23",
-    "summary": "美国国债期货下跌 美股大涨提振风险情绪&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "两倍做多波动率指数期货ETF收跌27.81%，成交额2.16亿美元",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORUpMS0xfeDd6M0ZwWjQ0RS1uVEN6XzBna08zZE9MRnVZTDBaVm1faXh0aGpBS0tUaXdTclJha2VKZmFURU41VHBza3NHLWhTYnJ1NlVFVVgwVE1yYWpnWVlWUnZ5b2dQTkdmeTFEMU92MUJMZl82cVFEbUZCVm9JVjFGYnFuWHRHVEpBM3JB?oc=5",
-    "published": "2026-11-23",
-    "summary": "两倍做多波动率指数期货ETF收跌27.81%，成交额2.16亿美元&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "华夏饲料豆粕期货ETF(159985)已连续60日获得资金净申购，区间净流入额1.62亿元",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUJuTWlQQlktU0lhNXNJdFJ5aG5oVzhjN0VUUTZIbC1mUTB1LURSc01EcE1memZsMmo2OHVndm5hNmpCLVItRThBT1VMeGZRNXpPdXU0WEM5RlVKdUlSQmRLV2NzQWQ5ZHhELUJfRnQyblJ3VUNLWHUyRUxFbTZVWTN3MDJWZ09lNk5wV21iZnozc0hoTWpWWE9DVQ?oc=5",
-    "published": "2026-11-23",
-    "summary": "华夏饲料豆粕期货ETF(159985)已连续60日获得资金净申购，区间净流入额1.62亿元&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "巴西天气不均影响作物，大豆期货连续上涨",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0J4OFc5d09Bd0VQNlo0OHpiZ2FDTnJVNFJkVENSSzAtNWhmVjUwZjdMY2hBUjJnVWpCcXg4ZXl3UVhVMVFEbGtwRE9zand0dVBnV3lzcGRPRlFjZXB6aUZhN0pwVWVOZWdDTG9KRDhlcVhmVUdPbzdGOVdkRFpSbThURm9ZZ2U5QVNqZjFsNHdIR2N0RW90cTdxOHc?oc=5",
-    "published": "2026-11-23",
-    "summary": "巴西天气不均影响作物，大豆期货连续上涨&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "财中ETF风向标｜纳指期货盘前高开，A股稳市新政三箭齐发｜人工智能早参",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtxVXJnbEVDbWx1RGdaV1hwSmlEMEtNaGxDSVQxMWZlSzNkLVAyVDZLQVdGejZKTV9RbjYzeUJPWmNJYkdxZzRZTlRVdVJpb28taU81X3dWVUFhMHduSzdwRzlvYzhQVUh5NWdxVTBWYURyZmwxQUFNWi1MY0JFdg?oc=5",
-    "published": "2026-11-23",
-    "summary": "财中ETF风向标｜纳指期货盘前高开，A股稳市新政三箭齐发｜人工智能早参&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
-  },
-  {
-    "title": "“黑色星期五”后的市场分化：纳指期货抢跑、新兴市场近乎抹去全年涨幅、韩国存储双雄领跌亚洲科技股",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGQ0ajR3dE1zOEVBaTVES1JuQzlXanZiVExnVTd1QXdzZG0yNzRuYTlWYmJBUW5WdGlwbWMwTHFQclRFcEQ5ckN4WnJUb0pWcC1OakUxSVBSNGQ2dm5weDVFRnJ3UGJCRU83SE1qaVlkWFBNZHBScnBtOG1QLVZzVHhKOWZSSldFTXJmNU83NnNGdjJl?oc=5",
-    "published": "2026-11-23",
-    "summary": "“黑色星期五”后的市场分化：纳指期货抢跑、新兴市场近乎抹去全年涨幅、韩国存储双雄领跌亚洲科技股&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh",
-    "images": [
-      "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    ]
   }
 ];
