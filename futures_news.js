@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-12-12T05:44:43Z
-var NEWS_FETCHED_AT="2026-12-12T05:44:43Z";
+// 生成:2026-12-12T23:58:05Z
+var NEWS_FETCHED_AT="2026-12-12T23:58:05Z";
 var GPU_NEWS=[
+  {
+    "title": "光大期货：12月11日金融日报",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXM3d1YzSGhOSkxZbzlnMUNvRDZWcmlScWhEdzVTa0dyQW9VM283WVFRX0lqam5XZm9ERWVZSHgwSDZfckRsTU9qcGNWLUNKZGV3MTRWWEZzSjNqYzJHamV3c1o4Z0QzWXFib0dPRmI2S0w5ZjFwN1pmeVlleVp0eVI5R295Z0tDTTlQeA?oc=5",
+    "published": "2026-12-11",
+    "summary": "光大期货：12月11日金融日报&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "中国水利电力质量管理协会特聘高级专家黄杰夫出席FIA亚洲年会——中国绿色算力期货有望提供公开透明的价格信号",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1pCS3JodGczdXF6U0Q0TEpYc2RJOGloMmhBempJb29janR2ZTNwdG5xTzJpSVZ0WVpaNFR6Z3VzUm5tNVc1aDJPNHBLQnU1SnhXdUoxaFdDblczNUltV25kYmJZRDB5bzBwdlowWlYtQk5XRlpZY0RtLWVpdzRJRHhkYzM2UzA?oc=5",
+    "published": "2026-12-11",
+    "summary": "中国水利电力质量管理协会特聘高级专家黄杰夫出席FIA亚洲年会——中国绿色算力期货有望提供公开透明的价格信号&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "国债期货新合约上市通知",
     "source": "新浪财经",
@@ -36,6 +54,24 @@ var GPU_NEWS=[
     "published": "2026-12-11",
     "summary": "在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。\n  他们有一个共同的名字：数字游民。智联招聘与清华大学社会科学学院联合发布的《2026中国数字游民发展报告》显示，我国数字游民群体规模已突破800万人，同比增长32%，其中90后、00后占了七成多。这种“只工作不上班”的生存模式，正在彻底颠覆传统的雇佣逻辑。当 AI 将技术门槛拉平，行业认知、用户洞察与审美等高维能力，反而成了最贵的资产。正因如此，数字游民区别于常规的数字劳动形态，自由独立、自主驱动是它天生就有的底色。\n  可真正走过这段路的人才知道，难题往往不在一个人怎么干活。没有同事可以随手拉来头脑风暴，没有前辈可以请教，踩过的坑无人提醒，做成的事也没有及时的正反馈。自由给了全部的时间与空间，却也悄悄拿走了熟悉的参照系——当一个人把日子过得足够流动，“我到底想要什么样的生活、我又是谁”，反而成了必须一次次回答的问题。\n  ",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "NYMEX 1月汽油期货收报2.4785美元/加仑",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0FGX0k4UkprTWgtTFR4eWFFdi10ODZiTlE0YmZFR1JfZU5zZldhQXRsVENtbTA5bEJfam9lUzlDNVR4b2NVVHFkVEt0Z3ZSR01Ca25LVHY3aDF0ZDZmQ2w0NFR2UnpYSnVxYUVaTmFmTTlhcjBOZWZDbTZ2RUtzZVljYTFaRkE?oc=5",
+    "published": "2026-12-10",
+    "summary": "NYMEX 1月汽油期货收报2.4785美元/加仑&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU25GZUwwUVRGRi1ueF9teDE0NjBlaWttd0xESUxPZFd3dTJIRDI3NzFRa0FWR0ZZTXJfZGt5dDZqZlgwOTJ3aDVqbk9PbEZrVDNhajhsUzBDY2FlWGZ6Vm5xVVBuc3FPbVR6bWlyNzg1Y3F1N3g1LV9VYTJhb19oalcxSUZKQWc?oc=5",
+    "published": "2026-12-10",
+    "summary": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -429,42 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10dTUtbC1rVjBqRHpCR09oeldrSS1KSUxmck1qcG41ZWNfeEs5VnF6VGpDLVdIVGlwV3N0NkVka0VhVkZObktYMFJ5YVctal8tOTdSRWtZTUJ1RGVnWlEwSTJuRFM0ZkNvTmZ5Si1OcXlkaWhVeFRmaA?oc=5",
     "published": "2026-11-24",
     "summary": "美股盘前：纳指期货跌幅迅速扩大至1%，芯片股普跌，英伟达、SK海力士、闪迪、英特尔集体下跌&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "AI交易疑虑再起，美股股指期货跌幅 扩大",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbktzUkhDY1UtbEwzZUFHQkpJZDR4bndxMnEzQmFuU1dwNHJqR2tqZEhEaE1wLWN0cGl1V0dtWGFlT1ZvYS1INktmT3gzS042SldkV2VWNlJOaUE2eXRRRWs2NDUxT0R0TGNUb0Q0X2RleVQ1OC1IMmtiZDFKdVdRUA?oc=5",
-    "published": "2026-11-24",
-    "summary": "AI交易疑虑再起，美股股指期货跌幅 扩大&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "最前线丨联想擎天发布敦煌城市超级智能体，统一多模态交互入口",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4083749704116616?f=rss",
-    "published": "2026-11-24",
-    "summary": "图源/企业\n  作者丨欧雪\n  编辑丨袁斯来\n  智慧城市的概念演进多年后，行业对其评价标准正在发生变化。\n  过去十年，以“城市大脑”为代表的3.0阶段主要解决的是数据汇聚与可视化呈现，核心逻辑是“建平台、接数据、做看板”。但这种模式在落地中暴露出明显的结构性缺陷：各委办局的业务系统依然垂直孤立，AI能力被封装在一个个具体应用里，城市管理者面对跨域问题时，仍需人工在不同系统间协调。也就是说，所谓的“智慧”，更多停留在感知层，而非决策执行层。\n  11月20日，联想与敦煌联合发布的城市超级智能体，以及同期联想与IDC联合出品的《城市超级智能体白皮书》，为行业提供了一个观察智慧城市4.0落地路径的样本。\n  其中，IDC在报告中预测，到2027年中国70%的城市将在各系统与数据中部署AI智能体。这指向了一个行业共识：AI的角色正从辅助观察向代理执行迁移。\n  当前，城市AI落地其实主要存在两个关键堵点。\n  一是AI应用体系的碎片化。各地智慧城市项目长期采用“一场景一采购”模式，文旅、交通、安防各自建设系统，彼此不共享记忆与技能，财政资金反复投入而数据资产沉淀在各自服务器中。\n  二是算",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "从SFF看下一代支付：技术之外，信任才是核心变量",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4082408874185606?f=rss",
-    "published": "2026-11-24",
-    "summary": "作者｜王晗玉\n  编辑｜张帆\n  &nbsp;\n  当人工智能从辅助工具进化到可以代为生成指令、发起采购，商业交易的因果链条正被重新改写。\n  据机构预测，到2030年，智能体有望介入全球规模3-5万亿美元的消费商业活动。但技术向前演进的同时，身份核验、授权边界、纠纷定责等信任短板，成为横在产业规模化面前的现实阻碍。\n  作为亚太金融科技的风向标，每年的新加坡金融科技节（Singapore FinTech Festival，简称 SFF）是观察行业前沿重要的窗口。今年SFF，智能体商业不再只是概念探讨，而集体走出演示沙盘，向真实的消费者与企业交易场景渗透。\n  \n  本届SFF万事达卡展台\n  与此同时，面向小微经营者的普惠数字收款方案、跨市场协同的技术研发模式，也成为行业讨论的焦点。智能体商业加速落地之下，整个支付产业正在重新思考：行业需要构建怎样的底层能力，才能适配下一代商业的需求。\n  智能体交易，卡点不在技术在可信\n  今年SFF大会上，智能体商业是贯穿全场的核心话题。\n  多家展台搭建的体验场景，直观展示AI、数据、身份、支付如何共同驱动智能经济，包含智能体支付方案、AI驱动",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "WTI原油期货跌幅扩大至2%，报81.699美元/桶",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kaURHQk5pUFFjdy1OSks5eDFxQUFXemd1VmVPYmlYNkhUaE9wd2RYM3h3c25YQkM1Y2lrRmpmRmlfQXhsRl90bFc1RUkwRHNpeTk2dmt5UWRMSUtKS21hcXdocVd2OW14Ylp0V0M3ZnE4UDl1V24wcw?oc=5",
-    "published": "2026-11-23",
-    "summary": "WTI原油期货跌幅扩大至2%，报81.699美元/桶&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
