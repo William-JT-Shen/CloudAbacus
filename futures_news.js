@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-11T10:07:08Z
-var NEWS_FETCHED_AT="2026-12-11T10:07:08Z";
+// 生成:2026-12-12T05:44:43Z
+var NEWS_FETCHED_AT="2026-12-12T05:44:43Z";
 var GPU_NEWS=[
+  {
+    "title": "国债期货新合约上市通知",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2d2dmtBTFZ4b21NY2U5VUhlYlZKMTQyQl9HUWVkQU5SYlFDalphZFZYc3FNMVZwN0V0cC1EWDFZWW0wcTQ4cFFMYWZQOXFqOGF2bUNuNEZDdHpNQ0FOY29FZmlmT2tTNmhVSTBNZHhVbG45bE1BMkJ6Z1g4U2g1dXJ4a1FqR0dTWWc?oc=5",
+    "published": "2026-12-11",
+    "summary": "国债期货新合约上市通知&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "国泰君安期货：20天第三次跌超7%，白银又怎么了？",
     "source": "新浪财经",
@@ -456,15 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kaURHQk5pUFFjdy1OSks5eDFxQUFXemd1VmVPYmlYNkhUaE9wd2RYM3h3c25YQkM1Y2lrRmpmRmlfQXhsRl90bFc1RUkwRHNpeTk2dmt5UWRMSUtKS21hcXdocVd2OW14Ylp0V0M3ZnE4UDl1V24wcw?oc=5",
     "published": "2026-11-23",
     "summary": "WTI原油期货跌幅扩大至2%，报81.699美元/桶&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "期货监控中心：保险机构期货市场资金规模年内增幅超100%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGgtelpIRVIxZVNZenhDWW1mUkJUYlBuOWdhSGpwUk9XQUI3bjZ6WEdyNmQ1ejVHX0VCMlRnbzAySXlvRlJteEdHekFCYnpueHFtV1FWWmNOcmhLczdzMkpJWlAtZnhXdE5aWHQ2UWs5TV9BMEZaWlpDaDQ3YmRXeG5MZl9yNTVRY1FRSW5pMkFqWUpHRmQwUGVYU3JfdU1pa0E?oc=5",
-    "published": "2026-11-23",
-    "summary": "期货监控中心：保险机构期货市场资金规模年内增幅超100%&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
