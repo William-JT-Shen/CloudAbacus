@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-12-14T06:19:28Z
-var NEWS_FETCHED_AT="2026-12-14T06:19:28Z";
+// 生成:2026-12-15T04:54:53Z
+var NEWS_FETCHED_AT="2026-12-15T04:54:53Z";
 var GPU_NEWS=[
+  {
+    "title": "想炒期货，第一步先装什么APP？2026年新手入门顺序指南",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW4zNTlwQlFycFJrb0Q3VjVuRExNcGxYNWRod1ZQMUdBMmZTOG1jcktHZ3BkTHVMVk1Oa0lhbXpBX3p4QVJfZjVENmYyVnRrYWQzWTI3Rl9reXk4cU9pQlcxQXZpYzFCd0djUjB6dHJNV19IVmNXdENBRlUxSmNDb1dDV1dHUmJVbXc?oc=5",
+    "published": "2026-12-14",
+    "summary": "想炒期货，第一步先装什么APP？2026年新手入门顺序指南&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "关于就期货公司业务回归配套规则修订公开征求意见的通知",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdzI0VWYxNkxWSnJQdU1qck5QMjd2Mmp2OHhELW5WRTJHaGczbXlmSVRTUTlTM1k0RWpoclV3bElJUE9aUTl0MUV2RWYwTHdOSVFXR0JjWEdzSDE4NHVabVV6M2RhTUZGeUdZNy13Q1REUXBLaXlJQk9iNW5CaUZqMzVPa3dfWDFKZEE?oc=5",
+    "published": "2026-12-11",
+    "summary": "关于就期货公司业务回归配套规则修订公开征求意见的通知&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "光大期货：12月11日金融日报",
     "source": "新浪财经",
@@ -447,24 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa21xbGFvcVFjV0JGclNuRG53d18wN0pEM0dWN1U4SFpxd2xaOUdzZzVnUEZ0RUhLeEU0Y1dRUVJLY01oNkJXMXZNbjRVODRvVFBGNWt3eng1T0RrWWhmSjNsT0R3Qzg3cXpBaFplSGZUMUg5LWtzTUozMU5GTnRwY3F3NU9mbWU5SllfTA?oc=5",
     "published": "2026-11-24",
     "summary": "今日美国棉花期货最新行情查询（2026年11月24日）&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "盘前：黄仁勋回归行情仅维持一天？纳指期货跌1.44%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR3ltN3V0R2RMalJOeTl6MFU1ODhPTmFja3hqQ016SnFBTHVpbmNVVUdRLS1rMzJZU0pDWlRIZ2xqSHZRMTZTQmVVRWEzc3JqQ1FFbEFuOTdOTVdiajhLYjNuUXVQaDNLOVN2TU0xV295RmN3Y0ZhZUVkSldnWkJFLUMyN1Vlcmc?oc=5",
-    "published": "2026-11-24",
-    "summary": "盘前：黄仁勋回归行情仅维持一天？纳指期货跌1.44%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "美股盘前：纳指期货跌幅迅速扩大至1%，芯片股普跌，英伟达、SK海力士、闪迪、英特尔集体下跌",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10dTUtbC1rVjBqRHpCR09oeldrSS1KSUxmck1qcG41ZWNfeEs5VnF6VGpDLVdIVGlwV3N0NkVka0VhVkZObktYMFJ5YVctal8tOTdSRWtZTUJ1RGVnWlEwSTJuRFM0ZkNvTmZ5Si1OcXlkaWhVeFRmaA?oc=5",
-    "published": "2026-11-24",
-    "summary": "美股盘前：纳指期货跌幅迅速扩大至1%，芯片股普跌，英伟达、SK海力士、闪迪、英特尔集体下跌&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
