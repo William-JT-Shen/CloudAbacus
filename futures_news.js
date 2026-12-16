@@ -1,7 +1,34 @@
 // GPU算力期货新闻
-// 生成:2026-12-16T03:40:26Z
-var NEWS_FETCHED_AT="2026-12-16T03:40:26Z";
+// 生成:2026-12-16T15:17:18Z
+var NEWS_FETCHED_AT="2026-12-16T15:17:18Z";
 var GPU_NEWS=[
+  {
+    "title": "广金期货重点品种资金流向与基差日报 20261215",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUU5NjhwWGNFMzhwR003eVYwNHgtZ3hxZ1JxWHE2aEQtZ0NRMk1seTdCOHJyUGVyNmZsQXBid1dJSE0xT0E5b3ZIbE9rSU5xMndhd1Y1N2hhWWZQUFdBTkpHLUt0OXQ0bnpqUmhiT2ZsZGlteGtINjBUd0ExejRYZFBtVUlNZWNQN3djcHlR?oc=5",
+    "published": "2026-12-16",
+    "summary": "广金期货重点品种资金流向与基差日报 20261215&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3VTQkdPdUYwSDZUUTZPSklMZFMzWU1xMGdieGJhVk9wWGFRaTBHME9aRzBCX25iUW42ejhESGdwaGdqa3dYeTFrLUZtRGlPZ1h4M19KYm1BVGZzRW1XbkFoTUN6Z1hZWGhITVIwcG9yWFVfVEZqaktvTVA5U2NpTERySjlTZ0IxODRaMQ?oc=5",
+    "published": "2026-12-16",
+    "summary": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "瓶片期货交易手续费怎么收取",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDRuVVdrSm9jUHBZeDdYREpLa19oZ1dOZG5QaXA1MV9uUVY2TlByTDhNSmdLV3RvTkktWUNDcXFTWGpZUlVIa05IandQa2p1X3RmUllCdV85cGU1aHhseHBRLS1QbnJxQzNlYW1GcEwtU1h3MkIwWXlDazM4LUFKV0V6RHBaZkxBd2JVeQ?oc=5",
+    "published": "2026-12-16",
+    "summary": "瓶片期货交易手续费怎么收取&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "美股盘前丨股指期货齐涨 甲骨文盘前涨超6%",
     "source": "新浪财经",
@@ -438,33 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2xCVFBJZENyamkya1F0eTVCSVktdExERS1tbzBQclVvTVVYY0dDRVBxMjlfaV90Y19PclFvSldGYWRyNXlLMVVqd3IzSzhaeTVucHR5NWZLYjJ3TmczYWxnbkxIU2RtLW43NTlQN1JDUlpOSFlxWVlOYXIxUEt4VA?oc=5",
     "published": "2026-11-27",
     "summary": "纳指期货涨超1%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "一般金属及矿石股走强 铁矿石期货盘中涨1.68%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3p0VDR3QmJ6Q3R2cXJVeWY3TUhOdFUzdzVIVmlUYkM4M29RZWZoTFNDSnVtbzZWR0VWdEVscHpXa0otdEl3NmNVUVNlenFvSlpoc1lDUXdSTldFNzhtekR6d1NDZG1CVHlVQUlfd1Q0eWZ6UUREdUZ6bVI1SDV1Sg?oc=5",
-    "published": "2026-11-26",
-    "summary": "一般金属及矿石股走强 铁矿石期货盘中涨1.68%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "气温转凉带动需求边际回暖 鸡蛋期货震荡上行",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejlRc0R3bW14SGZPYmNIeElISjk2UFFGYjJwUkFfOWVBQ1FyakRBN1FTNlZrSlQ2ME9DRFNGbldkT0R5T1FMTkFlZ0lTWUdVWmY1V2hzbFd0NHZ6OEw4bGdmeUpBdkhGQ1dDYTZTQkVGa1VfN3ZMZjBqZ2NKNFd4czVjeUVGcEl2R2wyOA?oc=5",
-    "published": "2026-11-26",
-    "summary": "气温转凉带动需求边际回暖 鸡蛋期货震荡上行&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "集群成势、织网拓局——广东证券期货行业机构出海逐浪前行",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMeURiVC0tVUM1TDJMWTVwRUw0dEtOVmt6WUhQMUEzcVp1OXJGU1BZT1RYekZFY1NPTWt3WUJqRVBGUUFHRmFhVUswVmpBZlk0M285TV8tQlBUVGN4NWRPZlJ4WDlmNDFULUI3Y0JoYXQ2bUx4ODVKZg?oc=5",
-    "published": "2026-11-26",
-    "summary": "集群成势、织网拓局——广东证券期货行业机构出海逐浪前行&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
