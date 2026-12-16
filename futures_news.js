@@ -1,7 +1,43 @@
 // GPU算力期货新闻
-// 生成:2026-12-15T04:54:53Z
-var NEWS_FETCHED_AT="2026-12-15T04:54:53Z";
+// 生成:2026-12-16T03:40:26Z
+var NEWS_FETCHED_AT="2026-12-16T03:40:26Z";
 var GPU_NEWS=[
+  {
+    "title": "美股盘前丨股指期货齐涨 甲骨文盘前涨超6%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hYUdvWml0MVRjdjRBX095bUdVVDRXYWd2SlZwbXp2dUhIdmp1QU1QNnViV3VTNTItaE1HelBOa0lYZlpmVjA4YnNfUDY3TmktQUNTZXBnandSRXRBRVNWbmZqbFI1djBNX2QyRjBSN2ZvZGJ3Y2dJTw?oc=5",
+    "published": "2026-12-15",
+    "summary": "美股盘前丨股指期货齐涨 甲骨文盘前涨超6%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "英伟达放宽头部客户GPU付款条款，美股期货短线同步拉升",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXb0VuZjdHeFcwS0k2T2EyVzk3T05sTGhIY05kRFNnd0M2dHZ1NktVY1NsdnB0N2R6OHEwVjNETWVZQXZsOTNFZkxxRHlFUU54RXBha2Q0U0JvZUFPTzF5SGp0VTlPUmV6aXVpS3FKcjcweXdiZUM3dw?oc=5",
+    "published": "2026-12-15",
+    "summary": "英伟达放宽头部客户GPU付款条款，美股期货短线同步拉升&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "2026期货市场大回顾！发生了哪些大事？触发了哪些年度行情？",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUE2VVVzZUZXR2dQOGVzdEhOakxYbW5SZnpKMkF4MXRrcTR2QzF0eFV2V3lPRW1QNDRHdlhHbDFiRW9FcGw0ZFhHR1NiN04xRzNueVFIMlRON2VWUmx6ZHRReGQ5SVZmMzVKcXdfQUdBRndlcFlUQmh0d3lnX2ZhVWJTbDRNSExVbU9tdg?oc=5",
+    "published": "2026-12-14",
+    "summary": "2026期货市场大回顾！发生了哪些大事？触发了哪些年度行情？&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "广州金控期货市场行情周度报告20261211",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTVVdDJMb3U2amNHX09mTTBIX0w3X3VodVZQN0ZlN0dDWkFhSG9GOE1RaGYySXBneGhqQmNNLUNHbnJkNDl5N0FqbkowbTFmREZSYTItTndZZmtBc0RhaG00aUhIQ2VTUHJZN05MVjBvLTJTYVFjNW1qRUhicVNFUmo3Z0Y3OUNBYmlqeTZR?oc=5",
+    "published": "2026-12-14",
+    "summary": "广州金控期货市场行情周度报告20261211&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "想炒期货，第一步先装什么APP？2026年新手入门顺序指南",
     "source": "新浪财经",
@@ -429,42 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMeURiVC0tVUM1TDJMWTVwRUw0dEtOVmt6WUhQMUEzcVp1OXJGU1BZT1RYekZFY1NPTWt3WUJqRVBGUUFHRmFhVUswVmpBZlk0M285TV8tQlBUVGN4NWRPZlJ4WDlmNDFULUI3Y0JoYXQ2bUx4ODVKZg?oc=5",
     "published": "2026-11-26",
     "summary": "集群成势、织网拓局——广东证券期货行业机构出海逐浪前行&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "美国股指期货上涨 AI股遭抛售后买盘涌现",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzRUekJOdGZOQ0Nvb25zVTR0TFdkb3V0RUlfU2VLeVk2ZjBfbHJrQ3ZrWDB5M2tIQzhBZWJROGEzRS1uSl9iRnl6WVFreUg0QzFCbzlabXBpTDZFYk1IbUM2SXRPN09GRU1tMkU1VlhlRWZEcUJvTzRhYkhsb3RPRXZ5bENPYVk?oc=5",
-    "published": "2026-11-26",
-    "summary": "美国股指期货上涨 AI股遭抛售后买盘涌现&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "黑龙江证监局对大通期货采取责令改正行政监管措施",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05TzdBUXZiUVBSajFoR1Bad1NfN1NWZC1uV25xOTU2ZkxKS0xOLVN5WG5iZ01FNTNkSW5la3ZFZDJpOHZtR29qeURuU29tMW1UZkgyUkNiU29SaGZhaVV5Y05RSGRuZGxBeE84OUVIWm9adTVFN0JPag?oc=5",
-    "published": "2026-11-25",
-    "summary": "黑龙江证监局对大通期货采取责令改正行政监管措施&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "大通期货被黑龙江证监局责令改正",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54Wk9MSjZDOGRsRVphWV94MVJnY3pzMmY1WHBtRzhBR2RHd2kwMno1QmxWcHRLSWUtRDhydXBCU1AzTWNRNHg5UjFIU2tEcHlubE5aN1hSS2kwTXRDb3d2VkhDWWx3Tnd6bG5MTHZaNFllVktaV2lDdA?oc=5",
-    "published": "2026-11-25",
-    "summary": "大通期货被黑龙江证监局责令改正&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "今日美国棉花期货最新行情查询（2026年11月24日）",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa21xbGFvcVFjV0JGclNuRG53d18wN0pEM0dWN1U4SFpxd2xaOUdzZzVnUEZ0RUhLeEU0Y1dRUVJLY01oNkJXMXZNbjRVODRvVFBGNWt3eng1T0RrWWhmSjNsT0R3Qzg3cXpBaFplSGZUMUg5LWtzTUozMU5GTnRwY3F3NU9mbWU5SllfTA?oc=5",
-    "published": "2026-11-24",
-    "summary": "今日美国棉花期货最新行情查询（2026年11月24日）&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
