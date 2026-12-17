@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-17T15:02:03Z
-var NEWS_FETCHED_AT="2026-12-17T15:02:03Z";
+// 生成:2026-12-17T20:29:08Z
+var NEWS_FETCHED_AT="2026-12-17T20:29:08Z";
 var GPU_NEWS=[
+  {
+    "title": "做空波动率指数期货ETF开盘上涨2.92%，报17.65美元",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFB3V3YxV0liRTlTc1FyN0FLQURpTllOY3pNcXl2R3BIVDNEZGZOTGRhUlJFcVRfRHh5c0lobEMyNHI2dVF6QkdnLWlSMWo2N0xzYmFEeDlQbDJNTHRKdGpvMjBtQ2pIX3VvTUM1c1lNQkJURWNRbXY2SmJEVnBvVlN4UllFWlpCVUNjTW5yWFFJTlpD?oc=5",
+    "published": "2026-12-17",
+    "summary": "做空波动率指数期货ETF开盘上涨2.92%，报17.65美元&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人",
     "source": "36氪",
@@ -456,15 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVUo5WVA1Q1hkYmJTcTB2MllOaEEtdDNtSmZYNG4zNWlWU2x0NUkwU3A0WTFBTnU5c0VfQnpXdl81WHFmUUF5MUlGUmIzSHBOd1JlMEdkelgtYnFNdTF0VGJZOVJVOTEteExYQURlN0dockhOQncyQQ?oc=5",
     "published": "2026-11-27",
     "summary": "固态电池核心原料，氢氧化锂期货上市！&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "每日期货短评|20261127",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSW5UZW1JVWdEZWRMbFJBTG5wWXRUWjdCSDFTZmZSeDk2NjN6VEpoVnNES0VTRVdYcnhraXJMWklkS0gzalAwNHQ1eUwxNW1Xa0Y2R3BsTXZWRXh4dlBBNk9RY2tvRVNKVTJHb1dINXl6ZlRBc3UzNzEyVnowcWV1WGZ0ZU43Tl9IUnc?oc=5",
-    "published": "2026-11-27",
-    "summary": "每日期货短评|20261127&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
