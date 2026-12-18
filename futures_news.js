@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-18T04:59:51Z
-var NEWS_FETCHED_AT="2026-12-18T04:59:51Z";
+// 生成:2026-12-18T14:53:46Z
+var NEWS_FETCHED_AT="2026-12-18T14:53:46Z";
 var GPU_NEWS=[
+  {
+    "title": "求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4115772405155332?f=rss",
+    "published": "2026-12-18",
+    "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。\n  本文是这个栏目的第188期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com）&nbsp;\n  一、本月新增\n  1、求购新凯莱老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcjy@36kr.com\n  2、求购月之暗面老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcjy@36kr.com\n  3、求购可灵AI老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcj",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "做空波动率指数期货ETF开盘上涨2.92%，报17.65美元",
     "source": "新浪财经",
@@ -18,6 +27,24 @@ var GPU_NEWS=[
     "published": "2026-12-17",
     "summary": "今日热点导览\n  \n   Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据\n   谷歌：AI覆盖全球超9成就业人口的职业\n   贾跃亭，12.5万美元增持法拉第未来\n   宇树回应用35亿闲置募集资金“理财”\n   保时捷：911永远不会电动化\n   韩国最大加密货币交易所称破解一个比特币密钥需279万亿年\n  \n  TOP 3大新闻\n  红果推“1.9元免广告1天”，每月近60元\n  近期，不少红果用户在App内发现，看短剧时页面会跳出付费免广告新入口，提示“1.9元免广告1天”。如果按单日价格连续购买一个月，免广告成本接近60元。该定价很快在社交平台掀起讨论，有关“红果免广费变回原价谁还看得起”等相关话题持续发酵。对比红果短剧原有的会员套餐，常规免广告月卡定价30元，价格仅为“1.9元免广告1天”叠加30天后的一半。横向对比市面上主流的长视频平台，不少月度会员价格也更低。像爱奇艺、优酷、腾讯等VIP会员单月月卡价多为30元，常规连续包月则普遍为25元左右。（界面新闻）\n  名创优品就“分层社保”问题道歉\n  12月16日，名创优品发布声明，就员工社保问题致歉，具体",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "用什么期货软件进行农产品交易好",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWThvNzVvejY3RS15OC1WQjdfWHVQQ2FzNVZ2RGhiYVdhSVhZSUZkdjhqWFN4YXQ0RkdVQ2FONmN6Q1hWaTJwdWVoZGNlLWpscnNXZFZOM3cyYzc1UUJBVi1BV0pHd1lDZ2lLM0JRRjhvOVhNdXhoT21LVnVvQmhWZzZRYS1OLXRxaDRVZw?oc=5",
+    "published": "2026-12-16",
+    "summary": "用什么期货软件进行农产品交易好&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "光大期货1216热点追踪：鸡蛋盘面深度贴水现货，短期有没有补涨可能？",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHJZY3RKbHQ5ZVFzYWdVOE40aUVydkUwYzNLbTBKQ1hKc2pua05mOGJkWGk4YTdpeXdSVXJ6OXc4SmJ3RTZxQUpnTmRHSmxUSW9Vd0FNbnQwTlptenk2eVVvSDBuek5ZR1dQMlhzdUVCQW9WYjRCUzhIV0tKcXByU3BlcW1MUHZLWWYzaQ?oc=5",
+    "published": "2026-12-16",
+    "summary": "光大期货1216热点追踪：鸡蛋盘面深度贴水现货，短期有没有补涨可能？&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -438,33 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNW1odHduM1RmcFV4UU5tY2pibWxYNXFmVjdlYTItNEJDUnRvU2pUakxmQWtRbGNIZFdvOXZBSzlKUFlGeHNudEhNV3FfUnNVTnZXeTg3X3diRzdvTGVZWnQtRk51ODVfYzRUV2Jkenp4S2lkRy1KRnhqdW1FazNNaVlCbGJjNjFPS0Q1Y0VZQQ?oc=5",
     "published": "2026-11-27",
     "summary": "中国证监会同意瓦楞原纸期货和期权注册&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "期货轻松学丨氢氧化锂期货、期权合约速览",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FZV9IaU8ya3VKaFp6Q0NtUElUQklkX3UtQTRtWEw1RkN4OHdfQTg2UHlQeXVNVHFLTnZiVFIzREZGR29ZaGg5MVZaOFoxbldJdjhoUGhlRi0tdmJtOGI1VGJiQXVPNi1MTU5zdHk4SVZBTVV0aV9OMw?oc=5",
-    "published": "2026-11-27",
-    "summary": "期货轻松学丨氢氧化锂期货、期权合约速览&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "国内商品期货夜盘收盘",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1Vjb05sdWotNzc3V2xPOVA1MnVaMFdJZVl4NjI0NkQwckFlQ19BMHhiVk9sZ29Fd1NWd2dxRW4xWXhmVEJUMmlja1B1dXhNTjVHOW9vX0d2U2lZS0pWa3lVZFhMZlBqSFh0RkRpS0JVMWg1RFVDeW84TFpidjVYUXhuczBfZDA?oc=5",
-    "published": "2026-11-27",
-    "summary": "国内商品期货夜盘收盘&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "美股盘前：纳指期货涨近3%，科技股普涨、存储股大涨，美光科技、闪迪、SK海力士、SpaceX、英伟达集体走强",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG1jYjFITG5aTXhfSmh1ZWNSeDBTbFA1dEsweG9ZaEpFa3ZZcU5oclV0TTYwaWhrLXhKZ2ctT0h0MjN4a01EbU9Uc2pmT29NME1JbklCSWhxbjNVRGN3SGpNcjllVW9uYzdERWdpNDdUX3ZXS2FDakN3UWJPYXIwekVCSDU?oc=5",
-    "published": "2026-11-27",
-    "summary": "美股盘前：纳指期货涨近3%，科技股普涨、存储股大涨，美光科技、闪迪、SK海力士、SpaceX、英伟达集体走强&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
