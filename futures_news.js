@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-18T14:53:46Z
-var NEWS_FETCHED_AT="2026-12-18T14:53:46Z";
+// 生成:2026-12-18T20:28:59Z
+var NEWS_FETCHED_AT="2026-12-18T20:28:59Z";
 var GPU_NEWS=[
+  {
+    "title": "上海期货交易所关于2027年休市安排的公告",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVDFacENMVng0UlpmMGh4Q1R1Nk4yUUFlR3JKOFVJekVkYzRHa05HU2pNYmtvX0c4N1diWlpvTXN1Zk45bkVYcE5xN3plTzY5bi1lMWp1Mlo1OWdfa1RrVWx5dlhzN05jZEFoNy0wSXFTWlJDSUxsX2FvX084MFNUam9sMTlCUWdpc0E?oc=5",
+    "published": "2026-12-18",
+    "summary": "上海期货交易所关于2027年休市安排的公告&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期",
     "source": "36氪",
@@ -457,15 +466,6 @@ var GPU_NEWS=[
     "published": "2026-11-30",
     "summary": "作者&nbsp;|&nbsp;邱晓芬\n  编辑&nbsp;|&nbsp;袁斯来\n  硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。\n  两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。\n  「RhOS」是一家致力于构建机器人基础系统（Robot Foundation Systems）的物理AI公司，名称取自Robot（机器人）、Human（人类）、Object（物体）、Scene（场景）四类研究主体。公司以构建基于物理直觉的具身智能基座模型为长期目标，现阶段则重点投入具身数据治理基础设施建设。\n  \n  RHOS\n  团队方面，「RhOS」创始人李永露是上海交通大学人工智能学院副教授、上海创智学院全时导师、博士生导师，也是国内较早从事具身智能研究的青年学者之一。\n  \n  李永露\n  过去近十年，李永露团队围绕人体感知、人类行为理解、人机",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "中国证监会同意瓦楞原纸期货和期权注册",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNW1odHduM1RmcFV4UU5tY2pibWxYNXFmVjdlYTItNEJDUnRvU2pUakxmQWtRbGNIZFdvOXZBSzlKUFlGeHNudEhNV3FfUnNVTnZXeTg3X3diRzdvTGVZWnQtRk51ODVfYzRUV2Jkenp4S2lkRy1KRnhqdW1FazNNaVlCbGJjNjFPS0Q1Y0VZQQ?oc=5",
-    "published": "2026-11-27",
-    "summary": "中国证监会同意瓦楞原纸期货和期权注册&nbsp;&nbsp;新浪财经",
-    "full_text": "",
     "lang": "zh"
   }
 ];
