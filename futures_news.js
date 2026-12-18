@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-17T20:29:08Z
-var NEWS_FETCHED_AT="2026-12-17T20:29:08Z";
+// 生成:2026-12-18T04:59:51Z
+var NEWS_FETCHED_AT="2026-12-18T04:59:51Z";
 var GPU_NEWS=[
   {
     "title": "做空波动率指数期货ETF开盘上涨2.92%，报17.65美元",
@@ -18,6 +18,15 @@ var GPU_NEWS=[
     "published": "2026-12-17",
     "summary": "今日热点导览\n  \n   Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据\n   谷歌：AI覆盖全球超9成就业人口的职业\n   贾跃亭，12.5万美元增持法拉第未来\n   宇树回应用35亿闲置募集资金“理财”\n   保时捷：911永远不会电动化\n   韩国最大加密货币交易所称破解一个比特币密钥需279万亿年\n  \n  TOP 3大新闻\n  红果推“1.9元免广告1天”，每月近60元\n  近期，不少红果用户在App内发现，看短剧时页面会跳出付费免广告新入口，提示“1.9元免广告1天”。如果按单日价格连续购买一个月，免广告成本接近60元。该定价很快在社交平台掀起讨论，有关“红果免广费变回原价谁还看得起”等相关话题持续发酵。对比红果短剧原有的会员套餐，常规免广告月卡定价30元，价格仅为“1.9元免广告1天”叠加30天后的一半。横向对比市面上主流的长视频平台，不少月度会员价格也更低。像爱奇艺、优酷、腾讯等VIP会员单月月卡价多为30元，常规连续包月则普遍为25元左右。（界面新闻）\n  名创优品就“分层社保”问题道歉\n  12月16日，名创优品发布声明，就员工社保问题致歉，具体",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "最新上期所白银期货仓单变动-每日更新查询（2026年12月16日）",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3JOdENMQWRKNzRCb09VMllWaE9DRDdkLW1tcldCY3p3bEFwTThRd1NXTGZDVkFkR2JraTBsT1FuZ1I1LVF1TjZQZW8yd2NMWlE2ZmpFT19WTC1VaVppa3ZjQUg5UVltaG5FYjV1amI4MTg4OE1NczZDc2RwNlNOSC1tN0d1YkRhNVh2cQ?oc=5",
+    "published": "2026-12-16",
+    "summary": "最新上期所白银期货仓单变动-每日更新查询（2026年12月16日）&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -456,15 +465,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWG1jYjFITG5aTXhfSmh1ZWNSeDBTbFA1dEsweG9ZaEpFa3ZZcU5oclV0TTYwaWhrLXhKZ2ctT0h0MjN4a01EbU9Uc2pmT29NME1JbklCSWhxbjNVRGN3SGpNcjllVW9uYzdERWdpNDdUX3ZXS2FDakN3UWJPYXIwekVCSDU?oc=5",
     "published": "2026-11-27",
     "summary": "美股盘前：纳指期货涨近3%，科技股普涨、存储股大涨，美光科技、闪迪、SK海力士、SpaceX、英伟达集体走强&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "固态电池核心原料，氢氧化锂期货上市！",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVUo5WVA1Q1hkYmJTcTB2MllOaEEtdDNtSmZYNG4zNWlWU2x0NUkwU3A0WTFBTnU5c0VfQnpXdl81WHFmUUF5MUlGUmIzSHBOd1JlMEdkelgtYnFNdTF0VGJZOVJVOTEteExYQURlN0dockhOQncyQQ?oc=5",
-    "published": "2026-11-27",
-    "summary": "固态电池核心原料，氢氧化锂期货上市！&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
