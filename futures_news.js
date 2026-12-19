@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-19T14:01:55Z
-var NEWS_FETCHED_AT="2026-12-19T14:01:55Z";
+// 生成:2026-12-19T19:43:47Z
+var NEWS_FETCHED_AT="2026-12-19T19:43:47Z";
 var GPU_NEWS=[
   {
     "title": "36氪首发丨这家“航天级硅光”企业获国资、航天科工系等近亿融资，连续建链超6000小时",
@@ -116,6 +116,15 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDRuVVdrSm9jUHBZeDdYREpLa19oZ1dOZG5QaXA1MV9uUVY2TlByTDhNSmdLV3RvTkktWUNDcXFTWGpZUlVIa05IandQa2p1X3RmUllCdV85cGU1aHhseHBRLS1QbnJxQzNlYW1GcEwtU1h3MkIwWXlDazM4LUFKV0V6RHBaZkxBd2JVeQ?oc=5",
     "published": "2026-12-16",
     "summary": "瓶片期货交易手续费怎么收取&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "盘前：纳指期货涨0.81% 今晚11月PPI揭晓",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2YyUmx0ZDFBUDltZ2JlSUw4a2VRQUFMeV9VQlFXM29BT3VsbWdFTmd5R2k4UUZrMDZGRXZVeF96ZWwySDVHMDFZWDVZRnNnUnVBeElmSU5CQ0dYS04wb1lncVM2V2RlRVMxaHAxZ0loTlhWTUd4MnI4dkFzYUtpVUdSamRsWGM?oc=5",
+    "published": "2026-12-15",
+    "summary": "盘前：纳指期货涨0.81% 今晚11月PPI揭晓&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   },
@@ -454,18 +463,5 @@ var GPU_NEWS=[
     "summary": "平时，我们大多从自己熟悉的行业出发，理解这一年发生的事。每年WISE，我们都会向来自不同领域的嘉宾征集“年度关键词”。把这些词和解读放在一起，是想让大家看看，同行在想什么，其他行业的人又在经历什么。也许有些你平时没留意的变化，正是别人这一年最在意的事。和我们一起看到2026年商业的不同侧面。\n  人工智能与产业应用：从回答问题到完成任务\n  一个智能体能不能把事情办完？要跟进一段行程、参与一次教学协作，它得记得事情的前因后果，也得知道用户愿意把哪些行动交给它。“记忆模型”和“代理权”讨论的正是这些问题。AI进入视频生产和门店选址后，检验标准也更具体了。视频能不能稳定交付，选址判断能不能用客流数据验证？到了手机、眼镜和家居设备上，用户更直接的感受是，设备响应稳不稳，用起来顺不顺手。\n  面壁智能联合创始人、CEO&nbsp;李大海：\n  【关键词：端侧智能】——从理论突破到大规模落地，面壁智能以高密度基座模型与产业化效率，正将端侧智能推向AGI临界点。在赋能手机、汽车等万千终端的同时，更深植法律、金融等严肃决策产业，让高效、安全、普惠的智能触手可及。\n  天津大学菁英教授、博士生导师、M",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
     "lang": "zh"
-  },
-  {
-    "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-    "source": "NYT Tech",
-    "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-    "published": "2026-11-30",
-    "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
-    "full_text": "The College Board, the organization that administers the SAT and A.P. exams, disclosed additional details of a recent cybersecurity breach.",
-    "lang": "en",
-    "title_cn": "",
-    "summary_cn": "",
-    "full_text_cn": "",
-    "translated": true
   }
 ];
