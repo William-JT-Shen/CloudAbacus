@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-20T14:19:49Z
-var NEWS_FETCHED_AT="2026-12-20T14:19:49Z";
+// 生成:2026-12-20T19:56:22Z
+var NEWS_FETCHED_AT="2026-12-20T19:56:22Z";
 var GPU_NEWS=[
   {
     "title": "36氪首发丨这家“航天级硅光”企业获国资、航天科工系等近亿融资，连续建链超6000小时",
@@ -125,6 +125,15 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDRuVVdrSm9jUHBZeDdYREpLa19oZ1dOZG5QaXA1MV9uUVY2TlByTDhNSmdLV3RvTkktWUNDcXFTWGpZUlVIa05IandQa2p1X3RmUllCdV85cGU1aHhseHBRLS1QbnJxQzNlYW1GcEwtU1h3MkIwWXlDazM4LUFKV0V6RHBaZkxBd2JVeQ?oc=5",
     "published": "2026-12-16",
     "summary": "瓶片期货交易手续费怎么收取&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "12月15日，上期所铜期货仓单33258吨，环比增加10063吨",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdzhjaVR2RTlic0lxc1plWFg2MFdMelpoWjlHUkdmMEVmcC1Ddi0zVVJuLTVlM1BtZFU5WjFtQ0RvaEhsbDNaQmJVeG5JemxQSFBDamc1UmZZcFlJSTZ0SEsyTjBEeEJ0djdRdEs1c2FlUXVUUlEtTA?oc=5",
+    "published": "2026-12-15",
+    "summary": "12月15日，上期所铜期货仓单33258吨，环比增加10063吨&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   },
@@ -452,15 +461,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnNm91UE9YOGhYVElJc0FteFFKcVNCcUE0NDNrRFo5UDlZaXZEdFNxQzQ2MDVJQjRNX2tXQVZrS0IzenpTeno5b1lfdXZOMTFmbUp3U0k2czdEU2I1QWlHSzlOaTNNWHZCOENHZkFUSTJMR2tIN3hiUw?oc=5",
     "published": "2026-12-01",
     "summary": "甲醇期货午后大涨 机构大幅增持多单！原因是？&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "永安期货中诚信ESG评级较上年上升至AA-，位居A股同行业4家公司排名第1，高于弘业期货",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDN2NVVzZnBqTGZBdHlBQnVUejQzdGlzdDFaeldxM1NsekhnRXB0Yl83NDRENFpNLUVyQWVCZmg4a21PbVFGaHNadEsyQjlsOGlGZTVVSmhENDV2Q3QxUUJ5TDF4SjBBUFRjNVlQQzRmckM5bndrVDR1TlNuUF9RWDFqdWYzdnN3Unp6ZkhB?oc=5",
-    "published": "2026-12-01",
-    "summary": "永安期货中诚信ESG评级较上年上升至AA-，位居A股同行业4家公司排名第1，高于弘业期货&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }

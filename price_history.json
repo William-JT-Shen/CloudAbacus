@@ -24523,7 +24523,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 2.93
+            "price_usd": 2.52
           },
           {
             "platform": "CoreWeave",
@@ -24541,7 +24541,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 1.87
+            "price_usd": 1.6
           },
           {
             "platform": "Paperspace",
@@ -24569,7 +24569,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.35
+            "price_usd": 0.4
           }
         ],
         "NVIDIA RTX 4090": [
@@ -24579,7 +24579,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.39
+            "price_usd": 0.37
           }
         ],
         "NVIDIA RTX 3090 / 3090 Ti": [
@@ -24589,7 +24589,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.21
+            "price_usd": 0.17
           }
         ],
         "NVIDIA L4": [
@@ -24615,7 +24615,7 @@
         "RTX 5090": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.39
+            "price_usd": 0.37
           }
         ],
         "RTX 5080": [
@@ -24624,16 +24624,16 @@
             "price_usd": 0.17
           }
         ],
-        "RTX 5070 Ti": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.14
-          }
-        ],
         "RTX 5060 Ti": [
           {
             "platform": "Vast.ai",
             "price_usd": 0.07
+          }
+        ],
+        "RTX 5070 Ti": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.14
           }
         ],
         "RTX 5070": [
@@ -24663,16 +24663,10 @@
         "NVIDIA RTX 4080 / 4080 Super": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.19
+            "price_usd": 0.14
           }
         ],
         "RTX 4060": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.08
-          }
-        ],
-        "NVIDIA RTX 3080 / 3080 Ti": [
           {
             "platform": "Vast.ai",
             "price_usd": 0.07
@@ -24682,6 +24676,12 @@
           {
             "platform": "Vast.ai",
             "price_usd": 0.03
+          }
+        ],
+        "NVIDIA RTX 3080 / 3080 Ti": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.07
           }
         ],
         "NVIDIA RTX 3070 / 3070 Ti": [
@@ -24718,16 +24718,16 @@
             "price_usd": 0.06
           }
         ],
-        "RTX 8000": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.27
-          }
-        ],
         "RTX 5000": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.09
+            "price_usd": 0.15
+          }
+        ],
+        "RTX 8000": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.25
           }
         ],
         "NVIDIA A100 (80GB SXM)": [
@@ -24755,7 +24755,7 @@
         "RTX 2080": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.24
+            "price_usd": 0.19
           }
         ],
         "NVIDIA GH200": [
