@@ -1,7 +1,43 @@
 // GPU算力期货新闻
-// 生成:2026-12-23T11:22:32Z
-var NEWS_FETCHED_AT="2026-12-23T11:22:32Z";
+// 生成:2026-12-23T18:57:20Z
+var NEWS_FETCHED_AT="2026-12-23T18:57:20Z";
 var GPU_NEWS=[
+  {
+    "title": "沥青期货模拟买多卖空练手",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaXV3T1ZPUTFLNHZ1UkN5a2V1TXNFZzVha2JRdFBNaGI2MzVDUHpMVjhpQzFmQVRobVN2d0JJMHJMQTVLMHFZcVh0Wlhtc1FZR1p5eVBySzZvaUZxeG45bU1fb25VZ1VHb3BqUGZSbGpwejlkUU9VNm1zQjNRYVE5Z3drV0VlM0Q4c2R0Zg?oc=5",
+    "published": "2026-12-23",
+    "summary": "沥青期货模拟买多卖空练手&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "以规为尺 强党固本——盛达期货党支部开展12月主题党日活动",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3lYV2hFUFVPSkdPMHItcVdabmdqT3EwS29UaWhqTzJDbHlTMmJkTUptRi1SME1zbEJMY2thcTNNZ2xNTTJyak1ZZVBoNFpyN2JYX1F6QjhNSWptVzlrMFB3R2NQbWw1cnpmcnVXbnhwamx5bFdiQ1BVaTNDMnZiUDN1M1Ewa3lKQjFOTFdB?oc=5",
+    "published": "2026-12-23",
+    "summary": "以规为尺 强党固本——盛达期货党支部开展12月主题党日活动&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "20261223红枣期货数据汇总",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmo1clVZUTVfc3g2V2NMWVB4LXQxRHVnOXZid0NvSXFKOWo2eHlUdkRtNWFVWE1RMk9wd0h1emVhTWdRMFRSOWV5enEza1I1QV9YaEFPOE9QaG1LSUdaeENoR1ozZmc2bEYxQXFmU1FJNXh1WVZlNTVSZ3Z4a1Vhc0R3Z0MtWU94X2tPbm53?oc=5",
+    "published": "2026-12-23",
+    "summary": "20261223红枣期货数据汇总&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "36氪AI测���「2026年度AI产品榜单」征集启动",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124458231222281?f=rss",
+    "published": "2026-12-23",
+    "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。\n  过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。\n  与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。\n  在此背景下，36氪AI测评正式启动「2026年度AI产品榜单」公开征集！\n  \n  01\n  聚焦AI产品创新与应用落地\n  本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案：\n  通用AI应用：涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。\n  内容与创作：涵盖文本、图像、视频、音频生成及多模态创作等场景。\n  企业级应用：涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。\n  行业垂直应用：重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。\n  AI基础能力：关注大模型、推理服务、开发平台等面向实际应用的产品能力。\n  ",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "广州金控期货市场行情日度报告20261222",
     "source": "新浪财经",
@@ -18,6 +54,24 @@ var GPU_NEWS=[
     "published": "2026-12-23",
     "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。\n  过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。\n  与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。\n  在此背景下，36氪AI测评正式启动「2026年度AI产品榜单」公开征集！\n  \n  01\n  聚焦AI产品创新与应用落地\n  本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案：\n  通用AI应用：涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。\n  内容与创作：涵盖文本、图像、视频、音频生成及多模态创作等场景。\n  企业级应用：涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。\n  行业垂直应用：重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。\n  AI基础能力：关注大模型、推理服务、开发平台等面向实际应用的产品能力。\n  ",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "国内商品期货夜盘开盘涨跌不一，原油涨2.96%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkNSWWI2UDFpXzFjT2FLdzJDaWZtelpZQXVhLXY2V0piNkdWb1Rucm1kUVBUN1BqbTI5NEVqYnpGTEhwZHR2aHN0U2F6OU0zdVRtdWthRENDZjRYbGV6RVhxbGk0VVMtZEFTSlhvLVM1ZEIzczJqazNOUFgxVVkwNkJudUQ4MlE?oc=5",
+    "published": "2026-12-22",
+    "summary": "国内商品期货夜盘开盘涨跌不一，原油涨2.96%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "美三大股指期货全线转跌",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFMxblc4SHdXaDd0LVNvTTdlNUV5SVp6ZEc3Ni1CenpwWm84bFBfU2lFQ2RNTzFGOHM3Y25rMDQ4OHZQMkxLdkdMSzB6ZW5QNlJIcVBUcXh4b0pzel9Sb2tjTVc3Wk5fYTUwend0WGkxNWVqOUF3V2R3blZuVnlDM0VhbGkzR2c?oc=5",
+    "published": "2026-12-22",
+    "summary": "美三大股指期货全线转跌&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -399,60 +453,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjlBb0ZvV2lhSURvSEhPN2lKZXctQXpIYXhrc3F1cmp4TmNBUjlVSjZOeEpwOFgtWVU1LUdkVEtnVEdwN3FSQXpPSXFEaVA5WllvM0d5R0J1TDJYSEpKdktVay12ZjNnZms3bG90c3FDMUVwNEQwYWp5ekg1MmtULUJENWx6UnR1aWZKRGw0dXpLcnd2bGtOUl9QbFc?oc=5",
     "published": "2026-12-10",
     "summary": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4104239164556802?f=rss",
-    "published": "2026-12-09",
-    "summary": "今日热点导览\n  李斌曾公开支持小鹏智驾收费，称智驾收费是必要商业方式\n  英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通\n  千寻智能全球开源Spirit v1.8\n  A股又见“大肉签”，中一签最高赚超20万元\n  字节跳动组织调整，打造以产品技术驱动的职能型组织\n  TOP3大新闻\n  马斯克将向在美遇袭身亡的中国公民梁杰财捐款\n  近日，中国公民梁杰财在美国纽约遭围殴，最终不治身亡。当地许多人为梁杰财捐款，美国首富、特斯拉CEO马斯克也表示会捐款。\n  全球最大加密货币交易所币安创始人赵长鹏12月8日凌晨发文表示，已向梁杰财捐款。“梁杰财本应平安回到家中。我以他的名义进行捐款，旨在支持他生前所供养的家人——他的妻子、11岁的儿子以及75岁的母亲。同时，我希望那些应对他的死亡负有责任的人能受到应有的严惩。”马斯克在赵长鹏的帖子下面回复说：“我也会捐款的。”（凤凰新闻）\n  英伟达股东就黄仁勋复职起诉董事会\n  据彭博社12月7日报道，英伟达投资者罗布·詹尼斯（Rob Jennis）已在特拉华州衡平法院起诉该公司董事会，指控董事们违反受托责任——在黄仁勋辞职仅11天后便",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "国债期货盘初多数上涨，30年期主力合约涨0.22%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zZXBhSERIcU5LTUJBRDNOZFZtbV96Y082QWlpTjlpRWpxZkZyTGtCOTEzUTEtdUI5V3pGdTFZc2cyUjVxamE4RGUybWxxc0Z6X0FlMHZ5cFVSb0JMaTVIYlNjN0tmTU95M0FUdWIzM0R4SkRNYVlSSg?oc=5",
-    "published": "2026-12-08",
-    "summary": "国债期货盘初多数上涨，30年期主力合约涨0.22%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "黄金「央行叙事」为何失效？",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4103322192692742?f=rss",
-    "published": "2026-12-08",
-    "summary": "作者&nbsp;|&nbsp;黄绎达编辑&nbsp;|&nbsp;张帆\n  12月3日，受AI及量子计算技术进步可能威胁现有加密货币体系的消息影响，全球加密货币市场遭遇大规模抛售，比特币当日盘中跌幅一度达到14%，价格跌破50800美元，创近两年来新低，全球加密货币总市值也跌破2万亿美元。与此同时，部分避险资金涌入黄金市场，当日COMEX黄金期货价格上涨2.52%，报收于3743.8美元/盎司。\n  回顾过去三年，在全球央行持续购金及其他投资者纷纷跟进的推动下，黄金经历了一轮波澜壮阔的牛市。然而，今年以来，黄金行情急转直下，COMEX黄金期货价格在1月创下的5842美元/盎司的历史高点后，一路震荡下行至11月下旬的3453美元/盎司，期间最大回撤幅度超40%。\n  那么，在全球央行持续购金的背景下，究竟是谁在今年卖出黄金？此次加密货币市场的风险事件，又能否成为黄金开启新一轮上涨行情的契机？\n  01 从央行购金到全球投资者跟进\n  回顾过去三年的黄金牛市，央行购金可以说是推动黄金价值重估最为核心的投资逻辑。\n  2022年以来，受全球地缘政治风险与美元资产信用风险上升的影响，外汇储备多",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4097714827166729?f=rss",
-    "published": "2026-12-06",
-    "summary": "作者｜黄楠\n  编辑｜袁斯来\n  硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。\n  从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。\n  鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数据、模型、技能、机器人本体的全栈体系，并以自研的Lumos NexCore为核心，推动机器人技能摆脱单点定制开发的模式，走向标准化生产、持续迭代进化与规模化落地。\n  \n  Lumos NexCore，面向产业具身的机器人技能进化引擎（图源/企业）\n  近两年，基础大模型、机器人本体与运动控制技术快速迭代，具身智能在任务理解、自主决策、复杂操作上取得明显进展。但进入真实生产场景，机器",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4096018274468613?f=rss",
-    "published": "2026-12-05",
-    "summary": "作者｜贺哲馨\n  编辑｜乔芊\n  寒潮中的另类\n  2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。\n  Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。\n  相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshmark在持续亏损后被韩国科技巨头Naver收购。仍在上市的时尚公司，多数市值远低于上市时的估值。据麦肯锡统计，2018年以后上市的服装、时尚和奢侈品公司，上市一年后股价平均下跌40%。\n  时尚公司为了上市多多少少会讲一些科技故事，但Reformation不走这一条路（除非你认为试衣间里那台辅助点单的屏幕是什么高科技）。投资者看好它，一部分原因是Reformation完美切中了一部分曾经奢侈品顾客的需求。按照管理层的说法，品牌的典型客户是年收入10万美元（约合人民币67万元）以上、25-50岁之间的中产女性。\n  另一部分原因是，Ref",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "新湖期货董事长陈清为“申城论剑·第十八届衍生品对冲投资论坛”作致辞",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWlhldG12LW9iV25CbkhJbDR4R1JHbnZzMFZqYXNxaUpfNExxakpFUndqelYwOTczY0tqTUNjZW1DWDhyWHE0ZXM5OGtJdUp6LTZNUEFKV0VkMnU3Wkt0N1ZXTDZyRUw0TTJlWWtDM1hVaVRhdjBld1EtOG9NWUYwcEJwNmpITXZONjRCS3ZR?oc=5",
-    "published": "2026-12-04",
-    "summary": "新湖期货董事长陈清为“申城论剑·第十八届衍生品对冲投资论坛”作致辞&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
