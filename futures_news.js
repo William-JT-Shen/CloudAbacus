@@ -1,7 +1,34 @@
 // GPU算力期货新闻
-// 生成:2026-12-23T00:20:45Z
-var NEWS_FETCHED_AT="2026-12-23T00:20:45Z";
+// 生成:2026-12-23T11:22:32Z
+var NEWS_FETCHED_AT="2026-12-23T11:22:32Z";
 var GPU_NEWS=[
+  {
+    "title": "广州金控期货市场行情日度报告20261222",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR21sNS0tc3M4OHdlWXRRSkdMZVI2cmZxVjF5b1lVOFpkQkdES1VocTdzdFlidWtPNjk2aWNvYlFpWUJmWXBSbTQxLUdqQWM5eDJEenZBTkZKU1V6Sng4Wnk0Y1Q3YVp1MnhSQmQwMnhtaWFBMmJfNzRJRXBHcUpJV0JPYzNJZUtIREdCbjVn?oc=5",
+    "published": "2026-12-23",
+    "summary": "广州金控期货市场行情日度报告20261222&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "36氪AI测评「2026年度AI产品榜单」征集启动",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124458231222281?f=rss",
+    "published": "2026-12-23",
+    "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。\n  过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。\n  与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。\n  在此背景下，36氪AI测评正式启动「2026年度AI产品榜单」公开征集！\n  \n  01\n  聚焦AI产品创新与应用落地\n  本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案：\n  通用AI应用：涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。\n  内容与创作：涵盖文本、图像、视频、音频生成及多模态创作等场景。\n  企业级应用：涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。\n  行业垂直应用：重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。\n  AI基础能力：关注大模型、推理服务、开发平台等面向实际应用的产品能力。\n  ",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "做空波动率指数期货ETF收跌1.4%，成交额5518万美元",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZENMR1gxd0tzei1Fd3RhOXJ2SkRqcXRSazRSdlROM2RDV1BPdkRwc0JqZ1l1aHE5M2pkX2VvSG4xSmdFcllVeWk3b1lXTXBvYjVpd0I4cDNDbW1mY0cwcndma1VieXRHaUE2STVfdnJrSEpZdDRLTllHeUdaNmExUGlmeEFVVFpIMENOVEJB?oc=5",
+    "published": "2026-12-22",
+    "summary": "做空波动率指数期货ETF收跌1.4%，成交额5518万美元&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "36氪首发丨获深创投、华控、IDG、TCL等数亿投资，这家清华系量子计算公司已交付整机",
     "source": "36氪",
@@ -426,33 +453,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWlhldG12LW9iV25CbkhJbDR4R1JHbnZzMFZqYXNxaUpfNExxakpFUndqelYwOTczY0tqTUNjZW1DWDhyWHE0ZXM5OGtJdUp6LTZNUEFKV0VkMnU3Wkt0N1ZXTDZyRUw0TTJlWWtDM1hVaVRhdjBld1EtOG9NWUYwcEJwNmpITXZONjRCS3ZR?oc=5",
     "published": "2026-12-04",
     "summary": "新湖期货董事长陈清为“申城论剑·第十八届衍生品对冲投资论坛”作致辞&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "做空波动率指数期货ETF开盘下跌2.27%，报20.27美元",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmM4ZGRid2d6X2RHUTFyRmlVMTg4ZlljWGtFQ2RrbzhNTVZXbHk2THRiY2tadVlUUEFCcG1RbGJ0SkRHenpWWEVCNzVlTG9JQmNFLV9SaGMwSkwyeDBhVG5LSDJMY2xVb1oxbDhOaENNY1VIRjdVbzN5Z2pMcVdZcmxUUnBfOUMtOUxJb0VJTnBfQl9C?oc=5",
-    "published": "2026-12-04",
-    "summary": "做空波动率指数期货ETF开盘下跌2.27%，报20.27美元&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "专业服务每日简报：国泰海通看好期货赛道，力合科创公司债申请获受理（2026年12月4日）",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORFZ3TDhtTkhTWGhYY2RWZWE3ZDRVY3VXRGJoT1U1U3Ixb2dsNGpPZ2RYcmhIb0ZEeHpuWnFhRVpRRy1iRWRoUDFpY1F0Vm52TlZSWnZyMHBydXRub21RLWVnUzJUVkE0dE9PNnJ0RDE4TW50aTRkQUx4OV9vcHdoSDQ1X3NMQ0U?oc=5",
-    "published": "2026-12-03",
-    "summary": "专业服务每日简报：国泰海通看好期货赛道，力合科创公司债申请获受理（2026年12月4日）&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "AI算力链情绪反复 短期沪锡期货或宽幅震荡偏强",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGhuVmtkcDhqQ0VRVnlsQ19McVdsRzItTnN5OW9iNWVoU2I1dW9qZEh6Y1lqQk90WmVfcnVITEtsUTVVREdaRmRxLU8zMmFhdFdHQlVLaEgya2Z4VU9xdFRSOHh0Nl9OcGxiQ0JjcDhsSGJOeGJsWXpRNmJUSElxbFc1OEhTdmpuSkp3Xw?oc=5",
-    "published": "2026-12-03",
-    "summary": "AI算力链情绪反复 短期沪锡期货或宽幅震荡偏强&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
