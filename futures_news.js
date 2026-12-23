@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-22T19:06:51Z
-var NEWS_FETCHED_AT="2026-12-22T19:06:51Z";
+// 生成:2026-12-23T00:20:45Z
+var NEWS_FETCHED_AT="2026-12-23T00:20:45Z";
 var GPU_NEWS=[
   {
     "title": "36氪首发丨获深创投、华控、IDG、TCL等数亿投资，这家清华系量子计算公司已交付整机",
@@ -90,6 +90,15 @@ var GPU_NEWS=[
     "published": "2026-12-17",
     "summary": "今日热点导览\n  \n   Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据\n   谷歌：AI覆盖全球超9成就业人口的职业\n   贾跃亭，12.5万美元增持法拉第未来\n   宇树回应用35亿闲置募集资金“理财”\n   保时捷：911永远不会电动化\n   韩国最大加密货币交易所称破解一个比特币密钥需279万亿年\n  \n  TOP 3大新闻\n  红果推“1.9元免广告1天”，每月近60元\n  近期，不少红果用户在App内发现，看短剧时页面会跳出付费免广告新入口，提示“1.9元免广告1天”。如果按单日价格连续购买一个月，免广告成本接近60元。该定价很快在社交平台掀起讨论，有关“红果免广费变回原价谁还看得起”等相关话题持续发酵。对比红果短剧原有的会员套餐，常规免广告月卡定价30元，价格仅为“1.9元免广告1天”叠加30天后的一半。横向对比市面上主流的长视频平台，不少月度会员价格也更低。像爱奇艺、优酷、腾讯等VIP会员单月月卡价多为30元，常规连续包月则普遍为25元左右。（界面新闻）\n  名创优品就“分层社保”问题道歉\n  12月16日，名创优品发布声明，就员工社保问题致歉，具体",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "期货日报｜郑商所公布3起违规案件处理情况",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHVzLUF3aTdKZk5wUUVHN1lBOGdnbGZaOE9jU2w0VjBxRC1MVnlDRjFjTTJRSDNjZkx2b3V6NEwxaVR2UVNuLWhJQlI2TWdZaW1qNkNsYVlQOENEYzdCZ3RzbkZIcnZGeHdYb1h4LXEyNm1uN2Q5TkZZcGxOR0FfNDFOM3pZRTN4WXdmbVR4SjZUa2ZoY0tVdg?oc=5",
+    "published": "2026-12-16",
+    "summary": "期货日报｜郑商所公布3起违规案件处理情况&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -446,18 +455,5 @@ var GPU_NEWS=[
     "summary": "AI算力链情绪反复 短期沪锡期货或宽幅震荡偏强&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
-  },
-  {
-    "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-    "source": "NYT Tech",
-    "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-    "published": "2026-12-03",
-    "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
-    "full_text": "The European Commission has previously pushed Meta to change “addictive” design features and implement better safeguards for children on its social media platforms.",
-    "lang": "en",
-    "title_cn": "",
-    "summary_cn": "",
-    "full_text_cn": "",
-    "translated": true
   }
 ];
