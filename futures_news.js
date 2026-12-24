@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-24T11:21:46Z
-var NEWS_FETCHED_AT="2026-12-24T11:21:46Z";
+// 生成:2026-12-24T18:38:40Z
+var NEWS_FETCHED_AT="2026-12-24T18:38:40Z";
 var GPU_NEWS=[
   {
     "title": "广金期货重点品种资金流向与基差日报 20261223",
@@ -17,6 +17,24 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDc5eVI1cG9aMEpMZjFPQXhfZldLc2RuWkNBckQtTzRuUWl5R3FQNFFOXy1pLU9qZzNlSDhxSlR1SFB2cENoT2VtLXAzZnRiRVdueUgzNnhMS2FuR3hnRjROVjJMSmZwSVB4bUpaYlprX1ZlSmltZHAyOWgxS3U1VHNUbEw0MFY5ZXE1MHNB?oc=5",
     "published": "2026-12-24",
     "summary": "广州金控期货市场行情日度报告20261223&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "最新上期所燃料油期货仓单变动-每日更新查询（2026年12月23日）",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2FpcjlWVW1JRTRnV2Y5S0dPd294WC1vNTVQNHhoZk13YlZBMlpUcV9fTXBIY3BiVERQMk5JOG4tMFhfcFVRMTh1U0M0OVFnZG9HYmhEalJTejZodFgyT2dDejlGUXpsRGE5djI0Z2xXaGRUdXEyQnktSDdyUjNkejU0VDVSeWpOOFlWOQ?oc=5",
+    "published": "2026-12-23",
+    "summary": "最新上期所燃料油期货仓单变动-每日更新查询（2026年12月23日）&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "国内算力需求高增长 金融租赁机构大力布局算力设施",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UWFdOeXZxLU9wVVpvMG5jMExxVlRSNF9qbE5JcmtyQUZnYTdEeVJtS1BOa0ZnQlF5eTd3M2w0SVFjOUVGcExtUllHOV9jU05tMi00N0hhRnNON1RvZzVXMHZCOG52YnIyOWRNQWo5VUh1QVc2dWRBQg?oc=5",
+    "published": "2026-12-23",
+    "summary": "国内算力需求高增长 金融租赁机构大力布局算力设施&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   },
@@ -432,24 +450,6 @@ var GPU_NEWS=[
     "published": "2026-12-11",
     "summary": "国泰君安期货：20天第三次跌超7%，白银又怎么了？&nbsp;&nbsp;新浪财经",
     "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "8点1氪丨大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4107078437308163?f=rss",
-    "published": "2026-12-11",
-    "summary": "今日热点导览\n  贾跃亭现金薪酬降低至美国加州最低工资标准\n  摩根大通成立AI实验室，开发用于金融市场的“基础模型”\n  Kimi将发首款Flash模型，能用国产芯片推理\n  英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元\n  王兴兴称非常看好太空算力，太空算力让人类变成星际文明\n  TOP3大新闻\n  大众汽车员工主动离职奖36万元，目标裁员10万人\n  大众汽车集团在德国推出“冲刺奖金”。据悉，该奖金针对的是生产岗位以外的白领，只要在2027年2月28日前签下自愿离职协议，除了原有补偿，最高还能再拿5万欧元税前奖金（约合36.3万元）。若2月底之后再签，这笔奖励的上限就降到2.5万欧元，约合18.2万元。计划执行到2027年6月30日，金额按收入水平和司龄核算，集团另设了内部保密查询平台，员工可以自己先查条件。\n  周二晚间大众公布，德国大众、奥迪品牌约7500人启动遣散，另有8000人进入部分退休，合计1.55万人，今年为此计提约35亿欧元。据报道，监事会已把裁员目标从5万人翻倍到10万人，车型产品线砍掉一半。资金缺口还得从别处找。大众同时下调全年指引：销售额从约3",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "数字游牧 2.0时代，一个人是起点，一群人才是答案",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4107441482991362?f=rss",
-    "published": "2026-12-11",
-    "summary": "在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。\n  他们有一个共同的名字：数字游民。智联招聘与清华大学社会科学学院联合发布的《2026中国数字游民发展报告》显示，我国数字游民群体规模已突破800万人，同比增长32%，其中90后、00后占了七成多。这种“只工作不上班”的生存模式，正在彻底颠覆传统的雇佣逻辑。当 AI 将技术门槛拉平，行业认知、用户洞察与审美等高维能力，反而成了最贵的资产。正因如此，数字游民区别于常规的数字劳动形态，自由独立、自主驱动是它天生就有的底色。\n  可真正走过这段路的人才知道，难题往往不在一个人怎么干活。没有同事可以随手拉来头脑风暴，没有前辈可以请教，踩过的坑无人提醒，做成的事也没有及时的正反馈。自由给了全部的时间与空间，却也悄悄拿走了熟悉的参照系——当一个人把日子过得足够流动，“我到底想要什么样的生活、我又是谁”，反而成了必须一次次回答的问题。\n  ",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
     "lang": "zh"
   }
 ];
