@@ -1,7 +1,43 @@
 // GPU算力期货新闻
-// 生成:2026-12-24T00:25:23Z
-var NEWS_FETCHED_AT="2026-12-24T00:25:23Z";
+// 生成:2026-12-24T11:21:46Z
+var NEWS_FETCHED_AT="2026-12-24T11:21:46Z";
 var GPU_NEWS=[
+  {
+    "title": "广金期货重点品种资金流向与基差日报 20261223",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDF5cXZCdTNHOXgzOFJXUDRkaElDQnU1cHlIRGUxNjJ6UWZ1cWpQd1RiOThoMk1QV3lGSXBBQmFER25BMnpHVl8zUC1iVGhGUHJCR0ZtM2lVa3Aza2xwdDY5RFRBcUZVNENES3UtTndYZTdfN2dwYzNGSFJZRU4zTXhXa0N1Y2lmTHBXTkFn?oc=5",
+    "published": "2026-12-24",
+    "summary": "广金期货重点品种资金流向与基差日报 20261223&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "广州金控期货市场行情日度报告20261223",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDc5eVI1cG9aMEpMZjFPQXhfZldLc2RuWkNBckQtTzRuUWl5R3FQNFFOXy1pLU9qZzNlSDhxSlR1SFB2cENoT2VtLXAzZnRiRVdueUgzNnhMS2FuR3hnRjROVjJMSmZwSVB4bUpaYlprX1ZlSmltZHAyOWgxS3U1VHNUbEw0MFY5ZXE1MHNB?oc=5",
+    "published": "2026-12-24",
+    "summary": "广州金控期货市场行情日度报告20261223&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "最新上期所原油期货仓单变动-每日更新查询（2026年12月23日）",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGlOVDNuOUxOeDdmNjRNTno1ZUljLWtDUlE0STRTV0tINS1FdDVETUI4OF9ZNUNPN2x5TVE0Uk9rbE02TDBkckZuMWNZSG1TallqcTliWnNTbUQteDZLbkxjZEEydFotTU52RC1zNmRyRzhCXzlxLXNUUnc5TjNfQ2RHbXJScWsydlBF?oc=5",
+    "published": "2026-12-23",
+    "summary": "最新上期所原油期货仓单变动-每日更新查询（2026年12月23日）&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "36氪AI测评「2026年度AI产品名册」征集启动",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124458231222281?f=rss",
+    "published": "2026-12-23",
+    "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。\n  过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。\n  与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。\n  在此背景下，36氪AI测评正式启动「2026年度AI产品名册」公开征集！\n  \n  01\n  聚焦AI产品创新与应用落地\n  本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案：\n  通用AI应用：涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。\n  内容与创作：涵盖文本、图像、视频、音频生成及多模态创作等场景。\n  企业级应用：涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。\n  行业垂直应用：重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。\n  AI基础能力：关注大模型、推理服务、开发平台等面向实际应用的产品能力。\n  ",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "建信易盛郑商所能源化工期货ETF联接A净值上涨1.25%",
     "source": "新浪财经",
@@ -415,45 +451,5 @@ var GPU_NEWS=[
     "summary": "在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。\n  他们有一个共同的名字：数字游民。智联招聘与清华大学社会科学学院联合发布的《2026中国数字游民发展报告》显示，我国数字游民群体规模已突破800万人，同比增长32%，其中90后、00后占了七成多。这种“只工作不上班”的生存模式，正在彻底颠覆传统的雇佣逻辑。当 AI 将技术门槛拉平，行业认知、用户洞察与审美等高维能力，反而成了最贵的资产。正因如此，数字游民区别于常规的数字劳动形态，自由独立、自主驱动是它天生就有的底色。\n  可真正走过这段路的人才知道，难题往往不在一个人怎么干活。没有同事可以随手拉来头脑风暴，没有前辈可以请教，踩过的坑无人提醒，做成的事也没有及时的正反馈。自由给了全部的时间与空间，却也悄悄拿走了熟悉的参照系——当一个人把日子过得足够流动，“我到底想要什么样的生活、我又是谁”，反而成了必须一次次回答的问题。\n  ",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
     "lang": "zh"
-  },
-  {
-    "title": "NYMEX 1月汽油期货收报2.4785美元/加仑",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0FGX0k4UkprTWgtTFR4eWFFdi10ODZiTlE0YmZFR1JfZU5zZldhQXRsVENtbTA5bEJfam9lUzlDNVR4b2NVVHFkVEt0Z3ZSR01Ca25LVHY3aDF0ZDZmQ2w0NFR2UnpYSnVxYUVaTmFmTTlhcjBOZWZDbTZ2RUtzZVljYTFaRkE?oc=5",
-    "published": "2026-12-10",
-    "summary": "NYMEX 1月汽油期货收报2.4785美元/加仑&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU25GZUwwUVRGRi1ueF9teDE0NjBlaWttd0xESUxPZFd3dTJIRDI3NzFRa0FWR0ZZTXJfZGt5dDZqZlgwOTJ3aDVqbk9PbEZrVDNhajhsUzBDY2FlWGZ6Vm5xVVBuc3FPbVR6bWlyNzg1Y3F1N3g1LV9VYTJhb19oalcxSUZKQWc?oc=5",
-    "published": "2026-12-10",
-    "summary": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "篮球也能炒期货？全球首款NBA指数期货重磅登场！",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3Rhd2h3UHI0M2w4dmNzRFBZb01wdDZ5eno0LTNUcEVvMFRnTTlNM1E3Y0ZxR2x6QTBpWDVQY3drdHh4dUt2bWpVUl9nb2NBLVgtSnlFOGlEWXdtTURtU2tNVjdwWWhKMld3bTNlTzBaTmZSU1F6UXRpRmttSi1OQXdBSzRJS2xkQ2pMWA?oc=5",
-    "published": "2026-12-10",
-    "summary": "篮球也能炒期货？全球首款NBA指数期货重磅登场！&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-    "source": "NYT Tech",
-    "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-    "published": "2026-12-10",
-    "summary": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
-    "full_text": "Nvidia and its chief executive, Jensen Huang, became exemplars of the rise of the A.I. industry, leading the stock market to new heights in recent years.",
-    "lang": "en",
-    "title_cn": "",
-    "summary_cn": "",
-    "full_text_cn": "",
-    "translated": true
   }
 ];
