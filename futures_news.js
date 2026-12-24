@@ -1,7 +1,34 @@
 // GPU算力期货新闻
-// 生成:2026-12-23T18:57:20Z
-var NEWS_FETCHED_AT="2026-12-23T18:57:20Z";
+// 生成:2026-12-24T00:25:23Z
+var NEWS_FETCHED_AT="2026-12-24T00:25:23Z";
 var GPU_NEWS=[
+  {
+    "title": "建信易盛郑商所能源化工期货ETF联接A净值上涨1.25%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVjRpNmkwMmxlV0Q4WGRwTldNLVBKejdlX1pxUUhlMTVvRjUzZFBrSV9UNmRpLXVvRlFLLW9KWEh3S3djTDgzN2NlczBFNTlBNVhLRm9ndkVoM1BQUGp6TkpSaHVUa3BEejQ5b1RNWmk2TWZUY0hSWElDQ1FoY1JlUnB4cHp6bF8wc0hkdlFwZVY1X0NvQ0Vr?oc=5",
+    "published": "2026-12-23",
+    "summary": "建信易盛郑商所能源化工期货ETF联接A净值上涨1.25%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "美股盘前丨股指期货走高 SpaceX盘前涨超1%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YaXdHeTlrTzRJUkNfVE95LXpjb21qUWVMbEk0SWVCUGtUZ3ZWRkpKNnRKZG55VFdHN08zQmpEY3Z1d1NhLXBIRkdjeVc4OW93dmxfUV9SSkNDMXFTT2E4b3dsZHZ4QUgyNXVFbjlqeElDM0d5T0JVNg?oc=5",
+    "published": "2026-12-23",
+    "summary": "美股盘前丨股指期货走高 SpaceX盘前涨超1%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "建信易盛郑商所能源化工期货ETF联接C净值上涨1.24%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzJSSzdramdGTXRmLTUzbEl0V1RpZmtTdDFzYkJ2Zy1NM2ZITHZSbUFtcm44UWVnUUZySnRVUnBidWl0emVWdGVFQ2EyYUxLdjFaY05BSGF2UFY0RnFkOHRzZ3ZpNTdhUVQ4UGgxUjdZUXg4cDJ0RVc4b1pidEVZck5YMmh4b2g3TmhxUklkRkpDSUdZSFFr?oc=5",
+    "published": "2026-12-23",
+    "summary": "建信易盛郑商所能源化工期货ETF联接C净值上涨1.24%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "沥青期货模拟买多卖空练手",
     "source": "新浪财经",
@@ -428,32 +455,5 @@ var GPU_NEWS=[
     "summary_cn": "",
     "full_text_cn": "",
     "translated": true
-  },
-  {
-    "title": "建信期货-每日观点2026/12/10",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzM3UFR0RkZ6dXZLRndpeHZLUkYtaXpOekt5Nk5jdTlQUUR6VERRMkpEVDk1R2tpYXRoZHpkdkJLUk9vY01mcmpjRmRzNTBaY3RyNTMzb3d5NllTcnYtOTRyZFZlclpiNGJ6bGdnV3dvdGFFeW5tNm02aFlBVWhDRHc1ckVjbFlOS3hzVXV3?oc=5",
-    "published": "2026-12-10",
-    "summary": "建信期货-每日观点2026/12/10&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1% | 今夜看点",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lRVRXeWFsNmN2X2VEUENuajc2ZUNpb0pyUWRUYktpMVFPOGd0ekhsSWxVTUkxN1VHOGZhVGtacWRRb25pNHd1ZEpYMk1OUWE4WU04YU9yNVloMmZtT0l6Y0JIcWRDNzlMMndjRmttSU9YdTY0TkVDdA?oc=5",
-    "published": "2026-12-10",
-    "summary": "美国CPI主要指标全部符合预期 道指、纳指期货均跌超1% | 今夜看点&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjlBb0ZvV2lhSURvSEhPN2lKZXctQXpIYXhrc3F1cmp4TmNBUjlVSjZOeEpwOFgtWVU1LUdkVEtnVEdwN3FSQXpPSXFEaVA5WllvM0d5R0J1TDJYSEpKdktVay12ZjNnZms3bG90c3FDMUVwNEQwYWp5ekg1MmtULUJENWx6UnR1aWZKRGw0dXpLcnd2bGtOUl9QbFc?oc=5",
-    "published": "2026-12-10",
-    "summary": "盘前：纳指期货跌0.66% Nscale数据中心停工加剧AI基建担忧&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
   }
 ];
