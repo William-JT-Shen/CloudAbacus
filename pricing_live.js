@@ -1,8 +1,8 @@
 // 运算盘 · 实时 GPU 价格数据
-// 自动生成于: 2026-12-25T00:01:45Z
+// 自动生成于: 2026-12-25T11:26:15Z
 // ⚠️ 由 fetch_prices.py 自动生成，请勿手动编辑
 
-var PRICE_FETCHED_AT = "2026-12-25T00:01:45Z";
+var PRICE_FETCHED_AT = "2026-12-25T11:26:15Z";
 var PRICE_SCRAPE_SOURCES = {
   "Lambda Labs": {
     "status": "failed",
@@ -15,7 +15,7 @@ var PRICE_SCRAPE_SOURCES = {
   },
   "Vast.ai": {
     "status": "ok",
-    "gpu_count": 26
+    "gpu_count": 27
   },
   "CoreWeave": {
     "status": "ok",
@@ -42,113 +42,114 @@ var PRICE_SCRAPE_SOURCES = {
 
 var GPU_PRICING_LIVE = {
   "NVIDIA H200": [
-    { "platform": "RunPod", "price_usd": 5.29, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "Vast.ai", "price_usd": 3.29, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "CoreWeave", "price_usd": 6.5, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "JarvisLabs", "price_usd": 4.59, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 5.29, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Vast.ai", "price_usd": 3.29, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "CoreWeave", "price_usd": 6.5, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "JarvisLabs", "price_usd": 4.59, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA H100 (80GB SXM)": [
-    { "platform": "RunPod", "price_usd": 2.89, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "Vast.ai", "price_usd": 1.73, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "Paperspace", "price_usd": 2.24, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "JarvisLabs", "price_usd": 1.2, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 2.89, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Vast.ai", "price_usd": 1.73, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Paperspace", "price_usd": 2.24, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "JarvisLabs", "price_usd": 1.2, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA L40S": [
-    { "platform": "RunPod", "price_usd": 1.09, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 1.09, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Vast.ai", "price_usd": 0.51, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 6000 Ada / A6000": [
-    { "platform": "RunPod", "price_usd": 0.69, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "Vast.ai", "price_usd": 0.4, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 0.69, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Vast.ai", "price_usd": 0.4, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 4090": [
-    { "platform": "RunPod", "price_usd": 0.89, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 0.89, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 3090 / 3090 Ti": [
-    { "platform": "RunPod", "price_usd": 0.5, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "Vast.ai", "price_usd": 0.19, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 0.5, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Vast.ai", "price_usd": 0.24, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA L4": [
-    { "platform": "RunPod", "price_usd": 0.69, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "JarvisLabs", "price_usd": 0.44, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 0.69, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "JarvisLabs", "price_usd": 0.44, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA A40": [
-    { "platform": "RunPod", "price_usd": 0.59, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "Vast.ai", "price_usd": 0.36, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "RunPod", "price_usd": 0.59, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "Vast.ai", "price_usd": 0.5, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5090": [
-    { "platform": "Vast.ai", "price_usd": 0.13, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.13, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5080": [
-    { "platform": "Vast.ai", "price_usd": 0.17, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.17, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5070 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.15, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.15, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5060 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.09, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5070": [
-    { "platform": "Vast.ai", "price_usd": 0.09, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.09, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5060": [
-    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 4060 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.08, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 4070 Ti / 4070": [
-    { "platform": "Vast.ai", "price_usd": 0.09, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.08, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 4080 / 4080 Super": [
-    { "platform": "Vast.ai", "price_usd": 0.17, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.23, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 4060": [
-    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 3080 / 3080 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.08, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 3060 / 3060 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.03, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.03, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 3070 / 3070 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.05, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.05, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA RTX 2080 Ti": [
-    { "platform": "Vast.ai", "price_usd": 0.07, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.08, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 2060": [
-    { "platform": "Vast.ai", "price_usd": 0.06, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
-  ],
-  "RTX 8000": [
-    { "platform": "Vast.ai", "price_usd": 0.24, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
-  ],
-  "RTX 6000": [
-    { "platform": "Vast.ai", "price_usd": 0.27, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" },
-    { "platform": "DataCrunch", "price_usd": 15.45, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.06, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 2070": [
-    { "platform": "Vast.ai", "price_usd": 0.06, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.06, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
+  ],
+  "RTX 8000": [
+    { "platform": "Vast.ai", "price_usd": 0.27, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
+  ],
+  "RTX 6000": [
+    { "platform": "Vast.ai", "price_usd": 0.13, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" },
+    { "platform": "DataCrunch", "price_usd": 15.45, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 5000": [
-    { "platform": "Vast.ai", "price_usd": 0.35, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.09, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA Tesla P100 / P40": [
-    { "platform": "Vast.ai", "price_usd": 0.05, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.05, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "RTX 2080": [
-    { "platform": "Vast.ai", "price_usd": 0.36, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Vast.ai", "price_usd": 0.5, "plan": "市场价", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA GH200": [
-    { "platform": "CoreWeave", "price_usd": 6.5, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "CoreWeave", "price_usd": 6.5, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA V100": [
-    { "platform": "Paperspace", "price_usd": 1.84, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "Paperspace", "price_usd": 1.84, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA A100 (80GB SXM)": [
-    { "platform": "JarvisLabs", "price_usd": 0.49, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "JarvisLabs", "price_usd": 0.49, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ],
   "NVIDIA A100 (40GB PCIe)": [
-    { "platform": "JarvisLabs", "price_usd": 0.49, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T00:01:45Z", "pricing_url": "", "source": "scraped" }
+    { "platform": "JarvisLabs", "price_usd": 0.49, "plan": "按需", "country": "", "region": "", "note": "🟢 实时抓取 · 2026-12-25T11:26:15Z", "pricing_url": "", "source": "scraped" }
   ]
 };

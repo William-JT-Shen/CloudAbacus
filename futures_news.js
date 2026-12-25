@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2026-12-25T00:05:00Z
-var NEWS_FETCHED_AT="2026-12-25T00:05:00Z";
+// 生成:2026-12-25T11:28:10Z
+var NEWS_FETCHED_AT="2026-12-25T11:28:10Z";
 var GPU_NEWS=[
+  {
+    "title": "徽商期货赴陕西省米脂县张坪村开展乡村振兴活动",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb09yRzRTb2NubW04TUR5ZzZIdUlqYnE4S19OdVJiS1ViMjlsVXQ0MmVYek5qb1VYLVI5bE5wOUhrdDRnWU02dDQ5RzJlaTBiUWRoMzFtejlDWG55WEJuTUdUWHRBQ1hkZGNOUHpMZ1JWUmxuU1MtOW8wd0JfZkZ1NzI5RGFZVlp2S0E?oc=5",
+    "published": "2026-12-24",
+    "summary": "徽商期货赴陕西省米脂县张坪村开展乡村振兴活动&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "光大期货：12月24日金融日报",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWp1NFZ6R1hGbTd4OWhDSjE0OEtxZWZNTXA2ZGxDZW96OW9RLVhrc2hiaG8ya2swUVRVbmF5Y09INW9GNlBjRFhkSUpYTlV4RndFNWZNN0xIMG9lR1gwbG45cU4zVHJnb0JxWDdHZER2dU5zd3IzX2otS1FfYVgxaUUwb2FKU21ja3pZWA?oc=5",
+    "published": "2026-12-24",
+    "summary": "光大期货：12月24日金融日报&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "Season’s Greetings! With an Assist From A.I.",
     "source": "NYT Tech",
@@ -451,24 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXhKWUxkbHlhRjlydnhVMlFYLWZNQVExVXMwaDdNb3Bhakk5Vm5CN05SMnJuVkJzMnBzd3JVRDI4LTVvRDUwSFhCbi1YMXVETTVDOXZZaHZ1ZXJKbFFxOTlkODJkSHJQTXJOZ256Y002V19GR3RKcXFHZUxlZDQ0NlJIWGFQdktWa1RVaQ?oc=5",
     "published": "2026-12-16",
     "summary": "最新上期所燃料油期货仓单变动-每日更新查询（2026年12月16日）&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "广金期货重点品种资金流向与基差日报 20261215",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUU5NjhwWGNFMzhwR003eVYwNHgtZ3hxZ1JxWHE2aEQtZ0NRMk1seTdCOHJyUGVyNmZsQXBid1dJSE0xT0E5b3ZIbE9rSU5xMndhd1Y1N2hhWWZQUFdBTkpHLUt0OXQ0bnpqUmhiT2ZsZGlteGtINjBUd0ExejRYZFBtVUlNZWNQN3djcHlR?oc=5",
-    "published": "2026-12-16",
-    "summary": "广金期货重点品种资金流向与基差日报 20261215&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3VTQkdPdUYwSDZUUTZPSklMZFMzWU1xMGdieGJhVk9wWGFRaTBHME9aRzBCX25iUW42ejhESGdwaGdqa3dYeTFrLUZtRGlPZ1h4M19KYm1BVGZzRW1XbkFoTUN6Z1hZWGhITVIwcG9yWFVfVEZqaktvTVA5U2NpTERySjlTZ0IxODRaMQ?oc=5",
-    "published": "2026-12-16",
-    "summary": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
