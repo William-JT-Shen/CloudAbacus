@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-25T18:39:18Z
-var NEWS_FETCHED_AT="2026-12-25T18:39:18Z";
+// 生成:2026-12-25T23:52:28Z
+var NEWS_FETCHED_AT="2026-12-25T23:52:28Z";
 var GPU_NEWS=[
+  {
+    "title": "最新上期所白银期货仓单变动-每日更新查询（2026年12月24日）",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNanR6YjVoUzYzT2hXeTVxaG1lWHBlU0NNS3NYd0s4TTYyWTI1cUVYWWJzbkdNeDBPV045UXFYOGliUFJtQXNGZ01LNGpETmZBcjdlajZhZk5JVGJTb0h4M080ZVo5Ri1sX1IxN092T1R4QjBJeFJSRUFYa3I0WDcyYVppM0FHS1hzdGJicA?oc=5",
+    "published": "2026-12-24",
+    "summary": "最新上期所白银期货仓单变动-每日更新查询（2026年12月24日）&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "贵金属板块集体上行 铂期货主力涨逾4%",
     "source": "新浪财经",
@@ -460,15 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHJZY3RKbHQ5ZVFzYWdVOE40aUVydkUwYzNLbTBKQ1hKc2pua05mOGJkWGk4YTdpeXdSVXJ6OXc4SmJ3RTZxQUpnTmRHSmxUSW9Vd0FNbnQwTlptenk2eVVvSDBuek5ZR1dQMlhzdUVCQW9WYjRCUzhIV0tKcXByU3BlcW1MUHZLWWYzaQ?oc=5",
     "published": "2026-12-16",
     "summary": "光大期货1216热点追踪：鸡蛋盘面深度贴水现货，短期有没有补涨可能？&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "最新上期所白银期货仓单变动-每日更新查询（2026年12月16日）",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3JOdENMQWRKNzRCb09VMllWaE9DRDdkLW1tcldCY3p3bEFwTThRd1NXTGZDVkFkR2JraTBsT1FuZ1I1LVF1TjZQZW8yd2NMWlE2ZmpFT19WTC1VaVppa3ZjQUg5UVltaG5FYjV1amI4MTg4OE1NczZDc2RwNlNOSC1tN0d1YkRhNVh2cQ?oc=5",
-    "published": "2026-12-16",
-    "summary": "最新上期所白银期货仓单变动-每日更新查询（2026年12月16日）&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
