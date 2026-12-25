@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-25T11:28:10Z
-var NEWS_FETCHED_AT="2026-12-25T11:28:10Z";
+// 生成:2026-12-25T18:39:18Z
+var NEWS_FETCHED_AT="2026-12-25T18:39:18Z";
 var GPU_NEWS=[
+  {
+    "title": "贵金属板块集体上行 铂期货主力涨逾4%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDJ6a1F3V19icVhsRFQydkhCc0FpQXhTZG1aZ3lFeDRubTJWbHM3N3BGbmFsTS1jWEdtbEQtQ3VJZF9saXFpY1V0NlBXNlVhUlJ5LW9mZi1sbVpvdl9pVV9JMVNOYnVSLVJNNHVMQnpoNVFjRlFHN2l2U2lVcUJuSXd0XzhHN0g3ZTVkcw?oc=5",
+    "published": "2026-12-24",
+    "summary": "贵金属板块集体上行 铂期货主力涨逾4%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "徽商期货赴陕西省米脂县张坪村开展乡村振兴活动",
     "source": "新浪财经",
@@ -460,15 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3JOdENMQWRKNzRCb09VMllWaE9DRDdkLW1tcldCY3p3bEFwTThRd1NXTGZDVkFkR2JraTBsT1FuZ1I1LVF1TjZQZW8yd2NMWlE2ZmpFT19WTC1VaVppa3ZjQUg5UVltaG5FYjV1amI4MTg4OE1NczZDc2RwNlNOSC1tN0d1YkRhNVh2cQ?oc=5",
     "published": "2026-12-16",
     "summary": "最新上期所白银期货仓单变动-每日更新查询（2026年12月16日）&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "最新上期所燃料油期货仓单变动-每日更新查询（2026年12月16日）",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXhKWUxkbHlhRjlydnhVMlFYLWZNQVExVXMwaDdNb3Bhakk5Vm5CN05SMnJuVkJzMnBzd3JVRDI4LTVvRDUwSFhCbi1YMXVETTVDOXZZaHZ1ZXJKbFFxOTlkODJkSHJQTXJOZ256Y002V19GR3RKcXFHZUxlZDQ0NlJIWGFQdktWa1RVaQ?oc=5",
-    "published": "2026-12-16",
-    "summary": "最新上期所燃料油期货仓单变动-每日更新查询（2026年12月16日）&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
