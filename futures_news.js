@@ -1,7 +1,91 @@
 // GPU算力期货新闻
-// 生成:2026-12-24T18:38:40Z
-var NEWS_FETCHED_AT="2026-12-24T18:38:40Z";
+// 生成:2026-12-25T00:05:00Z
+var NEWS_FETCHED_AT="2026-12-25T00:05:00Z";
 var GPU_NEWS=[
+  {
+    "title": "Season’s Greetings! With an Assist From A.I.",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+    "published": "2026-12-24",
+    "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+    "full_text": "Write holiday cards yourself, or use artificial intelligence? Some people who took part in the annual ritual had mixed feelings about getting some technological help.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
+  {
+    "title": "Have You Found These Features in Your Phone’s Web Browser?",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+    "published": "2026-12-24",
+    "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+    "full_text": "As shown here on an iPad, Google Chrome offers several ways to personalize the browser window with visual themes and preferred content.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
+  {
+    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "published": "2026-12-24",
+    "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+    "full_text": "A screenshot of a video game environment that was built by Open A.I. agents to host a virtual wedding.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
+  {
+    "title": "36氪研究院 | 2026年中国量子科技产业研究报告",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124909538497286?f=rss",
+    "published": "2026-12-24",
+    "summary": "当前，新一轮科技革命与产业变革加速演进，量子科技作为具备颠覆性潜力的前沿方向，已成为全球科技竞争的战略制高点，各国纷纷出台专项规划、持续加大资源投入，抢占技术与产业先机。我国将量子科技纳入“十五五”未来产业前瞻布局，并明确提出推动量子科技等产业成为“新的经济增长点”。从产业进展看，量子计算多路线并行攻关，量子通信网络持续落地，量子精密测量产品加速小型化迭代，产业链配套与自主替代稳步推进；国内量子科技正逐步走出实验室单点指标比拼的阶段，向工程化迭代、场景验证与商业化探索过渡。与此同时，赛道成熟度分化明显，技术路线尚未收敛，供应链自主、标准互通、商业化落地等多重挑战并存。\n  在此背景下，36氪研究院在对多家头部量子科技企业及产业专家开展深度访谈的基础上，形成《2026年中国量子科技产业研究报告》，并联合北京量子信息科学研究院（简称“北京量子院”）发布。报告系统梳理我国量子科技产业发展脉络与生态格局，深度解析各细分赛道产业链上下游发展动向，同步搭建量子计算企业竞争力评价指标体系、量子科技国资投资机构评价体系，并结合典型企业实践，研判行业未来发展趋势，旨在为行业参与者提供兼具系统性与前瞻性的",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4125472531452417?f=rss",
+    "published": "2026-12-24",
+    "summary": "今日热点导览\n  OpenAI强制推理研究安全审批，三个月暂停输出41次\n  12月DDR5现货价格，下跌16%\n  蔚来公司与宁德时代全面深化战略合作\n  英伟达2026年AI投资700亿美元，分析师称2027年或踩刹车\n  燕麦奶网红品牌Oatly 2亿元出售中国业务\n  TOP3大新闻\n  黄仁勋着手规划英伟达接班人，正将接班人规划写出文件\n  英伟达CEO黄仁勋近日接受《No PriorsPod》播客专访，在12月22日的特别节目中，黄仁勋与主持人莎拉·郭与加文·贝克围绕重返英伟达、公司未来发展等话题展开演讲。黄仁勋这次谈到了英伟达的接班人计划。他称这项计划的核心并不是提前选出新一任CEO，而是为董事会创造条件，使其在时机成熟时，能选出最适合领导英伟达10至20年的人选。理想状态下，下一任CEO应该来自英伟达内部，但董事会也应考虑外部候选人。\n  黄仁勋表示，提前指定接班人会打击管理人员的积极性，那名未来的CEO也会成为众矢之的，破坏管理层的内部平衡。他希望英伟达建立由杰出人才组成的人才库，并希望自己能在离任前一年通知董事会，共同寻找下一任CEO。黄仁勋还透露，他已经将英伟达的",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4125767776686857?f=rss",
+    "published": "2026-12-24",
+    "summary": "12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。\n  当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，并将高精度哈尼梯田三维数字化模型无偿赠予元阳县政府。\n  \n  大疆无人机在哈尼梯田上空采集数据\n  本次交付的三维模型数据总量达270GB，综合运用大疆 Matrice 4E、Matrice 400 无人机及禅思 L3 激光雷达等设备和技术。通过低空航测、贴近摄影测量与三维重建，复杂地形中的细部信息得以高效采集，并转化为可量测、可比对、可持续更新的数字资料。\n  一直以来，对象复杂、环境恶劣、规范严格、专业人力稀缺是世界遗产保护中四层叠加的难点。过去，一座古建的高精度测绘往往需要专业团队驻场数月。如今，依托行业无人机、自动航线与处理软件，一名持证飞手在两小时内即可完成过去两个月的扫描量。\n  且相较于单纯依靠人工巡查或卫星影像，无人机能够更灵活地抵近目标，补充高分辨率地表信息，为精细化",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "京东抄底「救追觅」，价格50亿",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124877276877568?f=rss",
+    "published": "2026-12-24",
+    "summary": "文｜任彩茹\n  编辑｜乔芊\n  过去数月内，“救追觅”这件事又急迫，又无解——地方国资希望外部的市场化资金先进入，但后者也希望前者能先注资、给些安全感，“就这样僵持。”\n  直到京东被拉进局内。据36氪了解，此前一段时间，京东已经在考虑救追觅一事，但因为资金缺口大、需要足够多的前置条件，一级市场的投资人们普遍认为，“能不能搞成还不一定。”\n  12月21日，俞浩出现在北京机场。次日，京东宣布决定向追觅科技注资，僵持局面终于打破，追觅等来了解决短期现金流的一笔钱。\n  一位接近交易人士告诉36氪，追觅此次融资的投前估值仅为50亿元，京东拟投资20亿元，其中5亿是可转债形式，会较快到账，其余15亿元则要在追觅拿到额外的10亿元投资后才会注入。\n  对京东来说，这是一次“抄底”。据36氪了解，4年前追觅的估值已经达到200亿，今年上半年喊出的估值是700亿。引入京东注资的50亿估值，足见俞浩的困境之急迫。而京东能做的也只是救急，一位知情人士告诉我们，这笔钱只能解决当前的流动性问题，它还需要更多资金。\n  追觅能“起死回生”吗？单从它做核心业务的能力来说，在现金流困难得以解决的前提下，许多投资",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "押注“猛禽”路线，整机预计明年Q1下线，「火圣宇航」完成近亿元A轮融资｜36氪首发",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4126057427489541?f=rss",
+    "published": "2026-12-24",
+    "summary": "12月23日凌晨，SpaceX星舰完成第16次试飞，超级重型助推器与星舰飞船首次在同一次任务中实现两级完整回收。\n  从“收得回来”到“反复使用”，发动机是核心环节。星舰两级搭载的猛禽发动机采用全流量补燃循环，将驱动涡轮后的燃气全部送入主燃烧室继续燃烧，有利于减少能量损失，使发动机性能最优；液氧甲烷不易结焦的特点，也为发动机复用提供了便利。\n  在这条路线上，国内还没有型号完成飞行验证，但后发力量的追逐已经开始。\n  36氪获悉，火圣宇航（北京）科技有限公司（以下简称“火圣宇航”）日前完成近亿元A轮融资，由中商汇投基金领投，上海天使会、香港科技园共同企业加速基金（汇投空天）跟投。资金主要用于“火圣一号”全流量补燃液氧甲烷发动机的研发。\n  火圣宇航成立于2024年12月，专注于全流量补燃循环发动机研制。此前的种子轮由中国星耀独家投资，天使轮由中国星耀领投、星链苍穹跟投，三轮融资累计超亿元。\n  创始人兼CTO葛明和介绍，目前“火圣一号”已完成包括理论计算、仿真分析、关键技术验证、详细设计等在内的所有设计及论证工作，具备投产条件，首台整机预计于明年一季度正式下线。\n  \n  “火圣一号”",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "广金期货重点品种资金流向与基差日报 20261223",
     "source": "新浪财经",
@@ -18,6 +102,55 @@ var GPU_NEWS=[
     "published": "2026-12-24",
     "summary": "广州金控期货市场行情日度报告20261223&nbsp;&nbsp;新浪财经",
     "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+    "published": "2026-12-23",
+    "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+    "full_text": "Congress passed a package of five bills containing an array of measures that would restrict the export of advanced artificial intelligence chips and chip manufacturing equipment to China.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
+  },
+  {
+    "title": "那些在苏客松开始的故事，后来怎么样了？｜Live Notes",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124247837626625?f=rss",
+    "published": "2026-12-23",
+    "summary": "2026苏客松现场\n  10月底，200位年轻创造者在苏州度过了48小时。从一个想法出发，临时组队、寻找需求、调用AI工具、开发产品，再到最终路演。48小时里诞生了不少有意思的项目，而比赛结束后，这些项目又走向了哪里？\n  12月，我们举办了两场苏客松特别直播，分别聚焦 AI+生活办公和AI+智能制造两个赛道。让7个优质项目重新回到镜头前，展示最新的产品进展，也一起聊了聊比赛之后的思考。\n  以下是这次直播的内容整理。\n  \n  文章标题\n  \n   产品走向市场：从现场原型到商业化尝试\n  \n  苏客松期间，王朝越团队用48小时做出了一款自然语言开发的多功能口袋硬件「 Reppo」，实现了待办、会议纪要等基础功能。赛后，团队进一步明确了产品方向：通过开放硬件接口，让用户不仅能使用设备已有功能，还能用自然语言创造自己的功能。\n  围绕这一方向，团队持续优化硬件，并搭建自然语言开发平台与创作者社区，逐步形成「硬件+开发平台+内容生态」的产品体系。用户可以直接使用设备内置的效率工具、游戏、单词卡等功能，也可以通过自然语言描述需求，生成、预览并部署新功能，还能上传作品与其他用户分享、二次开发",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "面壁智能首届Tech Day：端侧AI开始算商业账",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124616297320454?f=rss",
+    "published": "2026-12-23",
+    "summary": "12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进展。\n  过去几年，大模型行业的竞争主要发生在云端，模型厂商通过扩大参数规模、增加训练算力，不断刷新智能上限。而面壁智能选择了一条不同的技术路线：提高单位参数所承载的智能水平，将云端旗舰模型的能力逐步迁移至手机、电脑、汽车等终端设备。\n  随着前沿模型在数学、编程和科学研究等领域的能力不断提升，面壁智能开始思考另一个问题：为什么大模型已经具备如此强大的能力，多数人的日常生活却没有因此发生同等程度的改变？\n  面壁智能联合创始人、首席科学家刘知远认为，站在2026年与2027年的交汇点上，AI通用能力的悬念已经大幅消解。接下来，AI将从静态模型走向能够持续学习和进化的智能系统，从扩大训练数据和参数规模走向扩大与真实世界的交互，并建立可验证的现实反馈闭环。\n  在此次活动上，刘知远还将面壁智能的愿景从“AGI for Lives”调整为“AI for L",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "在乌兰察布，揭开中国大模型公司的算力版图",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124681232257033?f=rss",
+    "published": "2026-12-23",
+    "summary": "&nbsp;\n  文｜李炤锋\n  编辑 | 张雨忻\n  &nbsp;\n  “这几家客户里，最大的是字节。像我们这样的厂商，很多都靠字节养着。”\n  &nbsp;\n  谈起国内哪家大模型公司对机房的需求最大，一家AI数据中心（AIDC）运营商的相关负责人陈岩（化名）这样说。在乌兰察布，除了字节，大量租用机房的还有阿里、腾讯、快手和小米等互联网大厂。\n  &nbsp;\n  “保守点说，光这几家就能吃掉乌兰察布算力机房租赁市场的八成以上。”资深业内人士周平（化名）估算。\n  &nbsp;\n  从北京坐高铁到乌兰察布，只要一个多小时。两地之间的直连光缆，单向时延只有2.1毫秒。公开信息显示，截至2026年上半年，乌兰察布已投入运行的算力中，近四成用于满足来自北京的需求。\n  &nbsp;\n  2013年，乌兰察布开始大力发展云计算数据中心，华为、苹果等企业相继扎根于此。十年后，大模型的兴起为当地算力产业第二次按下了加速键。\n  &nbsp;\n  今年前9个月，乌兰察布算力产业用了55.21亿度电，超过去年全年的43亿度。截至11月，全市已签约109个算力中心项目，签约的IT负荷（服务器等设备所",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "海蓝之谜押注临床抗老，雅诗兰黛能否靠高端护肤重回增长？｜最前线",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124850594042376?f=rss",
+    "published": "2026-12-23",
+    "summary": "36氪获悉，12月10日至13日，海蓝之谜在第二十一届中国医师协会皮肤科医师年会暨全国美容皮肤科学大会（CDA）上，公布了「奇迹夜间抗老」系列的最新临床研究结果。与过去围绕核心成分神奇活性精萃（Miracle Broth）的科研叙事不同，这次品牌将完整产品作为研究对象，直接与热玛吉进行功效对比。\n  按照品牌公布的数据，经过16周面部测试，奇迹晚霜在改善面部皱纹及松弛方面呈现出与面部热玛吉相当的效果；经过10周眼周测试，奇迹眼霜在改善眼周皱纹、松弛及肤色方面也呈现出类似结果。品牌同时称，产品在部分肤质、纹理和紧致指标上表现更好。\n  这套研究逻辑背后，是高端护肤品行业日益明显的竞争变化：单纯依靠原料故事和品牌历史，已经不足以支撑越来越高的价格。把产品功效转化为可量化的临床数据，正在成为品牌维护高端定位的新工具。\n  不过，研究结果仍需要谨慎看待。海蓝之谜此次披露的材料没有完整公开两项长期临床研究的样本量、对照产品配方及统计学数据，也没有提供完整研究报告。所谓与热玛吉效果相当，并不意味着护肤品可以替代医美治疗。品牌在新闻稿脚注中也明确表示，“夜间生物热玛吉”属于广告创意表达，不代表产品具",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
     "lang": "zh"
   },
   {
@@ -136,6 +269,19 @@ var GPU_NEWS=[
     "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。\n  过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。\n  与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。\n  在此背景下，36氪AI测评正式启动「2026年度AI产品榜单」公开征集！\n  \n  01\n  聚焦AI产品创新与应用落地\n  本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案：\n  通用AI应用：涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。\n  内容与创作：涵盖文本、图像、视频、音频生成及多模态创作等场景。\n  企业级应用：涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。\n  行业垂直应用：重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。\n  AI基础能力：关注大模型、推理服务、开发平台等面向实际应用的产品能力。\n  ",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
     "lang": "zh"
+  },
+  {
+    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+    "source": "NYT Tech",
+    "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+    "published": "2026-12-22",
+    "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+    "full_text": "An Nvidia Jetson Orin module that was used in a Russian A.I.-powered drone in Ukraine. Nvidia chips have also been found in Iranian drones, even though chip sales to Iran are banned.",
+    "lang": "en",
+    "title_cn": "",
+    "summary_cn": "",
+    "full_text_cn": "",
+    "translated": true
   },
   {
     "title": "国内商品期货夜盘开盘涨跌不一，原油涨2.96%",
@@ -323,132 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3VTQkdPdUYwSDZUUTZPSklMZFMzWU1xMGdieGJhVk9wWGFRaTBHME9aRzBCX25iUW42ejhESGdwaGdqa3dYeTFrLUZtRGlPZ1h4M19KYm1BVGZzRW1XbkFoTUN6Z1hZWGhITVIwcG9yWFVfVEZqaktvTVA5U2NpTERySjlTZ0IxODRaMQ?oc=5",
     "published": "2026-12-16",
     "summary": "开盘|国内期货主力合约涨跌不一，燃料油跌超3%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "瓶片期货交易手续费怎么收取",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDRuVVdrSm9jUHBZeDdYREpLa19oZ1dOZG5QaXA1MV9uUVY2TlByTDhNSmdLV3RvTkktWUNDcXFTWGpZUlVIa05IandQa2p1X3RmUllCdV85cGU1aHhseHBRLS1QbnJxQzNlYW1GcEwtU1h3MkIwWXlDazM4LUFKV0V6RHBaZkxBd2JVeQ?oc=5",
-    "published": "2026-12-16",
-    "summary": "瓶片期货交易手续费怎么收取&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "12月15日，上期所铜期货仓单33258吨，环比增加10063吨",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdzhjaVR2RTlic0lxc1plWFg2MFdMelpoWjlHUkdmMEVmcC1Ddi0zVVJuLTVlM1BtZFU5WjFtQ0RvaEhsbDNaQmJVeG5JemxQSFBDamc1UmZZcFlJSTZ0SEsyTjBEeEJ0djdRdEs1c2FlUXVUUlEtTA?oc=5",
-    "published": "2026-12-15",
-    "summary": "12月15日，上期所铜期货仓单33258吨，环比增加10063吨&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "盘前：纳指期货涨0.81% 今晚11月PPI揭晓",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2YyUmx0ZDFBUDltZ2JlSUw4a2VRQUFMeV9VQlFXM29BT3VsbWdFTmd5R2k4UUZrMDZGRXZVeF96ZWwySDVHMDFZWDVZRnNnUnVBeElmSU5CQ0dYS04wb1lncVM2V2RlRVMxaHAxZ0loTlhWTUd4MnI4dkFzYUtpVUdSamRsWGM?oc=5",
-    "published": "2026-12-15",
-    "summary": "盘前：纳指期货涨0.81% 今晚11月PPI揭晓&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "美股盘前丨股指期货齐涨 甲骨文盘前涨超6%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hYUdvWml0MVRjdjRBX095bUdVVDRXYWd2SlZwbXp2dUhIdmp1QU1QNnViV3VTNTItaE1HelBOa0lYZlpmVjA4YnNfUDY3TmktQUNTZXBnandSRXRBRVNWbmZqbFI1djBNX2QyRjBSN2ZvZGJ3Y2dJTw?oc=5",
-    "published": "2026-12-15",
-    "summary": "美股盘前丨股指期货齐涨 甲骨文盘前涨超6%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "英伟达放宽头部客户GPU付款条款，美股期货短线同步拉升",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXb0VuZjdHeFcwS0k2T2EyVzk3T05sTGhIY05kRFNnd0M2dHZ1NktVY1NsdnB0N2R6OHEwVjNETWVZQXZsOTNFZkxxRHlFUU54RXBha2Q0U0JvZUFPTzF5SGp0VTlPUmV6aXVpS3FKcjcweXdiZUM3dw?oc=5",
-    "published": "2026-12-15",
-    "summary": "英伟达放宽头部客户GPU付款条款，美股期货短线同步拉升&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "2026期货市场大回顾！发生了哪些大事？触发了哪些年度行情？",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUE2VVVzZUZXR2dQOGVzdEhOakxYbW5SZnpKMkF4MXRrcTR2QzF0eFV2V3lPRW1QNDRHdlhHbDFiRW9FcGw0ZFhHR1NiN04xRzNueVFIMlRON2VWUmx6ZHRReGQ5SVZmMzVKcXdfQUdBRndlcFlUQmh0d3lnX2ZhVWJTbDRNSExVbU9tdg?oc=5",
-    "published": "2026-12-14",
-    "summary": "2026期货市场大回顾！发生了哪些大事？触发了哪些年度行情？&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "广州金控期货市场行情周度报告20261211",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTVVdDJMb3U2amNHX09mTTBIX0w3X3VodVZQN0ZlN0dDWkFhSG9GOE1RaGYySXBneGhqQmNNLUNHbnJkNDl5N0FqbkowbTFmREZSYTItTndZZmtBc0RhaG00aUhIQ2VTUHJZN05MVjBvLTJTYVFjNW1qRUhicVNFUmo3Z0Y3OUNBYmlqeTZR?oc=5",
-    "published": "2026-12-14",
-    "summary": "广州金控期货市场行情周度报告20261211&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "想炒期货，第一步先装什么APP？2026年新手入门顺序指南",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW4zNTlwQlFycFJrb0Q3VjVuRExNcGxYNWRod1ZQMUdBMmZTOG1jcktHZ3BkTHVMVk1Oa0lhbXpBX3p4QVJfZjVENmYyVnRrYWQzWTI3Rl9reXk4cU9pQlcxQXZpYzFCd0djUjB6dHJNV19IVmNXdENBRlUxSmNDb1dDV1dHUmJVbXc?oc=5",
-    "published": "2026-12-14",
-    "summary": "想炒期货，第一步先装什么APP？2026年新手入门顺序指南&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "实探有色金属产业链：期货应成为连接产业链、管理经营风险的重要基础设施",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoMWNxdURacmlwcHVzVms1RFVhZkIxUi1Uc1BDYS1jZGlyVEI4VUNRZ2NKTDY4MG43NWczTDNhYWN4TlBvNUhWaWl4WUhBLTVlOERvRFg1dFVXQ0VtX2xSamZvY3dNaXNWSGVLZFM4UzF6OENSY01YWg?oc=5",
-    "published": "2026-12-13",
-    "summary": "实探有色金属产业链：期货应成为连接产业链、管理经营风险的重要基础设施&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "关于就期货公司业务回归配套规则修订公开征求意见的通知",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdzI0VWYxNkxWSnJQdU1qck5QMjd2Mmp2OHhELW5WRTJHaGczbXlmSVRTUTlTM1k0RWpoclV3bElJUE9aUTl0MUV2RWYwTHdOSVFXR0JjWEdzSDE4NHVabVV6M2RhTUZGeUdZNy13Q1REUXBLaXlJQk9iNW5CaUZqMzVPa3dfWDFKZEE?oc=5",
-    "published": "2026-12-11",
-    "summary": "关于就期货公司业务回归配套规则修订公开征求意见的通知&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "光大期货：12月11日金融日报",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXM3d1YzSGhOSkxZbzlnMUNvRDZWcmlScWhEdzVTa0dyQW9VM283WVFRX0lqam5XZm9ERWVZSHgwSDZfckRsTU9qcGNWLUNKZGV3MTRWWEZzSjNqYzJHamV3c1o4Z0QzWXFib0dPRmI2S0w5ZjFwN1pmeVlleVp0eVI5R295Z0tDTTlQeA?oc=5",
-    "published": "2026-12-11",
-    "summary": "光大期货：12月11日金融日报&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "中国水利电力质量管理协会特聘高级专家黄杰夫出席FIA亚洲年会——中国绿色算力期货有望提供公开透明的价格信号",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1pCS3JodGczdXF6U0Q0TEpYc2RJOGloMmhBempJb29janR2ZTNwdG5xTzJpSVZ0WVpaNFR6Z3VzUm5tNVc1aDJPNHBLQnU1SnhXdUoxaFdDblczNUltV25kYmJZRDB5bzBwdlowWlYtQk5XRlpZY0RtLWVpdzRJRHhkYzM2UzA?oc=5",
-    "published": "2026-12-11",
-    "summary": "中国水利电力质量管理协会特聘高级专家黄杰夫出席FIA亚洲年会——中国绿色算力期货有望提供公开透明的价格信号&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "国债期货新合约上市通知",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2d2dmtBTFZ4b21NY2U5VUhlYlZKMTQyQl9HUWVkQU5SYlFDalphZFZYc3FNMVZwN0V0cC1EWDFZWW0wcTQ4cFFMYWZQOXFqOGF2bUNuNEZDdHpNQ0FOY29FZmlmT2tTNmhVSTBNZHhVbG45bE1BMkJ6Z1g4U2g1dXJ4a1FqR0dTWWc?oc=5",
-    "published": "2026-12-11",
-    "summary": "国债期货新合约上市通知&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "国泰君安期货：20天第三次跌超7%，白银又怎么了？",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFNkdXQxcFF3NXNENktfVUswVEFTanpDV21QbWVsLWd6RFFEZ1psZXRBTURQQlR2Ym4xQWRsMG5WMS1jZU1jc1FpOW8wQzZQbmFKY3pVUnhRQUNtZXI0LTdQTkZybFdJRm9yM1VSWmJUWnNpenlRNVhJM1M1d1ZGaWphbmFzcVZHSVE?oc=5",
-    "published": "2026-12-11",
-    "summary": "国泰君安期货：20天第三次跌超7%，白银又怎么了？&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
