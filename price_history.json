@@ -24211,7 +24211,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 3.0
+            "price_usd": 2.67
           },
           {
             "platform": "CoreWeave",
@@ -24229,7 +24229,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 1.6
+            "price_usd": 1.73
           },
           {
             "platform": "Paperspace",
@@ -24244,6 +24244,10 @@
           {
             "platform": "RunPod",
             "price_usd": 1.09
+          },
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.73
           }
         ],
         "NVIDIA RTX 6000 Ada / A6000": [
@@ -24263,7 +24267,7 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.36
+            "price_usd": 0.39
           }
         ],
         "NVIDIA RTX 3090 / 3090 Ti": [
@@ -24293,31 +24297,31 @@
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.36
+            "price_usd": 0.47
           }
         ],
         "RTX 5090": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.36
+            "price_usd": 0.39
           }
         ],
         "RTX 5080": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.19
-          }
-        ],
-        "RTX 5060 Ti": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.08
+            "price_usd": 0.16
           }
         ],
         "RTX 5070 Ti": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.16
+            "price_usd": 0.14
+          }
+        ],
+        "RTX 5060 Ti": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.06
           }
         ],
         "RTX 5070": [
@@ -24329,12 +24333,6 @@
         "RTX 5060": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.07
-          }
-        ],
-        "NVIDIA RTX 4060 Ti": [
-          {
-            "platform": "Vast.ai",
             "price_usd": 0.05
           }
         ],
@@ -24344,16 +24342,22 @@
             "price_usd": 0.11
           }
         ],
+        "NVIDIA RTX 4060 Ti": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.05
+          }
+        ],
         "NVIDIA RTX 4080 / 4080 Super": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.19
+            "price_usd": 0.2
           }
         ],
         "RTX 4060": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.07
+            "price_usd": 0.05
           }
         ],
         "NVIDIA RTX 3080 / 3080 Ti": [
@@ -24365,7 +24369,7 @@
         "NVIDIA RTX 3060 / 3060 Ti": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.04
+            "price_usd": 0.03
           }
         ],
         "NVIDIA RTX 3070 / 3070 Ti": [
@@ -24377,7 +24381,7 @@
         "NVIDIA RTX 2080 Ti": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.06
+            "price_usd": 0.07
           }
         ],
         "RTX 8000": [
@@ -24386,32 +24390,32 @@
             "price_usd": 0.24
           }
         ],
-        "RTX 2070": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.06
-          }
-        ],
         "RTX 2060": [
           {
             "platform": "Vast.ai",
             "price_usd": 0.05
           }
         ],
+        "RTX 2070": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.06
+          }
+        ],
         "RTX 6000": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.39
+            "price_usd": 0.13
           },
           {
             "platform": "DataCrunch",
-            "price_usd": 15.45
+            "price_usd": 15.3
           }
         ],
         "RTX 5000": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.1
+            "price_usd": 0.09
           }
         ],
         "NVIDIA A100 (80GB SXM)": [
@@ -24433,7 +24437,13 @@
         "RTX 2080": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.36
+            "price_usd": 0.47
+          }
+        ],
+        "NVIDIA T4": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.24
           }
         ],
         "NVIDIA GH200": [
