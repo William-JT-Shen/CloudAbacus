@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-27T20:32:59Z
-var NEWS_FETCHED_AT="2026-12-27T20:32:59Z";
+// 生成:2026-12-28T05:57:30Z
+var NEWS_FETCHED_AT="2026-12-28T05:57:30Z";
 var GPU_NEWS=[
+  {
+    "title": "华泰期货：新年前后，市场暂无主线",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGZBRjdwelZHOV9KWU9Ick9CMS1qbUtXSllwRHJuTm4wTnZfYVFCZ0dqQ0xkUXZnZnN3TUxFcW42STVZRG0tLUFiYWlzX2JBdFZRWmZYWXoxQjktY0pGV3NUbDRBSE9uZExMRHZTWVVRa0ppbjlmd01DNmMteGZaUmQybFdVZE9zb20zRw?oc=5",
+    "published": "2026-12-28",
+    "summary": "华泰期货：新年前后，市场暂无主线&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "最新上期所白银期货仓单变动-每日更新查询（2026年12月24日）",
     "source": "新浪财经",
@@ -460,15 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWThvNzVvejY3RS15OC1WQjdfWHVQQ2FzNVZ2RGhiYVdhSVhZSUZkdjhqWFN4YXQ0RkdVQ2FONmN6Q1hWaTJwdWVoZGNlLWpscnNXZFZOM3cyYzc1UUJBVi1BV0pHd1lDZ2lLM0JRRjhvOVhNdXhoT21LVnVvQmhWZzZRYS1OLXRxaDRVZw?oc=5",
     "published": "2026-12-16",
     "summary": "用什么期货软件进行农产品交易好&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "光大期货1216热点追踪：鸡蛋盘面深度贴水现货，短期有没有补涨可能？",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHJZY3RKbHQ5ZVFzYWdVOE40aUVydkUwYzNLbTBKQ1hKc2pua05mOGJkWGk4YTdpeXdSVXJ6OXc4SmJ3RTZxQUpnTmRHSmxUSW9Vd0FNbnQwTlptenk2eVVvSDBuek5ZR1dQMlhzdUVCQW9WYjRCUzhIV0tKcXByU3BlcW1MUHZLWWYzaQ?oc=5",
-    "published": "2026-12-16",
-    "summary": "光大期货1216热点追踪：鸡蛋盘面深度贴水现货，短期有没有补涨可能？&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
