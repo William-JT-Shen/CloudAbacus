@@ -1,7 +1,16 @@
 // GPU算力期货新闻
-// 生成:2026-12-28T18:53:53Z
-var NEWS_FETCHED_AT="2026-12-28T18:53:53Z";
+// 生成:2026-12-29T02:54:39Z
+var NEWS_FETCHED_AT="2026-12-29T02:54:39Z";
 var GPU_NEWS=[
+  {
+    "title": "合成橡胶期货狂飙上行 化工最强多头诞生！",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLU5RcGxnZUFJXzFZVXg3Mjh4RmtmaTdqU2ZEcng5SHJVY3NnSTJoLUVpZ2k3RndjRklQN2pIdnJTaVBCb2xsQm82S1VIamRoWUpOYkZLMFZUY2ViNVJDd2V5XzJ4RkFrWnVHRmpJNVd6S1pHbDhPT2FFUmVzTkxucG9HdzZSSU1hTEVjTQ?oc=5",
+    "published": "2026-12-28",
+    "summary": "合成橡胶期货狂飙上行 化工最强多头诞生！&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "华泰期货：新年前后，市场暂无主线",
     "source": "新浪财经",
@@ -146,6 +155,15 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDc5eVI1cG9aMEpMZjFPQXhfZldLc2RuWkNBckQtTzRuUWl5R3FQNFFOXy1pLU9qZzNlSDhxSlR1SFB2cENoT2VtLXAzZnRiRVdueUgzNnhMS2FuR3hnRjROVjJMSmZwSVB4bUpaYlprX1ZlSmltZHAyOWgxS3U1VHNUbEw0MFY5ZXE1MHNB?oc=5",
     "published": "2026-12-24",
     "summary": "广州金控期货市场行情日度报告20261223&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "华泰期货：地缘风险继续升温 贵金属偏弱震荡",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVpTaDNZd0ZaTzlod0J2QjhjV2kxdWxkalJwd0NFQmtJNERKTlJUSU5FQ29DemtlZndGTUN6ejBrLTlUbEVZYUlUNVpfRlV1N3IzNTFZQnNtaHZPaFdXb3pkWFJ2WGxmNVVWbk1HQUhNV0ZNVTk3b2NIZk9QZEFsZkg4ODgyZjFkQ3FiT2xPRHNfUTRlZmpDaQ?oc=5",
+    "published": "2026-12-23",
+    "summary": "华泰期货：地缘风险继续升温 贵金属偏弱震荡&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   },
@@ -451,24 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHVzLUF3aTdKZk5wUUVHN1lBOGdnbGZaOE9jU2w0VjBxRC1MVnlDRjFjTTJRSDNjZkx2b3V6NEwxaVR2UVNuLWhJQlI2TWdZaW1qNkNsYVlQOENEYzdCZ3RzbkZIcnZGeHdYb1h4LXEyNm1uN2Q5TkZZcGxOR0FfNDFOM3pZRTN4WXdmbVR4SjZUa2ZoY0tVdg?oc=5",
     "published": "2026-12-16",
     "summary": "期货日报｜郑商所公布3起违规案件处理情况&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "市场下游需求逐步放缓 聚乙烯期货价格的支撑减弱",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWg3UDdUelhGV3M0V3BRY0drMU9vQk9EZFhUcEgyLTYtOUp5M1pEbmZLTUVUZ0Ruc3hNX3ctcEF5VkRiQ2VnZlVQSU5zUkFIQnNqU2FVR29SOEo4RVI3MVM0eGRMZWhaa012TE5TLXd5M3BkcW5KNU14NlVnZEExMHJ3ZUVLSkVWUTFzcA?oc=5",
-    "published": "2026-12-16",
-    "summary": "市场下游需求逐步放缓 聚乙烯期货价格的支撑减弱&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "用什么期货软件进行农产品交易好",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWThvNzVvejY3RS15OC1WQjdfWHVQQ2FzNVZ2RGhiYVdhSVhZSUZkdjhqWFN4YXQ0RkdVQ2FONmN6Q1hWaTJwdWVoZGNlLWpscnNXZFZOM3cyYzc1UUJBVi1BV0pHd1lDZ2lLM0JRRjhvOVhNdXhoT21LVnVvQmhWZzZRYS1OLXRxaDRVZw?oc=5",
-    "published": "2026-12-16",
-    "summary": "用什么期货软件进行农产品交易好&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
