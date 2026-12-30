@@ -1,7 +1,34 @@
 // GPU算力期货新闻
-// 生成:2026-12-29T22:09:12Z
-var NEWS_FETCHED_AT="2026-12-29T22:09:12Z";
+// 生成:2026-12-30T05:59:14Z
+var NEWS_FETCHED_AT="2026-12-30T05:59:14Z";
 var GPU_NEWS=[
+  {
+    "title": "商品期货交易行情软件哪个好用",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMG5OMVB4a0lCZ1Q5dlU1dWoxQ2RobW5tZzNsNHh4d1NkM0w5TmJEM1hOMFR2RTZGTTNTU0RsRkk3WEVWd2JTeDBNRTZ3LXJEU0l2eFRyR25UdERoMjl3NTJTbzdWYXZGSExyNEJSZVUweGE3V0pUMUJyMmZxdUctcFBXcXNHZnVKMWZ3YQ?oc=5",
+    "published": "2026-12-30",
+    "summary": "商品期货交易行情软件哪个好用&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "光大期货：12月30日金融日报",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGJWMG14TUktZUxPT2NXTXJUR1ZmdDZ1U2pKUnN3ejVZMlM0UkNlUTJxTG5JZmZTME9UdzFQVWwxaEhWZ1lUR25NOHVrVEdZd3VOSGE2NW8zTkpYZVdwMkZ6OF96YWVMajZvbXU5eHc5a1BTTTZwelo0UUwtX0RUQWVaVnB2S3VScjJaZA?oc=5",
+    "published": "2026-12-30",
+    "summary": "光大期货：12月30日金融日报&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+    "source": "36氪",
+    "url": "https://36kr.com/p/4124254097051912?f=rss",
+    "published": "2026-12-30",
+    "summary": "作者｜黄楠\n  编辑｜袁斯来\n  硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南山战新投等。义柏资本担任财务顾问。\n  本轮资金，将重点投向机器人原生履约与调度系统的持续建设、加快技术迭代与平台构建，市场落地以及团队扩充，持续推进Robovan无人货运车队规模化落地。\n  原子跳动成立于2026年，创始成员来自美团等头部科技大厂，公司定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。\n  平台上线数月来，原子跳动已积累上千个中小企业商家订阅平台服务，并持续复购续约；城市货运无人车（Robovan）运营规模已进入行业第一梯队，拿下顺丰、极兔、中通、满帮、益丰大药房、美菜网等头部企业的合作订单。\n  目前，原子跳动已完成商业模型的初步验证，数月内投入运营超过1000台Robovan无人货运车，在手待落地持车合同近万台。业务上可以实现跨场景资产复用，",
+    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
   {
     "title": "原油期货在美国打击古巴引发冲高后企稳",
     "source": "新浪财经",
@@ -442,33 +469,6 @@ var GPU_NEWS=[
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVDFacENMVng0UlpmMGh4Q1R1Nk4yUUFlR3JKOFVJekVkYzRHa05HU2pNYmtvX0c4N1diWlpvTXN1Zk45bkVYcE5xN3plTzY5bi1lMWp1Mlo1OWdfa1RrVWx5dlhzN05jZEFoNy0wSXFTWlJDSUxsX2FvX084MFNUam9sMTlCUWdpc0E?oc=5",
     "published": "2026-12-18",
     "summary": "上海期货交易所关于2027年休市安排的公告&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4115772405155332?f=rss",
-    "published": "2026-12-18",
-    "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。\n  本文是这个栏目的第188期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com）&nbsp;\n  一、本月新增\n  1、求购新凯莱老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcjy@36kr.com\n  2、求购月之暗面老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcjy@36kr.com\n  3、求购可灵AI老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcj",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "关于瓦楞原纸期货合约上市挂牌基准价的通知",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDhUZmtmOXN0M2xUZ1JfMFFSSlN6eXd3bzdHNVU3ektfSnR1U2hKWS1WQ1VTYkdKQ2dxR1dKTW51Nm56aXZuQXlBT2piaEVmLThVWnFkUTdJUUlsNmE5MFFIZkd0bTVWdjhPVGF4Z0ZwUWtoMXMtcUNjbi1yWHRSMVA0N01ISS1EcXdIeF84ajE3U2pxbDNXaA?oc=5",
-    "published": "2026-12-17",
-    "summary": "关于瓦楞原纸期货合约上市挂牌基准价的通知&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "做空波动率指数期货ETF开盘上涨2.92%，报17.65美元",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFB3V3YxV0liRTlTc1FyN0FLQURpTllOY3pNcXl2R3BIVDNEZGZOTGRhUlJFcVRfRHh5c0lobEMyNHI2dVF6QkdnLWlSMWo2N0xzYmFEeDlQbDJNTHRKdGpvMjBtQ2pIX3VvTUM1c1lNQkJURWNRbXY2SmJEVnBvVlN4UllFWlpCVUNjTW5yWFFJTlpD?oc=5",
-    "published": "2026-12-17",
-    "summary": "做空波动率指数期货ETF开盘上涨2.92%，报17.65美元&nbsp;&nbsp;新浪财经",
     "full_text": "",
     "lang": "zh"
   }
