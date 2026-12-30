@@ -24149,7 +24149,7 @@ var PRICE_HISTORY_DATA = {
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 3.29
+            "price_usd": 3.2
           },
           {
             "platform": "CoreWeave",
@@ -24167,7 +24167,7 @@ var PRICE_HISTORY_DATA = {
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 1.94
+            "price_usd": 2.16
           },
           {
             "platform": "Paperspace",
@@ -24185,7 +24185,7 @@ var PRICE_HISTORY_DATA = {
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.73
+            "price_usd": 0.72
           }
         ],
         "NVIDIA RTX 6000 Ada / A6000": [
@@ -24202,6 +24202,10 @@ var PRICE_HISTORY_DATA = {
           {
             "platform": "RunPod",
             "price_usd": 0.89
+          },
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.39
           }
         ],
         "NVIDIA RTX 3090 / 3090 Ti": [
@@ -24231,7 +24235,7 @@ var PRICE_HISTORY_DATA = {
           },
           {
             "platform": "Vast.ai",
-            "price_usd": 0.36
+            "price_usd": 0.47
           }
         ],
         "RTX 5090": [
@@ -24267,7 +24271,7 @@ var PRICE_HISTORY_DATA = {
         "RTX 5060": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.05
+            "price_usd": 0.06
           }
         ],
         "NVIDIA RTX 4070 Ti / 4070": [
@@ -24309,13 +24313,13 @@ var PRICE_HISTORY_DATA = {
         "NVIDIA RTX 3070 / 3070 Ti": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.05
+            "price_usd": 0.06
           }
         ],
         "NVIDIA RTX 2080 Ti": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.07
+            "price_usd": 0.05
           }
         ],
         "RTX 2060": [
@@ -24330,6 +24334,12 @@ var PRICE_HISTORY_DATA = {
             "price_usd": 0.04
           }
         ],
+        "RTX 8000": [
+          {
+            "platform": "Vast.ai",
+            "price_usd": 0.27
+          }
+        ],
         "RTX 6000": [
           {
             "platform": "Vast.ai",
@@ -24338,12 +24348,6 @@ var PRICE_HISTORY_DATA = {
           {
             "platform": "DataCrunch",
             "price_usd": 15.15
-          }
-        ],
-        "RTX 8000": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.25
           }
         ],
         "RTX 5000": [
@@ -24355,17 +24359,11 @@ var PRICE_HISTORY_DATA = {
         "NVIDIA A100 (80GB SXM)": [
           {
             "platform": "Vast.ai",
-            "price_usd": 0.46
+            "price_usd": 0.4
           },
           {
             "platform": "JarvisLabs",
             "price_usd": 0.49
-          }
-        ],
-        "NVIDIA T4": [
-          {
-            "platform": "Vast.ai",
-            "price_usd": 0.11
           }
         ],
         "NVIDIA Tesla P100 / P40": [
