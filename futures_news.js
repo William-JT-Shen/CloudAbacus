@@ -1,7 +1,25 @@
 // GPU算力期货新闻
-// 生成:2027-01-01T12:31:35Z
-var NEWS_FETCHED_AT="2027-01-01T12:31:35Z";
+// 生成:2027-01-01T22:06:40Z
+var NEWS_FETCHED_AT="2027-01-01T22:06:40Z";
 var GPU_NEWS=[
+  {
+    "title": "开盘|国内期货主力合约跌多涨少，甲醇跌超3%",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLVo5a041VGRMdHpWN1d5dExzeHc3dXd2Mks5SHo4ZXZ3LWZjNFJlOTM4MV9vZmR2WmZSZ1F6bEEtMUxSeUJzNVRKSWMybTBTTWNvaV9Wbzd2bU9qUmJXeGQ0akN0QmJ1VUlzVlZkWUNmNmtTV09LanFHaDd2NXFER3poWXhKX2xGbVVpaA?oc=5",
+    "published": "2026-12-31",
+    "summary": "开盘|国内期货主力合约跌多涨少，甲醇跌超3%&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
+  {
+    "title": "美国国债在月末延续跌势 期货成交量巨大",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2OVdjQ2xleUd5NWpKVWc5NXJsNjZTc3QwWjlDV2M2c3RNZ1FIN3ltbFVUMFdVQnRVQUp2dWJzZ2FzZ3h0TDZIcGVrcVZ5QUFjMDRwVVlhS1k5T0dZaXRUZE5PQThWUEVaeFBMZVJ3OV95UzJfSnI4bA?oc=5",
+    "published": "2026-12-31",
+    "summary": "美国国债在月末延续跌势 期货成交量巨大&nbsp;&nbsp;新浪财经",
+    "full_text": "",
+    "lang": "zh"
+  },
   {
     "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
     "source": "36氪",
@@ -443,24 +461,6 @@ var GPU_NEWS=[
   },
   {
     "title": "36氪AI测���「2026年度AI产品榜单」征集启动",
-    "source": "36氪",
-    "url": "https://36kr.com/p/4124458231222281?f=rss",
-    "published": "2026-12-23",
-    "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。\n  过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。\n  与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。\n  在此背景下，36氪AI测评正式启动「2026年度AI产品榜单」公开征集！\n  \n  01\n  聚焦AI产品创新与应用落地\n  本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案：\n  通用AI应用：涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。\n  内容与创作：涵盖文本、图像、视频、音频生成及多模态创作等场景。\n  企业级应用：涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。\n  行业垂直应用：重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。\n  AI基础能力：关注大模型、推理服务、开发平台等面向实际应用的产品能力。\n  ",
-    "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
-    "lang": "zh"
-  },
-  {
-    "title": "广州金控期货市场行情日度报告20261222",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR21sNS0tc3M4OHdlWXRRSkdMZVI2cmZxVjF5b1lVOFpkQkdES1VocTdzdFlidWtPNjk2aWNvYlFpWUJmWXBSbTQxLUdqQWM5eDJEenZBTkZKU1V6Sng4Wnk0Y1Q3YVp1MnhSQmQwMnhtaWFBMmJfNzRJRXBHcUpJV0JPYzNJZUtIREdCbjVn?oc=5",
-    "published": "2026-12-23",
-    "summary": "广州金控期货市场行情日度报告20261222&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
-  },
-  {
-    "title": "36氪AI测评「2026年度AI产品榜单」征集启动",
     "source": "36氪",
     "url": "https://36kr.com/p/4124458231222281?f=rss",
     "published": "2026-12-23",
