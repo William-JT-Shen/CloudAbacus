@@ -1,6 +1,6 @@
 // GPU算力期货新闻
-// 生成:2026-12-31T16:15:53Z
-var NEWS_FETCHED_AT="2026-12-31T16:15:53Z";
+// 生成:2027-01-01T01:21:47Z
+var NEWS_FETCHED_AT="2027-01-01T01:21:47Z";
 var GPU_NEWS=[
   {
     "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
@@ -27,6 +27,15 @@ var GPU_NEWS=[
     "published": "2026-12-31",
     "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。\n  本文是这个栏目的第187期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com）&nbsp;\n  一、本月新增\n  1、求购垣信老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcjy@36kr.com\n  2、求购上海微电子老股份额（预期估值面议）\n  交易价格：预期估值面议\n  资产规模：约5000万人民币\n  交易方式：直接老股交易，可以接受进入结构\n  联系方式：zcjy@36kr.com\n  3、转让持有极佳视界基金LP份额（预期估值面议）\n  卖家性质：直接卖家&nbsp;\n  交易价格：预期估值面议\n  资产规模：约5000万人民币份额&nbsp;\n  交",
     "full_text": "ç«å±±å¼æ    æ­£å¨è¿è¡å®å¨æ£æµ...   ä¸ºä¿éæ¨çè®¿é®å®å¨ï¼ç³»ç»æ­£å¨æ£æµå½åç½ç»ç¯å¢ï¼è¯¥è¿ç¨éå¸¸éè¦å ç§éï¼è¯·èå¿ç­å¾",
+    "lang": "zh"
+  },
+  {
+    "title": "建信能源化工期货ETF(159981)已连续4日遭遇资金净赎回，区间净流出额4114.41万元",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVg5MnFPdDc1X2REdTRaRUJUY3k1UUgzS3k3WW41QTJYRTJ4OTVvLWJDQ28yYVVzQkRseEJpM1pKMUIyQy1ZQ1BqZURkMGNwMXBOaHNjekFwcmFrTU55Si1pUnRRbXNzYkpUazBMR01qTVZDeFpTSXBSTEwweENmZXAzZ2NzRld4bjVVOWNSTlgtRHFyZlFKZElxcw?oc=5",
+    "published": "2026-12-30",
+    "summary": "建信能源化工期货ETF(159981)已连续4日遭遇资金净赎回，区间净流出额4114.41万元&nbsp;&nbsp;新浪财经",
+    "full_text": "",
     "lang": "zh"
   },
   {
@@ -462,14 +471,5 @@ var GPU_NEWS=[
     "summary_cn": "",
     "full_text_cn": "",
     "translated": true
-  },
-  {
-    "title": "国内商品期货夜盘开盘涨跌不一，原油涨2.96%",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkNSWWI2UDFpXzFjT2FLdzJDaWZtelpZQXVhLXY2V0piNkdWb1Rucm1kUVBUN1BqbTI5NEVqYnpGTEhwZHR2aHN0U2F6OU0zdVRtdWthRENDZjRYbGV6RVhxbGk0VVMtZEFTSlhvLVM1ZEIzczJqazNOUFgxVVkwNkJudUQ4MlE?oc=5",
-    "published": "2026-12-22",
-    "summary": "国内商品期货夜盘开盘涨跌不一，原油涨2.96%&nbsp;&nbsp;新浪财经",
-    "full_text": "",
-    "lang": "zh"
   }
 ];
